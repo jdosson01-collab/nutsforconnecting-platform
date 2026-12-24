@@ -7,7 +7,6 @@ if (menuToggle && siteNav) {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
   });
-
   siteNav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       siteNav.classList.remove("open");
@@ -16,6 +15,5 @@ if (menuToggle && siteNav) {
     });
   });
 }
-
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
