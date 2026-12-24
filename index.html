@@ -25,7 +25,6 @@
       <a href="#touch-it">Touch It</a>
       <a href="#know-it">Know It</a>
       <a href="#quick-answers">Quick answers</a>
-      <a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
@@ -37,22 +36,72 @@
         <p class="hero-intro">Clever things you can tap into. Discover gifts, keepsakes and useful products that connect the physical world to something more.</p>
         <a class="button button-dark" href="#touch-it">Explore what connects <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-art" aria-label="Illustration placeholder showing an NFC-enabled object and a phone">
-        <div class="hero-glow"></div>
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="illustration-tag"><span class="nfc-mark">)))</span><small>NFC HERE</small></div>
-        <div class="illustration-phone">
-          <div class="phone-camera"></div>
-          <div class="phone-screen">
-            <span class="screen-kicker">YOU TAPPED</span>
-            <div class="screen-icon"><span>↗</span></div>
-            <b>Something<br>opens up.</b>
-            <i></i><i></i><i></i>
+      <div class="hero-art" aria-label="Three-step illustration: tap an NFC sticker with a phone, then a digital experience or information opens">
+        <div class="tap-flow">
+          <div class="tap-step sticker-step">
+            <div class="tap-circle"><span class="nfc-symbol">)))</span></div>
+            <b>Tap point</b>
+            <small>A tiny NFC sticker</small>
+          </div>
+          <span class="flow-line" aria-hidden="true"></span>
+          <div class="tap-step phone-step">
+            <div class="tap-circle phone-circle">
+              <svg viewBox="0 0 100 100" role="img" aria-label="Phone tapping an NFC sticker">
+                <rect x="34" y="12" width="38" height="72" rx="8" fill="#263129" transform="rotate(10 53 48)"/>
+                <rect x="38" y="19" width="30" height="56" rx="4" fill="#f8f8ef" transform="rotate(10 53 48)"/>
+                <path d="M49 37q10-8 18 2m-22 5q15-13 27 2" fill="none" stroke="#8ca640" stroke-width="3" stroke-linecap="round"/>
+                <path d="M18 62q8-15 18-4l8 9q5 7-1 12l-8 7q-7 4-12-3L13 73q-4-6 5-11Z" fill="#e9b69a" stroke="#9d715b" stroke-width="1.5"/>
+                <path d="M31 62l8-12q3-4 6-1t-1 7l-4 8" fill="#e9b69a" stroke="#9d715b" stroke-width="1.5"/>
+                <path d="M17 47q-8-10 2-18m-9 24q-12-15 2-29" fill="none" stroke="#8ca640" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <b>Give it a tap</b>
+            <small>Bring your phone close</small>
+          </div>
+          <span class="flow-line" aria-hidden="true"></span>
+          <div class="tap-step result-step">
+            <div class="tap-circle result-circle">
+              <svg viewBox="0 0 100 100" role="img" aria-label="A digital page opening">
+                <rect x="22" y="18" width="56" height="64" rx="7" fill="#fffefa" stroke="#43502b" stroke-width="2"/>
+                <path d="M22 31h56" stroke="#43502b" stroke-width="2"/>
+                <circle cx="31" cy="25" r="2" fill="#9bb84a"/><circle cx="38" cy="25" r="2" fill="#9bb84a"/>
+                <rect x="32" y="42" width="36" height="19" rx="4" fill="#d9ef7b"/>
+                <path d="M34 69h31" stroke="#aab4a1" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <b>There it is</b>
+            <small>A page, message or info</small>
           </div>
         </div>
-        <span class="spark spark-a">✳</span><span class="spark spark-b">✳</span>
-        <span class="art-caption">Illustration placeholder · NFC to experience</span>
+        <p class="art-caption">One little tap. Your next step opens.</p>
       </div>
+    </section>
+
+    <section class="quick-answers" id="quick-answers" aria-labelledby="answers-title">
+      <div class="answers-heading">
+        <p class="eyebrow"><span></span> New to NFC?</p>
+        <h2 id="answers-title">A few things<br><em>worth knowing.</em></h2>
+        <p class="answers-intro">It's simpler than it sounds. Here's the short version.</p>
+      </div>
+      <div class="answer-list">
+        <article class="answer-item">
+          <span class="answer-icon">N</span>
+          <div><h3>What is NFC?</h3><p>Near Field Communication. It lets two devices exchange a small amount of information when they're held close together.</p></div>
+        </article>
+        <article class="answer-item">
+          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></span>
+          <div><h3>Do I need an app?</h3><p>No special app is needed for a standard NFC link. A compatible phone can open it using its built-in NFC capability.</p></div>
+        </article>
+        <article class="answer-item">
+          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0m-9 3a4 4 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>
+          <div><h3>Do I need internet?</h3><p>For an online page or experience, yes. Some basic information can instead be stored directly on the NFC tag and read without internet.</p></div>
+        </article>
+        <article class="answer-item">
+          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/><path d="M4 5v14"/></svg></span>
+          <div><h3>Is it like a QR code?</h3><p>They can both open a link, but they work differently. A QR code is scanned with a camera; NFC uses a short-range wireless tap, so there's no camera scan.</p></div>
+        </article>
+      </div>
+      <a class="faq-link" href="#contact">Have another question? Get in touch <span>↗</span></a>
     </section>
 
     <section class="choice-section" aria-labelledby="choose-title">
@@ -102,34 +151,6 @@
           </div>
         </article>
       </div>
-      <p class="custom-prompt">Looking for something a little different? <a href="#contact">Tell us what you have in mind <span>↗</span></a></p>
-    </section>
-
-    <section class="quick-answers" id="quick-answers" aria-labelledby="answers-title">
-      <div class="answers-heading">
-        <p class="eyebrow"><span></span> New to NFC?</p>
-        <h2 id="answers-title">A few things<br><em>worth knowing.</em></h2>
-        <p class="answers-intro">It's simpler than it sounds. Here's the short version.</p>
-      </div>
-      <div class="answer-list">
-        <article class="answer-item">
-          <span class="answer-icon">N</span>
-          <div><h3>What is NFC?</h3><p>Near Field Communication. It lets two devices exchange a small amount of information when they're held close together.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></span>
-          <div><h3>Do I need an app?</h3><p>No special app is needed for a standard NFC link. A compatible phone can open it using its built-in NFC capability.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0m-9 3a4 4 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>
-          <div><h3>Do I need internet?</h3><p>For an online page or experience, yes. Some basic information can instead be stored directly on the NFC tag and read without internet.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/><path d="M4 5v14"/></svg></span>
-          <div><h3>Is it like a QR code?</h3><p>They can both open a link, but they work differently. A QR code is scanned with a camera; NFC uses a short-range wireless tap, so there's no camera scan.</p></div>
-        </article>
-      </div>
-      <a class="faq-link" href="#contact">Have another question? Get in touch <span>↗</span></a>
     </section>
 
     <section class="contact-strip" id="contact">
