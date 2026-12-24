@@ -19,7 +19,7 @@ Open `index.html` in a browser. The Google Fonts stylesheet requires an internet
 
 - The homepage introduces NutsForConnecting as a broad physical-to-digital solutions business, not a single-product shop.
 - “Know It” and “Touch It” are presented as complementary experience types, not mutually exclusive product categories.
-- The current contact email in the homepage is a placeholder and must be confirmed before launch.
+- Contact details have intentionally been left out until the correct business contact channel is confirmed.
 - No customer data, authentication, payments, NFC provisioning or backend services are implemented yet.
 
 ## Next steps
