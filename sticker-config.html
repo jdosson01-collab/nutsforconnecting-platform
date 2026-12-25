@@ -37,6 +37,7 @@
 <label class="upload-field" id="audio-field" data-media="audio"><span class="upload-icon">♫</span><b>Add a voice note</b><small>A recording they can listen to.</small><input type="file" id="audio-upload" accept="audio/*"><span class="upload-action">Choose audio</span><span class="upload-result" id="audio-result">No audio selected</span></label>
 <label class="upload-field" id="video-field" data-media="video"><span class="upload-icon">▶</span><b>Add a video</b><small>A little moment they can watch.</small><input type="file" id="video-upload" accept="video/*"><span class="upload-action">Choose video</span><span class="upload-result" id="video-result">No video selected</span></label>
 </div>
+<div class="photo-selection-preview" id="photo-selection-preview" aria-live="polite"><span class="photo-preview-empty">Your selected photos will appear here.</span></div>
 <div class="storage-meter"><div><span>Selected files</span><b id="total-size">0 MB</b></div><div class="storage-track"><i id="storage-fill"></i></div><small>This is a size estimate from files selected on your device. Package limits and included storage are still to be defined.</small></div>
 </div>
 </section>
@@ -48,7 +49,16 @@
 </div>
 </section>
 <section class="builder-section builder-review" id="review-order"><div class="builder-section-head"><span class="builder-step">04</span><div><p class="eyebrow">BEFORE IT BECOMES A GIFT</p><h2>Take a <em>look.</em></h2><p>Check the sticker design and the digital page together. This is a working preview, not a final production proof.</p></div></div>
-<div class="final-preview-grid"><div class="final-sticker-preview"><span>YOUR STICKER</span><div id="final-sticker" class="sticker-art sticker-love"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i></div><p id="final-sticker-name">A little love</p></div><div class="final-phone-wrap"><span>WHAT THEY SEE AFTER THE TAP</span><div class="final-phone"><div class="final-phone-screen template-letter" id="final-phone-screen"><small>A LITTLE NOTE FOR YOU</small><div class="final-phone-photo" id="preview-photo"><span>♡</span></div><b id="preview-message">Wish I was there. ♡</b><div class="preview-media" id="preview-media">Your memories will appear here</div><small>made with love</small></div></div></div></div>
+<div class="recipient-preview-stage">
+<div class="recipient-preview-intro"><span class="preview-live-dot"></span><span>LIVE RECIPIENT PAGE PREVIEW</span><small>Scroll inside the phone · tap the gallery card to open it</small></div>
+<div class="recipient-phone"><div class="recipient-phone-top"><span></span><small>YOUR LITTLE MOMENT</small><span>•••</span></div>
+<div class="recipient-page template-letter" id="final-phone-screen">
+<div class="recipient-hero"><div class="recipient-hero-image" id="preview-photo"><span>♡</span></div><div class="recipient-hero-copy"><small id="recipient-kicker">A LITTLE SOMETHING FOR YOU</small><h3 id="recipient-heading">A little piece of me.</h3><p id="recipient-intro">For the moments when you wish I was a little closer.</p></div></div>
+<section class="recipient-message-block"><span class="recipient-section-label">A NOTE FROM ME</span><p id="preview-message">Wish I was there. ♡</p></section>
+<button class="recipient-gallery-link" id="open-preview-gallery" type="button"><span class="gallery-link-icon">▧</span><span><b>Our little moments</b><small id="gallery-link-caption">A few memories to look back on</small></span><strong>OPEN ↗</strong></button>
+<div class="recipient-extra-content" id="preview-extra-content"></div><div class="recipient-footer"><span>made with love</span><i>♡</i></div></div>
+<div class="recipient-gallery-overlay" id="recipient-gallery-overlay" hidden><div class="gallery-overlay-head"><div><small>YOUR LITTLE GALLERY</small><b>Our moments</b></div><button id="close-preview-gallery" type="button" aria-label="Close gallery">×</button></div><div class="recipient-gallery-grid" id="recipient-gallery-grid"><span class="gallery-placeholder">Your selected photos will appear here.</span></div></div></div>
+<div class="recipient-preview-caption"><b id="recipient-template-name">Love letter</b><span>This is a design preview. The finished page will adapt to the content selected.</span></div></div>
 <div class="order-summary"><div><p class="eyebrow">YOUR SELECTION</p><h3>Sticker gift summary</h3><p id="summary-sticker">Sticker: A little love</p><p id="summary-package">Content: A note from you</p><p id="summary-template">Page style: Love letter</p></div><div class="summary-price"><span>Estimated total</span><strong id="estimated-total">To be confirmed</strong><small>Pricing is not live yet. No payment or order will be taken here.</small></div></div>
 <div class="builder-next-note"><b>What happens next?</b><p>Once product limits, hosting periods and prices are confirmed, this flow can calculate a real total and take the customer through final proof approval and checkout.</p></div>
 </section>
