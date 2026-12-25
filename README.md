@@ -1,36 +1,31 @@
-# NutsForConnecting
+# HOVER storefront and connected-product prototype
 
-The NutsForConnecting website and platform.
+HOVER is a physical-products business with connected digital experiences. The public site is organised as an online shop; Touch It and Know It are product-experience collections, not separate businesses or mutually exclusive product types.
 
-## Current build
+## Current storefront
+- `index.html` — shop-first homepage, collection routes, searchable/filterable idea shelf, how HOVER works and quick answers.
+- `touch-it.html` — Touch It collection and product concept previews.
+- `know-it.html` — Know It collection introduction.
+- `miss-me.html` and `sticker-config.html` — existing If You Miss Me product exploration and configurator prototype.
+- `basket.html` — basket entry/empty state.
+- `account.html` — account area prototype.
+- `my-things.html` — customer product-management prototype.
+- `recipient.html`, `order-confirmation.html`, `orders.html` — recipient and order-flow demonstrations.
+- `styles.css` — shared design system; black/white/greys, Montserrat headings and DM Sans body text.
+- `script.js` — shared navigation and configurator/catalogue interactions.
+- `order-flow.js` — local-only demonstration order flow.
 
-The site uses semantic HTML, CSS and a small amount of JavaScript. It currently includes a responsive homepage and a separate Touch It experience page. It is deliberately dependency-free so the visual direction and messaging can be reviewed before choosing a larger application framework or adding backend services.
+## Brand and navigation
+- Brand: HOVER.
+- Tagline: “A little tap. A lot more.”
+- Existing circular two-stroke emblem is retained.
+- Monochrome black, white and greys; Montserrat for headings/brand and DM Sans for body copy.
+- Shared global navigation: Shop, Touch It, Know It, About, Help, Account and Basket.
+- My Things lives inside Account; it is not a global navigation destination.
 
-### Files
-- `index.html` — homepage structure and content
-- `touch-it.html` — Touch It experience page and product-discovery introduction
-- `styles.css` — shared visual system and responsive layouts
-- `script.js` — mobile navigation and current-year footer
+## Important current status
+This is a frontend prototype, not a production transactional shop. The product tiles on the homepage are existing concepts and are explicitly labelled in development/future concept. No unapproved prices, stock levels or product specifications have been invented.
 
-## Run locally
+The current account, basket and order flows are presentation/prototype screens. Authentication, shared customer database, production basket persistence, payment processing, order creation, media hosting and NFC provisioning are not connected. The local IndexedDB demonstration data must not be represented as cross-device customer data or migrated/deleted without an explicit data review.
 
-Open `index.html` in a browser. The Google Fonts stylesheet requires an internet connection; system sans-serif fallbacks are provided.
-
-## Important implementation notes
-
-- The homepage introduces NutsForConnecting as a broad physical-to-digital solutions business, not a single-product shop.
-- Touch It is one discovery route within the wider business, not the definition of the whole venture.
-- The Touch It page now includes an eight-card concept catalogue for layout testing; concepts remain unapproved and are not available for purchase.
-- “Know It” and “Touch It” are presented as complementary experience types, not mutually exclusive product categories.
-- Contact details have intentionally been left out until the correct business contact channel is confirmed.
-- No customer data, authentication, payments, NFC provisioning or backend services are implemented yet.
-
-## Next steps
-
-Review the visual direction and copy, confirm brand/contact details, then decide the production application and hosting architecture before adding platform features.
-
-
-Touch It catalogue
-- The Touch It route is a browseable catalogue prototype with eight concept placeholders drawn from the recorded opportunity inventory and the user's requested necklace and flip-in keychain examples.
-- Search and category filters are client-side prototype interactions. Product detail previews are concept-only; no pricing, checkout, stock, fulfilment or production claims are made.
-- Product illustrations are authored SVG/CSS placeholders, not photographs of manufactured stock.
+Production commerce and connected-product services must be selected and implemented before HOVER accepts real customer orders or personal content.
