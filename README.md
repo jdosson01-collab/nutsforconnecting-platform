@@ -28,3 +28,9 @@ Open `index.html` in a browser. The Google Fonts stylesheet requires an internet
 ## Next steps
 
 Review the visual direction and copy, confirm brand/contact details, then decide the production application and hosting architecture before adding platform features.
+
+
+Touch It catalogue
+- The Touch It route is a browseable catalogue prototype with eight concept placeholders drawn from the recorded opportunity inventory and the user's requested necklace and flip-in keychain examples.
+- Search and category filters are client-side prototype interactions. Product detail previews are concept-only; no pricing, checkout, stock, fulfilment or production claims are made.
+- Product illustrations are authored SVG/CSS placeholders, not photographs of manufactured stock.
