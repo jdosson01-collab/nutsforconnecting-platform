@@ -1,0 +1,226 @@
+# HOVER Commerce & Customer Platform Architecture
+
+Status: Proposed implementation baseline
+Date: 25 December 2026
+Purpose: Replace page-by-page thinking with one coherent commercial and customer platform.
+
+## 1. Product and business model
+
+HOVER is a business that designs and sells physical products and solutions. A digital experience may be included with a physical product, but the digital experience does not replace the product or the sale.
+
+The website must support a real commercial journey: discover a product, understand its specifications, select options, configure the included experience where applicable, add to a basket, pay, receive fulfilment, and then manage the connected product through a customer account.
+
+Touch It and Know It describe the intended product experience:
+- Touch It: the physical product opens a hosted online experience.
+- Know It: the product provides useful information, potentially including a limited offline-readable payload.
+- A product may combine both.
+
+They are not the complete business taxonomy and must not be used to force every product into a mutually exclusive technical category. The catalogue must also support the business's wider product categories/umbrellas. A product can be classified by its commercial category, business umbrella, and Touch It / Know It experience attributes independently.
+
+## 2. Three connected platform areas
+
+### A. Commerce storefront — public discovery and sales
+
+Public pages:
+- Home / shop landing page
+- Shop all
+- Product categories and collections
+- Touch It collection
+- Know It collection
+- Search and filtered results
+- Product detail pages
+- Product configuration / personalisation
+- Basket
+- Checkout
+- Order confirmation
+- About, delivery, returns, FAQs and contact/help
+
+Browsing and product research remain public. Visitors must be able to inspect product information, specifications, available choices, indicative/actual pricing and previews without first creating an account.
+
+The shop must support:
+- Search, category navigation, filters and sorting
+- Product cards with real product status and price
+- Product detail pages with images, description, specifications, what's included, options/variants, availability, delivery information and related products
+- Configurable products with validated option dependencies
+- Clear separation between physical-product choices and digital-experience choices
+- Basket persistence for returning customers
+- Quantity, variant and configuration editing in the basket
+- Discount/promotion support where commercially required
+- Checkout, payment status, order creation and customer communications
+- Order status and fulfilment tracking when integrations are available
+
+Do not show invented prices, stock, shipping promises, reviews or availability. Concepts remain labelled as concepts and cannot be represented as purchasable products until approved and commercially configured.
+
+### B. Customer account — relationship, purchases and management
+
+Account is the customer's identity and control area, not a sibling destination to My Things.
+
+Account entry points:
+- Header Account link/icon
+- Checkout sign-in/create-account step
+- Basket save/restore prompt where needed
+- Post-purchase account invitation or activation flow
+
+Customer account sections:
+- Overview / dashboard
+- My Orders
+- My Things
+- My Profile and addresses
+- Saved basket / saved items (where supported)
+- Sharing and permissions
+- Security, password and sessions
+- Support / help requests
+
+My Things is one section inside the account. It is the customer's collection of owned or managed connected products and experiences. It is not the login page, not the public shop and not a separate top-level destination.
+
+Purchaser, owner, administrator, contributor and recipient may be different people. The account model must preserve those roles. A recipient must not be forced to register merely to view an ordinary gift experience. A recipient may later be invited to contribute or accept ownership through a deliberate flow.
+
+### C. Connected product experience — what the tap opens
+
+Each physical product with a digital component has a stable experience address linked to its tag or other access method.
+
+The tap experience:
+- Is mobile-first and recipient-facing
+- Shows only content and actions appropriate to the visitor's permissions
+- Does not expose owner editing or account controls to ordinary recipients
+- Must remain available at the same address when the owner updates content
+- May have product-specific page structures, content types and presentation themes
+- Must support access rules where content is private or restricted
+
+Owners manage the experience from Account > My Things. Editing is not embedded as an accidental public link on the recipient page.
+
+## 3. Primary customer journeys
+
+### Browse and buy
+Shop → category/collection → product detail → choose physical options → configure digital experience (if included) → preview → basket → sign in/create account as required → delivery and payment → order confirmation.
+
+### Return customer
+Shop or Account → sign in → restore basket / view orders / continue configuration / manage My Things.
+
+### Gift purchaser and recipient
+Purchaser buys and configures the product → HOVER provisions the product and stable tap address → recipient taps and views the experience without needing an account → purchaser/owner can later update it through Account > My Things.
+
+### Information-led product
+Customer selects a Know It product → product detail explains what is stored on-tag and what requires a hosted page → selects required options → basket and checkout → owner/admin manages hosted information where applicable. Offline capability must be technically tested and stated accurately per product.
+
+## 4. Global navigation and page consistency
+
+Use one shared site header and footer across all public shop pages and all customer account pages.
+
+Desktop header:
+- HOVER logo → home/shop
+- Shop (all products)
+- Touch It
+- Know It
+- About
+- Help
+- Account
+- Basket icon with item count
+
+Mobile header:
+- HOVER logo
+- Basket icon
+- Accessible menu toggle
+- The same navigation destinations in the same order
+
+The active destination may be highlighted, but pages must not invent their own navigation menus. Product detail/configurator pages retain the shared global header. Account pages may add a secondary account navigation inside the account area, not replace the global navigation.
+
+Remove My Things from global navigation. It lives under Account. Remove page-specific navigation variations and inconsistent promotional/banner systems. Each page uses the same global structure; page-specific hero copy and calls to action may vary according to the page's job.
+
+## 5. Product information model
+
+A product record must separate:
+- Commercial identity: name, slug, description, category, business umbrella, status
+- Media: gallery images, diagrams, video where available
+- Commercial data: price, tax treatment, SKU, stock/lead time, shipping class
+- Physical specification: materials, dimensions, finish, included components, care, compatibility
+- Variants/options: size, colour, finish, personalisation, quantities and dependencies
+- Digital experience: Touch It / Know It / combination; included experience; content types; themes; storage allowance; privacy; ownership and permissions
+- NFC/connection: tag or connection method, encoding/provisioning status, stable destination
+- Operations: production method, supplier, quality checks, fulfilment and support policy
+- Lifecycle: idea, validation, approved, active, paused, retired
+
+The catalogue must not be hard-coded as unrelated cards in each page. Product listings, filters, detail pages, basket lines and order records should all use the same product data source.
+
+## 6. Core data entities
+
+At minimum, the production platform will need related records for:
+- Customer accounts and authentication identities
+- Customer profiles and addresses
+- Products, SKUs, variants and configurable options
+- Carts and cart lines
+- Orders, order lines, payments, refunds and fulfilment events
+- Product configurations and customer-submitted content
+- Connected experiences and stable public identifiers/URLs
+- NFC tags / serialised physical units and provisioning records
+- Media files and storage accounting
+- Owners, administrators, contributors, recipients and invitations
+- Support requests, audit events and consent records
+
+A product order line must preserve the exact product/variant/configuration purchased at that time. Later catalogue changes must not silently rewrite an existing customer's order or product entitlement.
+
+## 7. Technical boundaries and implementation rules
+
+The current repository is a static HTML/CSS/JavaScript prototype. Its IndexedDB order flow and sessionStorage email check are local demonstrations, not shared commerce, authentication or customer data services.
+
+Do not present these prototypes as real:
+- Login or registration
+- Password reset or account security
+- Shared baskets
+- Payment processing
+- Order submission or fulfilment
+- Customer-wide My Things
+- Online media hosting
+- NFC provisioning or stable production URLs
+
+The production architecture must select and verify:
+- Commerce/order engine
+- Authentication and account service
+- Database and data access rules
+- Media/object storage and delivery
+- Payment provider suitable for South African commerce
+- Email/SMS notifications
+- Hosting/runtime and deployment configuration
+- NFC provisioning and URL resolution
+- Backups, monitoring, audit and recovery
+
+Cloudflare is currently part of the hosting/deployment workflow, but repository access alone does not establish which Cloudflare products, databases, storage buckets or bindings are configured. Verify the actual account resources before designing integrations around assumed services.
+
+Security requirements:
+- Never store raw passwords.
+- Enforce server-side authorisation for every owner/admin/contributor action.
+- Do not trust a browser-stored email address or client-side session flag as identity.
+- Validate product configurations and prices on the server before checkout.
+- Verify payment provider callbacks server-side.
+- Keep recipient/public access separate from owner management access.
+- Protect uploaded media and private experiences with explicit access rules.
+- Keep an audit trail for ownership, permission and content changes.
+
+## 8. Implementation sequence
+
+1. Approve this information architecture and navigation model.
+2. Refactor the existing prototype into a consistent storefront shell: shared header/footer, shop landing, collection pages, product cards and product detail structure. Keep concept products visibly non-purchasable until approved.
+3. Define the product catalogue schema and configuration rules so Touch It, Know It and other business umbrellas can coexist without duplicating product logic.
+4. Select and verify the production commerce, authentication, database, storage and payment architecture before implementing real accounts or checkout.
+5. Build the basket and checkout against server-validated product data and real order/payment services.
+6. Build customer Account with My Orders and My Things as sections.
+7. Build the connected experience runtime, owner editor, sharing/permissions and NFC provisioning.
+8. Test the complete purchaser, owner, contributor and recipient journeys on mobile and desktop before launch.
+
+## 9. Existing prototype assets to preserve and reassess
+
+- The HOVER brand system and emblem direction
+- The product-specific configurator work in sticker-config.html
+- The recipient experience templates and preview work
+- The existing product/concept descriptions as an opportunity inventory, not as approved live products
+- The current mobile navigation work, subject to replacing page-specific navigation with the shared system
+
+Do not delete local IndexedDB demo data or imply it has been migrated. Do not remove existing product ideas merely because they are not part of the first launch.
+
+## 10. Current known limitations
+
+- No production authentication, commerce backend, payment integration, shared customer database, online media hosting or NFC provisioning is implemented.
+- Current product cards are concept placeholders and some interactions are preview-only.
+- The current Account and My Things pages are separate prototypes and must be consolidated into the customer-account hierarchy.
+- The current global navigation differs between pages and must be standardised.
+- The available Business Bible in the Library is version 0.5. Reconcile this architecture against the user's newer Business Bible version 8 when it is supplied; do not silently treat older document wording as newer decisions.
