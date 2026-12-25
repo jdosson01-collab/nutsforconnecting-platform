@@ -14,7 +14,7 @@
    const label=sticker==="little-love"?"<small>IF YOU</small><b>MISS<br>ME</b><i>♡</i>":sticker==="you-and-me"?"<i>♡</i><b>YOU<br>+ ME</b><small>ALWAYS</small>":sticker==="tap-here"?"<b>YOUR<br>PERSON</b><i>↗</i><small>TAP HERE</small>":sticker==="soft-note"?"<i>♡</i><b>a little<br>piece of me</b><small>FOR YOU</small>":sticker==="minimal"?"<b>♡</b><small>JUST TAP</small>":"<small>MADE FOR</small><b>"+escapeHTML(custom||"YOUR PERSON")+"</b><i>♡</i>";
    el.innerHTML=label;
   });
-  q("#final-sticker-name").textContent=stickerNames[sticker];q("#summary-sticker").textContent="Sticker: "+stickerNames[sticker];
+  if(q("#final-sticker-name"))q("#final-sticker-name").textContent=stickerNames[sticker];q("#summary-sticker").textContent="Sticker: "+stickerNames[sticker];
  }
  document.querySelectorAll("[data-sticker]").forEach(btn=>btn.addEventListener("click",()=>{sticker=btn.dataset.sticker;setSelected("[data-sticker]","data-sticker",sticker);q("#custom-word-wrap").hidden=sticker!=="personal";stickerMarkup();}));
  q("#sticker-custom-word")?.addEventListener("input",stickerMarkup);
