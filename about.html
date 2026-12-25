@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Get to know HOVER: thoughtful physical products with more to discover through a simple tap.">
+<title>About HOVER — A little tap. A lot more.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script><script src="hover-cart.js" defer></script>
+<style>
+.about-hero{padding:clamp(64px,9vw,120px) 9vw 86px;background:#f3f3f3;display:grid;grid-template-columns:1.1fr .9fr;gap:8%;align-items:center}
+.about-hero h1{font:800 clamp(48px,7vw,88px)/.98 Montserrat,sans-serif;letter-spacing:-.065em;margin:18px 0 24px;max-width:760px}
+.about-hero h1 em,.about-section h2 em{font-style:normal;color:#777}
+.about-hero-copy>p:last-child{max-width:570px;font-size:17px;line-height:1.7;color:#555}
+.about-orbit{min-height:310px;position:relative;display:grid;place-items:center}
+.about-orbit:before,.about-orbit:after{content:"";position:absolute;border:1px solid #c8c8c8;border-radius:50%;width:280px;height:280px}
+.about-orbit:after{width:220px;height:330px;transform:rotate(54deg)}
+.about-mark{width:142px;height:142px;border:1px solid #111;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:12px;background:#fff;position:relative;z-index:1;box-shadow:0 18px 45px #0000000c}
+.about-mark i{display:block;width:17px;height:58px;border:2px solid #111;border-radius:20px;transform:rotate(28deg)}
+.about-mark i+ i{transform:rotate(28deg) translateY(8px)}
+.about-orbit small{position:absolute;bottom:2px;font:700 9px Montserrat,sans-serif;letter-spacing:1.6px;color:#777}
+.about-section{padding:82px 9vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:start}
+.about-section h2{font:800 clamp(34px,4.2vw,54px)/1.08 Montserrat,sans-serif;letter-spacing:-.05em;margin:12px 0}
+.about-section .about-copy{font-size:16px;line-height:1.8;color:#555;max-width:720px}
+.about-copy p{margin:0 0 18px}
+.about-pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#ddd;border:1px solid #ddd}
+.about-pillar{background:#fff;padding:28px;min-height:190px}
+.about-pillar span{font:700 10px Montserrat,sans-serif;color:#888;letter-spacing:1px}
+.about-pillar h3{font:700 19px Montserrat,sans-serif;margin:18px 0 8px}
+.about-pillar p{font-size:14px;line-height:1.65;color:#666;margin:0}
+.about-last{padding:70px 9vw;background:#f3f3f3;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.about-last h2{font:800 clamp(30px,4vw,48px)/1.1 Montserrat,sans-serif;letter-spacing:-.05em;margin:8px 0}
+.about-last p{color:#666;max-width:470px;font-size:15px}
+.about-last a{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:15px 22px;font:700 11px Montserrat,sans-serif;white-space:nowrap}
+@media(max-width:700px){.about-hero{grid-template-columns:1fr;padding:58px 6vw 45px;gap:20px}.about-hero h1{font-size:clamp(48px,13vw,68px)}.about-orbit{min-height:260px}.about-orbit:before{width:230px;height:230px}.about-orbit:after{width:180px;height:270px}.about-section{padding:55px 6vw;grid-template-columns:1fr;gap:22px}.about-pillars{grid-template-columns:1fr}.about-pillar{min-height:0}.about-last{padding:52px 6vw;display:block}.about-last a{margin-top:15px}}
+</style>
+</head>
+<body class="about-page">
+<header class="site-header">
+ <a class="brand" href="index.html" aria-label="HOVER home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+ <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Shop</a><a href="touch-it.html">Touch It</a><a href="know-it.html">Know It</a><a class="active" href="about.html" aria-current="page">About</a><a href="index.html#help">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a></nav>
+</header>
+<main>
+ <section class="about-hero"><div class="about-hero-copy"><p class="eyebrow"><span></span> A LITTLE MORE ABOUT US</p><h1>Real things.<br><em>More to discover.</em></h1><p>HOVER brings physical products and connected experiences together. The things you give, keep or use can hold a little more than meets the eye.</p></div><div class="about-orbit" aria-hidden="true"><div class="about-mark"><i></i><i></i></div><small>A LITTLE TAP. A LOT MORE.</small></div></section>
+ <section class="about-section"><div><p class="eyebrow"><span></span> THE IDEA</p><h2>Something useful, personal or <em>unexpected.</em></h2></div><div class="about-copy"><p>We believe a physical object can be the beginning of a bigger experience. A keepsake can open a memory. A gift can carry a message. An everyday item can make useful information easier to reach.</p><p>That is what HOVER is about: bringing the physical and digital together in ways that feel simple, considered and genuinely useful.</p></div></section>
+ <section class="about-section" style="background:#f7f7f7"><div><p class="eyebrow"><span></span> TWO WAYS TO EXPLORE</p><h2>Different things.<br><em>One simple idea.</em></h2></div><div class="about-pillars"><article class="about-pillar"><span>01 / TOUCH IT</span><h3>Make it personal.</h3><p>Thoughtful gifts, keepsakes and moments with something extra to share or remember.</p></article><article class="about-pillar"><span>02 / KNOW IT</span><h3>Make it useful.</h3><p>Practical products that bring information, access or helpful details closer when they are needed.</p></article></div></section>
+ <section class="about-section"><div><p class="eyebrow"><span></span> HOW IT CONNECTS</p><h2>A small tap. A new <em>layer.</em></h2></div><div class="about-copy"><p>Many HOVER products use NFC — a short-range wireless technology that lets a compatible phone read a small chip when it is brought close to the touchpoint.</p><p>Depending on the product, that tap can open a web page with a message, media, instructions or other connected information. No special app is needed for a standard web-link experience. The product details explain what each item includes and how its connected features work.</p></div></section>
+ <section class="about-last"><div><p class="eyebrow"><span></span> FIND YOUR HOVER</p><h2>Start with something<br>that catches your eye.</h2><p>Explore the collections and see where a little tap can take you.</p></div><a href="index.html#shop-collections">Explore the shop ↗</a></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a><span>A little tap. A lot more.</span><span>© <span id="year"></span> HOVER</span></footer>
+</body></html>
