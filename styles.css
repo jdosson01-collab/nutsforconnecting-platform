@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 :root {
   --ink:#171d19; --muted:#68736b; --paper:#f5f4ee; --white:#fffefa;
   --lime:#d9ef7b; --olive:#81963e; --line:rgba(23,29,25,.14);
@@ -478,7 +479,7 @@ body{background:var(--paper);color:var(--ink)}
 
 /* HOVER monochrome brand system — Dec 2026
    The parent brand stays neutral; individual recipient templates may retain their own personality. */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
 :root {
   color-scheme: light;
   --ink: #171717;
