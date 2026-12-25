@@ -817,3 +817,109 @@ body{font-family:var(--hover-body);font-size:15px;line-height:1.6;color:#171717}
  .shop-explain-refined .explain-steps{grid-template-columns:1fr;gap:12px}
  .shop-intro-strip-refined{gap:16px;font-size:9px}
 }
+
+
+/* HOVER shared typography and spacing system — December refinement */
+:root{
+ --hover-text-body:14px;--hover-text-small:12px;--hover-text-caption:11px;
+ --hover-text-h1:clamp(38px,4.2vw,54px);--hover-text-h2:clamp(29px,3vw,36px);
+ --hover-text-h3:19px;--hover-space-section:clamp(58px,7vw,88px);
+ --hover-font-display:"Space Grotesk","DM Sans",sans-serif;
+ --hover-font-body:"DM Sans",Arial,sans-serif;
+ --hover-font-editorial:"Instrument Serif",Georgia,serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--hover-font-body);font-size:var(--hover-text-body);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5,h6{font-family:var(--hover-font-display);font-weight:600;text-wrap:balance}
+h1{font-size:var(--hover-text-h1);line-height:1.04;letter-spacing:-.055em}
+h2{font-size:var(--hover-text-h2);line-height:1.08;letter-spacing:-.045em}
+h3{font-size:var(--hover-text-h3);line-height:1.2;letter-spacing:-.025em}
+p,li{font-size:var(--hover-text-body);line-height:1.7}
+.site-header{min-height:72px}
+.brand-name{font-family:var(--hover-font-display);font-size:19px;letter-spacing:-1px}
+.site-nav,.site-nav a{font-size:12px}
+.eyebrow{font-size:9px;line-height:1.45;letter-spacing:1.65px;font-weight:700}
+/* Page hero scale */
+.hero h1,.touch-hero h1,.miss-hero h1,.catalog-hero h1,.about-hero h1,
+.account-hero h1,.basket-hero h1,.checkout-hero h1,.delivery-hero h1,
+.builder-hero h1,.my-things-hero h1{font-size:var(--hover-text-h1);line-height:1.04;letter-spacing:-.055em}
+.hero-intro,.touch-hero>p,.miss-hero>p,.catalog-hero>p,.about-hero>p{font-size:15px;line-height:1.75;max-width:590px}
+/* Shared section heading hierarchy */
+.choice-heading h2,.answers-heading h2,.touch-principle h2,.touch-pathways-heading h2,
+.touch-how h2,.miss-feeling-copy h2,.miss-section-head h2,.miss-experience h2,
+.builder-section-head h2,.catalog-heading h2,.shop-section-heading h2,
+.explain-intro h2,.contact-strip h2{font-size:var(--hover-text-h2);line-height:1.08;letter-spacing:-.045em}
+.choice-heading>p,.answers-intro,.touch-principle p,.touch-pathways-heading>p,
+.miss-section-head>p,.catalog-heading>p,.shop-section-heading>p,
+.builder-section-head>p{font-size:13px;line-height:1.7}
+/* Cards, product names and descriptions */
+.choice-content h3,.pathway-copy h3,.answer-item h3,.miss-item-copy h3,
+.collection-copy h3,.shop-product-copy h3,.product-info h3{font-size:17px;line-height:1.25;letter-spacing:-.025em}
+.choice-content p,.pathway-copy p,.answer-item p,.miss-item-copy p,
+.collection-copy p,.shop-product-copy p,.product-info p{font-size:12px;line-height:1.65}
+.choice-index,.product-state,.product-meta,.miss-item-type,.catalog-count{font-size:9px;letter-spacing:1px}
+/* FAQ and helper text: legible, not microcopy */
+.faq-link,.faq-link span,.explain-faq summary{font-size:13px;line-height:1.5}
+.explain-faq details p,.faq-answer,.faq-item p,.answer-item p{font-size:12px;line-height:1.7}
+/* Account, configurator and checkout controls */
+label,.form-label{font-size:12px;line-height:1.5;font-weight:600}
+input,select,textarea{font-size:14px;line-height:1.45}
+button,.button{font-size:12px;line-height:1.35;font-weight:600}
+.form-help,.field-hint,.form-note,.checkout-note{font-size:11px;line-height:1.6}
+.checkout-section h2,.account-panel h2,.basket-section h2,.delivery-panel h2{font-size:21px;line-height:1.2}
+.site-footer{font-size:11px;line-height:1.6}
+.site-footer p,.site-footer a{font-size:11px}
+/* Consistent section rhythm */
+.choice-section,.quick-answers,.touch-principle,.touch-pathways,.touch-how,
+.miss-items,.miss-experience,.shop-collections,.shop-products,.shop-explain-refined{
+ padding-top:var(--hover-space-section);padding-bottom:var(--hover-space-section)
+}
+.choice-heading,.answers-heading,.touch-pathways-heading,.miss-section-head,
+.catalog-heading,.shop-section-heading{margin-bottom:28px}
+.choice-grid,.shop-product-grid,.shop-collection-grid{row-gap:20px}
+/* Homepage: smaller, more coherent type hierarchy */
+.hover-shop-home .shop-hero-copy h1{font-size:clamp(48px,5.6vw,66px);line-height:.99;letter-spacing:-.065em}
+.hover-shop-home .hero-lead{font-size:15px;line-height:1.7;max-width:470px}
+.hover-shop-home .hero-value{font-size:11px;line-height:1.6}
+.hover-shop-home .shop-section-heading h2,.hover-shop-home .explain-intro h2{font-size:clamp(30px,3.2vw,38px);line-height:1.08;letter-spacing:-.045em}
+.hover-shop-home .shop-section-heading>p{font-size:13px;line-height:1.7}
+.hover-shop-home .collection-copy h3{font-size:18px}
+.hover-shop-home .collection-copy p,.hover-shop-home .shop-product-copy p{font-size:12px;line-height:1.65}
+.hover-shop-home .shop-product-copy h3{font-size:16px}
+.hover-shop-home .shop-catalog-note,.hover-shop-home .shop-no-results{font-size:11px}
+.hover-shop-home .explain-intro>p:not(.eyebrow),.hover-shop-home .explain-steps p{font-size:12px;line-height:1.7}
+.hover-shop-home .explain-steps h3{font-size:15px}
+.hover-shop-home .explain-faq summary{font-size:12px}
+.hover-shop-home .explain-faq details p{font-size:11px;line-height:1.65}
+.hover-shop-home .shop-proof{font-size:9px}
+/* Configurator: controls compact, section titles consistent */
+.sticker-builder-page .builder-section-head h2{font-size:22px;line-height:1.2}
+.sticker-builder-page .builder-section-head>p{font-size:12px;line-height:1.65}
+.sticker-builder-page .content-package>b{font-size:13px}
+.sticker-builder-page .content-package p,.sticker-builder-page .sticker-design-desc{font-size:11px;line-height:1.5}
+.sticker-builder-page .sticker-design-name{font-size:10px}
+.sticker-builder-page .builder-progress span{font-size:9px}
+.sticker-builder-page .builder-progress span b{font-size:11px}
+@media(max-width:760px){
+ :root{--hover-text-h1:clamp(34px,9vw,44px);--hover-text-h2:clamp(26px,7vw,32px);--hover-text-h3:17px;--hover-space-section:52px}
+ body{font-size:14px}
+ .hero-intro,.touch-hero>p,.miss-hero>p,.catalog-hero>p,.about-hero>p{font-size:14px}
+ .site-header{min-height:66px}
+ .choice-heading,.answers-heading,.touch-pathways-heading,.miss-section-head,.catalog-heading,.shop-section-heading{margin-bottom:22px}
+ .choice-grid,.shop-product-grid,.shop-collection-grid{row-gap:14px}
+ .hover-shop-home .shop-hero-copy h1{font-size:clamp(42px,11vw,54px);line-height:1}
+ .hover-shop-home .shop-section-heading h2,.hover-shop-home .explain-intro h2{font-size:30px}
+ .hover-shop-home .shop-collection-card .collection-copy h3{font-size:16px}
+ .hover-shop-home .shop-product-copy h3{font-size:14px}
+ .hover-shop-home .shop-product-copy p{font-size:11px}
+ .hover-shop-home .explain-faq summary{font-size:12px}
+ .hover-shop-home .explain-faq details p{font-size:11px}
+}
+@media(max-width:420px){
+ :root{--hover-text-h1:34px;--hover-text-h2:26px;--hover-space-section:44px}
+ .hover-shop-home .shop-hero-copy h1{font-size:42px}
+ .hover-shop-home .hero-lead{font-size:14px}
+ .hover-shop-home .shop-product-copy h3{font-size:13px}
+ .hover-shop-home .shop-product-copy p{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
