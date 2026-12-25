@@ -92,7 +92,7 @@ Owners manage the experience from Account > My Things. Editing is not embedded a
 ## 3. Primary customer journeys
 
 ### Browse and buy
-Shop → category/collection → product detail → choose physical options → configure digital experience (if included) → preview → basket → sign in/create account as required → delivery and payment → order confirmation.
+Shop → category/collection → product detail → choose physical options → configure digital experience (if included) → preview → basket → sign in/create account as required → customer details and delivery address → courier quote → payment → order confirmation.
 
 ### Return customer
 Shop or Account → sign in → restore basket / view orders / continue configuration / manage My Things.
