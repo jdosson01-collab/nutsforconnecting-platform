@@ -1,3 +1,5 @@
+/* Shared mobile navigation for every page using the HOVER site header. */
+(()=>{const button=document.querySelector(".menu-toggle"),nav=document.querySelector(".site-nav");if(!button||!nav)return;const close=()=>{nav.classList.remove("open");button.setAttribute("aria-expanded","false");button.setAttribute("aria-label","Open navigation");};button.addEventListener("click",()=>{const open=button.getAttribute("aria-expanded")!=="true";nav.classList.toggle("open",open);button.setAttribute("aria-expanded",String(open));button.setAttribute("aria-label",open?"Close navigation":"Open navigation");});nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",close));document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});})();
 /* Sticker configurator: local-only prototype interactions. */
 (() => {
  const root=document.querySelector(".sticker-builder-page"); if(!root)return;
