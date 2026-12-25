@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your HOVER account</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.account-shell{max-width:1080px;margin:48px auto 80px;padding:0 24px}
+.account-heading{max-width:650px;margin-bottom:30px}
+.account-heading h1{font:800 clamp(38px,6vw,58px)/1 var(--display);letter-spacing:-3px;margin:0 0 12px}
+.account-heading p{color:var(--muted);line-height:1.7;font-size:14px}
+.account-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:start}
+.account-menu,.account-content{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px}
+.account-menu{display:grid;gap:7px}
+.account-menu button{border:0;background:transparent;text-align:left;padding:13px 12px;border-radius:8px;font:600 12px var(--body);color:var(--ink);cursor:pointer}
+.account-menu button[aria-selected=true]{background:#e9eddd}
+.account-content{padding:clamp(20px,4vw,36px);min-height:410px}
+.account-content h2{font:750 25px var(--display);letter-spacing:-.8px;margin:0 0 8px}
+.account-copy{font-size:12px;color:var(--muted);line-height:1.7;margin:0 0 23px;max-width:570px}
+.account-form{max-width:470px}
+.account-form label{display:block;font-size:11px;font-weight:700;margin:16px 0 7px}
+.account-form input{width:100%;padding:13px;border:1px solid var(--line);border-radius:7px;background:white;font:14px var(--body)}
+.account-form .button{margin-top:20px;border:0;cursor:pointer}
+.account-small{font-size:11px;color:var(--muted);line-height:1.6;margin-top:16px}
+.account-inline{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:11px}
+.account-inline button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer;font:600 11px var(--body)}
+.account-callout{background:#f0f1e9;border-radius:9px;padding:15px 17px;margin-top:25px;font-size:11px;line-height:1.65;color:#59634f}
+.account-callout strong{display:block;color:var(--ink);margin-bottom:4px}
+.account-security-row{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}
+.account-security-row:last-child{border-bottom:0}
+.account-security-row b{font:700 13px var(--display)}
+.account-security-row p{font-size:11px;color:var(--muted);margin:5px 0 0;line-height:1.5}
+.account-security-row button{border:1px solid var(--line);background:white;border-radius:5px;padding:9px 12px;font:600 10px var(--body);white-space:nowrap;cursor:pointer}
+.account-state{font-size:11px;color:#7b5a26;line-height:1.6;margin-top:18px}
+.account-panel[hidden]{display:none}
+@media(max-width:680px){.account-shell{margin-top:34px;padding:0 17px}.account-layout{grid-template-columns:1fr;gap:12px}.account-menu{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px}.account-menu button{padding:11px 8px;text-align:center;font-size:10px}.account-content{min-height:360px}.account-security-row{align-items:flex-start}.account-security-row button{font-size:9px}}
+</style>
+<script src="account.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i></span><span class="brand-name">HOVER</span></a>
+<nav class="site-nav"><a href="touch-it.html">Touch It</a><a href="index.html#know-it">Know It</a><a href="my-things.html">My Things</a></nav>
+</header>
+<main class="account-shell">
+<div class="account-heading">
+<p class="eyebrow">YOUR HOVER ACCOUNT</p>
+<h1>Your space.<br><em>Your things.</em></h1>
+<p>Sign in to manage your connected products, memories and account details. Your HOVER account will bring them together in one place.</p>
+</div>
+<div class="account-layout">
+<nav class="account-menu" aria-label="Account sections" role="tablist">
+<button type="button" role="tab" data-panel="signin" aria-selected="true">Sign in</button>
+<button type="button" role="tab" data-panel="register" aria-selected="false">Create account</button>
+<button type="button" role="tab" data-panel="forgot" aria-selected="false">Forgot password</button>
+<button type="button" role="tab" data-panel="security" aria-selected="false">Password & security</button>
+</nav>
+<section class="account-content">
+<section class="account-panel" id="panel-signin" role="tabpanel">
+<h2>Welcome back.</h2><p class="account-copy">Sign in to open your HOVER collection and manage the experiences connected to your products.</p>
+<form class="account-form" data-demo-form>
+<label for="signin-email">Email address</label><input id="signin-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<label for="signin-password">Password</label><input id="signin-password" type="password" autocomplete="current-password" placeholder="Your password" required>
+<button class="button button-dark" type="submit">Sign in <span>→</span></button>
+</form>
+<div class="account-inline"><button type="button" data-go="forgot">Forgot your password?</button><button type="button" data-go="register">Create an account</button></div>
+</section>
+<section class="account-panel" id="panel-register" role="tabpanel" hidden>
+<h2>Create your HOVER account.</h2><p class="account-copy">One account for the products and digital experiences you own. You will be able to add products to your collection as you get them.</p>
+<form class="account-form" data-demo-form>
+<label for="register-name">Your name</label><input id="register-name" type="text" autocomplete="name" placeholder="Name" required>
+<label for="register-email">Email address</label><input id="register-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<label for="register-password">Create a password</label><input id="register-password" type="password" autocomplete="new-password" placeholder="Create a password" required>
+<label for="register-confirm">Confirm password</label><input id="register-confirm" type="password" autocomplete="new-password" placeholder="Enter it again" required>
+<button class="button button-dark" type="submit">Create account <span>→</span></button>
+</form>
+</section>
+<section class="account-panel" id="panel-forgot" role="tabpanel" hidden>
+<h2>Let's get you back in.</h2><p class="account-copy">Enter the email address on your account. In the finished system, we'll send you a secure password-reset link.</p>
+<form class="account-form" data-demo-form>
+<label for="reset-email">Email address</label><input id="reset-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="button button-dark" type="submit">Send reset link <span>→</span></button>
+</form>
+<p class="account-small">For security, the live system will use a time-limited reset link and won't reveal whether an email address has an account.</p>
+</section>
+<section class="account-panel" id="panel-security" role="tabpanel" hidden>
+<h2>Password & security.</h2><p class="account-copy">The controls below are part of the customer account design. They will be connected to secure account services before launch.</p>
+<div class="account-security-row"><div><b>Change password</b><p>Update your current password after signing in.</p></div><button type="button" data-go="change-password">Change</button></div>
+<div class="account-security-row"><div><b>Forgotten password</b><p>Recover access using a secure, time-limited reset link.</p></div><button type="button" data-go="forgot">Reset password</button></div>
+<div class="account-security-row"><div><b>Sign-in sessions</b><p>Review and sign out of other devices.</p></div><button type="button" data-demo-notice>Coming with account services</button></div>
+<div class="account-callout"><strong>Account protection</strong>Passwords will be securely hashed by the authentication service. HOVER will not store readable passwords. Reset tokens and active sessions will be handled server-side.</div>
+</section>
+<section class="account-panel" id="panel-change-password" role="tabpanel" hidden>
+<h2>Change your password.</h2><p class="account-copy">Choose a new password for your HOVER account.</p>
+<form class="account-form" data-demo-form>
+<label for="current-password">Current password</label><input id="current-password" type="password" autocomplete="current-password" required>
+<label for="new-password">New password</label><input id="new-password" type="password" autocomplete="new-password" required>
+<label for="confirm-password">Confirm new password</label><input id="confirm-password" type="password" autocomplete="new-password" required>
+<button class="button button-dark" type="submit">Update password <span>→</span></button>
+</form>
+</section>
+<p class="account-state" id="account-state" aria-live="polite">Preview only: account services are not connected. Do not enter a real password or personal account details here.</p>
+</section>
+</div>
+</main>
+</body>
+</html>
