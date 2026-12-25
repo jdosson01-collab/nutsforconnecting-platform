@@ -418,3 +418,47 @@ body{background:var(--paper);color:var(--ink)}
 .recipient-page.template-minimal .recipient-message-block{border:0;text-align:center;padding:15px 5px}.recipient-page.template-minimal .recipient-gallery-link{background:transparent;border-color:#e3d9ce}
 .recipient-preview-caption{display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:12px;text-align:center}.recipient-preview-caption b{font:700 13px Georgia,serif;color:#634d3b}.recipient-preview-caption span{font-size:8px;color:#998879}
 @media(max-width:680px){.recipient-preview-stage{padding:13px 8px}.recipient-preview-intro small{width:100%;margin-left:14px}.recipient-phone{height:530px}.selected-photo-thumb,.selected-photo-thumb img{width:68px}.selected-photo-thumb img{height:68px}}
+
+
+/* Three distinct recipient-page art directions. */
+.recipient-template-brand{display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 0 4px}
+.recipient-template-brand span{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#f0e3d7;color:#946e52;font-size:11px}
+.recipient-template-brand small{font-size:6px;letter-spacing:1.3px;color:#a17d61;font-weight:800}
+.recipient-page.template-letter{background:#fffaf4;padding-left:17px;padding-right:17px}
+.template-letter .recipient-hero{padding-top:9px}
+.template-letter .recipient-hero-image{height:135px;border-radius:5px}
+.template-letter .recipient-hero-copy{padding:13px 7px 5px}
+.template-letter .recipient-hero-copy h3{font:italic 24px/1.12 Georgia,serif}
+.template-letter .recipient-message-block{padding:14px 4px;border-top:1px solid #e8ddd1;border-bottom:0}
+.template-letter .recipient-message-block p{font:13px/1.65 Georgia,serif;color:#695444}
+.template-letter .recipient-gallery-link{background:#f5eee6;border-color:#eadfd3}
+.recipient-page.template-gallery{background:#eef0e9;padding-left:12px;padding-right:12px}
+.template-gallery .recipient-template-brand{justify-content:flex-start;padding-left:4px}
+.template-gallery .recipient-template-brand span{background:#dce3d4;color:#5e7055}
+.template-gallery .recipient-hero{display:flex;flex-direction:column;padding:8px 0 12px}
+.template-gallery .recipient-hero-image{order:2;height:178px;border-radius:3px}
+.template-gallery .recipient-hero-copy{order:1;text-align:left;padding:5px 3px 13px}
+.template-gallery .recipient-hero-copy small{color:#75816b}
+.template-gallery .recipient-hero-copy h3{font:700 25px/1.05 Georgia,serif;color:#46533f;margin:6px 0}
+.template-gallery .recipient-hero-copy p{margin:0;max-width:none;text-align:left;color:#77806f}
+.template-gallery .recipient-message-block{background:#f8f8f3;border:0;border-radius:5px;padding:13px;margin:0 0 11px}
+.template-gallery .recipient-message-block p{font:11px/1.6 var(--body);color:#5d6655}
+.template-gallery .recipient-gallery-link{background:#dfe6d8;border:0;border-radius:4px;margin:8px 0 13px;color:#48543f}
+.template-gallery .gallery-link-icon{background:#cbd7c2;color:#506148}
+.template-gallery .recipient-extra-content>div{background:#f8f8f3}
+.recipient-page.template-minimal{background:#fbf8f3;padding-left:20px;padding-right:20px}
+.template-minimal .recipient-template-brand{padding:22px 0 13px}
+.template-minimal .recipient-template-brand span{background:transparent;font-size:18px}
+.template-minimal .recipient-hero{padding:10px 0 20px}
+.template-minimal .recipient-hero-image{height:145px;border-radius:0;background:#eee5dc}
+.template-minimal .recipient-hero-copy{padding:17px 3px 4px}
+.template-minimal .recipient-hero-copy h3{font:italic 25px/1.2 Georgia,serif;color:#6c5748}
+.template-minimal .recipient-hero-copy p{font:10px/1.6 Georgia,serif;color:#9a8878}
+.template-minimal .recipient-message-block{border:0;text-align:center;padding:19px 7px}
+.template-minimal .recipient-message-block .recipient-section-label{letter-spacing:1.5px;color:#b0947a}
+.template-minimal .recipient-message-block p{font:italic 14px/1.7 Georgia,serif;color:#6b5849}
+.template-minimal .recipient-gallery-link{border:0;border-top:1px solid #e9dfd5;border-bottom:1px solid #e9dfd5;border-radius:0;background:transparent;padding:13px 3px}
+.template-minimal .gallery-link-icon{background:#f0e9e1}
+.template-minimal .recipient-footer{padding-top:22px}
+.recipient-preview-stage{padding:18px 22px 22px}
+@media(max-width:680px){.recipient-preview-stage{padding:12px}.recipient-phone{width:230px;max-width:100%}}
