@@ -224,3 +224,47 @@ Do not delete local IndexedDB demo data or imply it has been migrated. Do not re
 - The current Account and My Things pages are separate prototypes and must be consolidated into the customer-account hierarchy.
 - The current global navigation differs between pages and must be standardised.
 - The available Business Bible in the Library is version 0.5. Reconcile this architecture against the user's newer Business Bible version 8 when it is supplied; do not silently treat older document wording as newer decisions.
+
+## 11. Commercial impact of the e-commerce storefront
+
+This section records the comparison between the e-commerce storefront and the existing HOVER business model. It prevents ordinary costs and responsibilities that already existed in the connected-product business from being incorrectly described as new costs caused by e-commerce.
+
+### Existing HOVER costs and functions — not incremental e-commerce costs
+
+The following are already required by HOVER's original model and remain part of the same operating model:
+
+- Domain, website hosting, application runtime, database and media storage: required for customer accounts and hosted product experiences whether or not the public website has a shop.
+- Payment processing: required for initial product purchases and for later paid additions, upgrades or extra content/storage.
+- Product production, packaging, dispatch and courier delivery: required whenever HOVER sells and supplies a physical product.
+- Refunds, returns, replacements and handling damaged/defective goods: part of supplying physical products and customer service.
+- Bookkeeping, payment reconciliation, order records and tax administration: part of operating the business and receiving customer payments.
+- Customer support, security, backups, privacy controls and the five-year hosting commitment: already required by the connected-product service and its customer data.
+
+These must remain in HOVER's existing product and operating cost calculations. They must not be counted again as a new cost layer merely because the public website now supports a conventional shop journey.
+
+### What the storefront changes technically
+
+The shop makes the existing commercial process visible and transactional online. It requires the platform to connect existing product and customer functions through:
+
+- A public catalogue using the same structured product records as product detail pages and configurations.
+- Product options and configuration carried accurately into the basket and order.
+- A persistent basket and customer account relationship.
+- Server-created orders and verified payment status.
+- An order record that connects the purchased physical item to its configuration, production/dispatch work and, where applicable, its connected digital experience.
+- Customer access to order history and management of owned products through Account, including My Things.
+
+These are platform capabilities and integration work. They are not, by themselves, new recurring operating-cost categories. Any chosen third-party platform or provider must be assessed for its actual fee, but no additional subscription or service is assumed until a provider is selected.
+
+### Current launch-stage business position
+
+- HOVER's initial operating structure is a sole proprietorship.
+- First-year planning is below the compulsory VAT-registration turnover threshold currently applicable in South Africa. Turnover must be monitored as the business grows.
+- Terms and conditions, privacy, customer-content security, returns/refunds and product-specific access controls are existing requirements to be implemented in the shop and connected-product flows.
+- The existing product-tier and content-allowance model remains the control against including more storage, media, hosting or support than the product price can sustain.
+- The five-year hosting commitment remains part of the product economics. The storefront does not create that commitment; it must present and sell products whose allowances already account for it.
+
+### Cost treatment
+
+Do not create a separate generic “e-commerce costs” bucket for costs HOVER already incurs. For each product/tier, retain one joined-up contribution calculation using the existing cost model: physical item and components, tag, production, packaging, fulfilment, payment processing, configuration/provisioning, included digital allowance and its five-year hosting/storage burden, and expected support/returns. Add a provider fee only when a real selected provider introduces a fee not already represented in that model.
+
+The relevant financial test is whether the product's price and tier allowance cover the total promise made to the customer over the product's defined service period—not whether the business has labelled the sales channel “e-commerce”.
