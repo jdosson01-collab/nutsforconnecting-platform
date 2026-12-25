@@ -700,3 +700,5 @@ h1 em,h2 em{color:#666}
 .account-callout{background:#f2f2f2;color:#555}
 .account-menu,.account-content,.account-panel,.thing-card{border-radius:0;box-shadow:none}
 @media(max-width:650px){.touch-page .site-nav,.miss-page .site-nav,.sticker-builder-page .site-nav{background:#fff}}
+
+.shop-help{align-items:start}.shop-help .help-intro{font-size:12px;line-height:1.7;color:#666;max-width:350px}.shop-faq-list details{border-bottom:1px solid #d8d8d8;padding:15px 0}.shop-faq-list summary{cursor:pointer;list-style:none;font:700 11px Montserrat,sans-serif;display:flex;justify-content:space-between;gap:15px}.shop-faq-list summary::-webkit-details-marker{display:none}.shop-faq-list summary:after{content:"+";font:400 18px Montserrat,sans-serif}.shop-faq-list details[open] summary:after{content:"−"}.shop-faq-list details p{font-size:11px;line-height:1.7;color:#666;max-width:580px;margin:12px 0 0}
