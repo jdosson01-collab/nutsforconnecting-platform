@@ -718,3 +718,59 @@ h1 em,h2 em{color:#666}
 .basket-preview-empty{font-size:12px;color:#666;margin:0 0 10px}
 .basket-nav-preview>a:not(.basket-preview-link){font-size:11px;color:#111}
 @media(max-width:760px){.basket-nav-wrap{display:block}.basket-nav-preview{right:0;top:100%;}.basket-nav-wrap:focus-within .basket-nav-preview{display:block}}
+
+
+/* HOVER site-wide typography and spacing refinement — Dec 2026 */
+:root{--hover-body: "DM Sans",sans-serif;--hover-display:"Montserrat",sans-serif}
+body{font-family:var(--hover-body);font-size:15px;line-height:1.6;color:#171717}
+.site-nav a{font-size:12px;letter-spacing:0}
+.eyebrow{font-size:10px;letter-spacing:1.5px}
+.shop-hero-copy>p:not(.eyebrow),.catalog-hero>div>p:not(.eyebrow),.miss-hero-copy>p:not(.eyebrow),.know-hero>p:not(.eyebrow){font-size:15px;line-height:1.65;max-width:560px}
+.shop-section-heading>p,.catalog-heading>p,.miss-section-head>p{font-size:14px;line-height:1.65;color:#626262}
+.shop-collection-grid{gap:22px}
+.collection-copy{padding:20px 21px 23px}
+.collection-copy>span,.shop-product-copy>span,.product-meta,.product-item-type{font-size:10px;letter-spacing:1px}
+.collection-copy h3{font-size:21px;line-height:1.2;margin:9px 0}
+.collection-copy p{font-size:14px;line-height:1.55;min-height:0;color:#555}
+.collection-copy>b{font-size:11px;margin-top:13px}
+.shop-product-grid{gap:20px}
+.shop-product-art{height:250px}
+.shop-product-copy{padding:20px 20px 23px}
+.shop-product-copy h3{font-size:18px;line-height:1.25;margin:9px 0}
+.shop-product-copy p{font-size:14px;line-height:1.55;min-height:0;color:#555}
+.shop-product-copy>a{font-size:11px}
+.shop-catalog-note,.shop-no-results{font-size:12px;line-height:1.6}
+.catalog-hero h1,.miss-hero h1,.know-hero h1{line-height:1.04}
+.product-info h3,.miss-item-copy h3{font-size:19px;line-height:1.25}
+.product-info p,.miss-item-copy p,.know-principle p:not(.eyebrow){font-size:14px;line-height:1.6;color:#555}
+.product-meta span,.product-flag,.product-bottom .concept-status{font-size:9px}
+.visual-caption{font-size:10px}
+.shop-explain{padding:76px 8vw;display:grid;grid-template-columns:.85fr 1.15fr;column-gap:9%;row-gap:35px;align-items:start;background:#f4f4f4}
+.explain-intro h2{font:800 clamp(36px,4vw,52px)/1.08 var(--hover-display);letter-spacing:-2.4px;margin:10px 0 16px}
+.explain-intro h2 em{font-style:normal;color:#777}
+.explain-intro>p:last-child{max-width:390px;font-size:15px;line-height:1.65;color:#555}
+.explain-steps article{display:grid;grid-template-columns:38px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid #ddd}
+.explain-steps article>span{font:700 11px var(--hover-display);color:#777;padding-top:3px}
+.explain-steps h3{font:700 16px var(--hover-display);margin:0 0 4px}
+.explain-steps p{font-size:14px;line-height:1.55;color:#555;margin:0}
+.explain-faq{grid-column:1/-1;display:grid;grid-template-columns:.85fr 1.15fr;gap:9%;padding-top:25px;border-top:1px solid #ddd}
+.explain-faq>.eyebrow{margin:8px 0}
+.explain-faq details{border-bottom:1px solid #ddd;padding:12px 0}
+.explain-faq summary{cursor:pointer;list-style:none;font:700 14px var(--hover-display);display:flex;justify-content:space-between;gap:14px}
+.explain-faq summary::-webkit-details-marker{display:none}
+.explain-faq summary:after{content:"+";font:400 19px var(--hover-display)}
+.explain-faq details[open] summary:after{content:"−"}
+.explain-faq details p{font-size:14px;line-height:1.6;color:#555;max-width:680px;margin:9px 0 2px}
+@media(max-width:850px){.shop-explain{padding:62px 6vw;column-gap:6%}.explain-faq{gap:6%}}
+@media(max-width:650px){
+ body{font-size:15px}
+ .shop-section-heading>p,.catalog-heading>p,.miss-section-head>p{font-size:14px}
+ .collection-copy h3{font-size:20px}
+ .collection-copy p,.shop-product-copy p,.product-info p,.miss-item-copy p{font-size:14px}
+ .shop-product-art{height:225px}
+ .shop-explain{padding:52px 6vw;grid-template-columns:1fr;row-gap:20px}
+ .explain-faq{grid-column:auto;grid-template-columns:1fr;gap:10px;padding-top:20px}
+ .explain-intro h2{font-size:39px}
+ .explain-steps h3{font-size:15px}
+ .explain-faq summary,.explain-faq details p{font-size:14px}
+}
