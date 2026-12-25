@@ -679,3 +679,24 @@ h1 em,h2 em{color:#666}
 .shop-product-card[hidden]{display:none!important}
 @media(max-width:850px){.shop-hero{padding:55px 6vw;grid-template-columns:1fr 1fr}.shop-hero h1{font-size:clamp(48px,7vw,68px)}.shop-collections,.shop-products,.shop-how,.shop-help{padding-left:6vw;padding-right:6vw}.shop-collection-grid,.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.site-header{background:#fff}.site-nav{background:#fff}.shop-hero{padding:47px 6vw 36px;grid-template-columns:1fr;gap:20px}.shop-hero h1{font-size:clamp(49px,13vw,68px);letter-spacing:-3.5px}.shop-hero-copy>p:not(.eyebrow){font-size:13px}.shop-hero-visual{height:300px}.hero-tap-disc{width:115px;height:115px;left:10%;top:30%}.hero-phone{height:235px;width:128px;right:17%;top:10%}.hero-phone-screen{padding-top:34px}.hero-phone-screen b{font-size:13px;margin:27px 0 15px}.hero-orbit-a{width:245px;height:245px}.hero-orbit-b{width:330px;height:190px}.hero-note{font-size:6px}.shop-proof{font-size:7px;flex-wrap:wrap}.shop-intro-strip{gap:12px;font-size:7px;padding:15px 5vw}.shop-collections,.shop-products{padding:52px 6vw}.shop-section-heading{display:block}.shop-section-heading>p{margin-top:14px}.shop-collection-grid,.shop-product-grid{grid-template-columns:1fr;gap:15px}.collection-art{height:190px}.shop-toolbar{align-items:stretch;flex-direction:column}.shop-search{max-width:none}.shop-filter-list{gap:6px}.shop-filter{padding:9px 10px;font-size:8px}.shop-product-art{height:220px}.shop-how,.shop-help{padding:52px 6vw;grid-template-columns:1fr;gap:25px}.shop-section-heading h2,.shop-how h2,.shop-help h2{font-size:37px}}
+
+/* Monochrome treatment carried through the existing product and account prototypes. */
+.touch-page,.miss-page,.sticker-builder-page{background:#fff;color:#111}
+.touch-page .catalog-hero,.miss-page .miss-hero,.sticker-builder-page .builder-top{background:#f3f3f3;color:#111}
+.touch-page .catalog-hero h1,.miss-page h1,.miss-page h2,.sticker-builder-page h1,.sticker-builder-page h2,.account-heading h1,.account-wrap h1{font-family:"Montserrat",sans-serif}
+.touch-page h1 em,.touch-page h2 em,.miss-page h1 em,.miss-page h2 em,.sticker-builder-page h1 em,.sticker-builder-page h2 em{color:#777}
+.touch-page .eyebrow,.miss-page .eyebrow,.sticker-builder-page .eyebrow{color:#666}
+.touch-page .eyebrow>span,.miss-page .eyebrow>span,.sticker-builder-page .eyebrow>span{background:#111;box-shadow:0 0 0 4px #0000000d}
+.touch-page .catalog-hero-stamp,.touch-page .product-visual,.miss-page .miss-hero-art,.miss-page .miss-item-art,.sticker-builder-page .sticker-design,.sticker-builder-page .builder-preview{background:#f0f0f0!important;border-color:#ddd!important}
+.touch-page .catalog-hero-stamp span,.touch-page .catalog-hero-stamp small,.miss-page .miss-micro,.miss-page .miss-art-caption{color:#555}
+.touch-page .product-flag,.touch-page .concept-status,.touch-page .concept-modal-status{background:#fff;color:#333;border-color:#ccc}
+.touch-page .catalog-filter,.touch-page .catalog-search,.miss-page .miss-button,.sticker-builder-page button,.sticker-builder-page input,.sticker-builder-page select,.sticker-builder-page textarea{border-color:#ccc}
+.touch-page .catalog-filter.active,.touch-page .catalog-filter:hover,.miss-page .miss-button,.sticker-builder-page .is-selected,.sticker-builder-page button.selected{background:#111!important;color:#fff!important;border-color:#111!important}
+.touch-page .touch-bottom-cta,.miss-page .miss-feeling,.miss-page .miss-experience,.sticker-builder-page .builder-section{background:#fafafa}
+.touch-page .site-footer,.miss-page .site-footer,.sticker-builder-page .site-footer{background:#111;color:#bbb}
+.account-shell,.account-wrap{font-family:"DM Sans",sans-serif}
+.account-heading h1,.account-wrap h1,.account-content h2,.account-menu button,.thing-card h2{font-family:"Montserrat",sans-serif}
+.account-menu button[aria-selected=true]{background:#eee}
+.account-callout{background:#f2f2f2;color:#555}
+.account-menu,.account-content,.account-panel,.thing-card{border-radius:0;box-shadow:none}
+@media(max-width:650px){.touch-page .site-nav,.miss-page .site-nav,.sticker-builder-page .site-nav{background:#fff}}
