@@ -1,130 +1,75 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f1e8">
-  <meta name="description" content="Discover thoughtful gifts, keepsakes and unexpected physical products with a digital experience built in.">
+  <meta name="description" content="Browse physical gifts, jewellery and keepsakes with a digital experience built in.">
   <title>Touch It — NutsForConnecting</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
 <body class="touch-page">
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="NutsForConnecting home">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
-      <span class="brand-name">nuts<span>for</span>connecting</span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-      <span></span><span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a class="active" href="touch-it.html" aria-current="page">Touch It</a>
-      <a href="index.html#know-it">Know It</a>
-      <a href="index.html#quick-answers">Quick answers</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="touch-hero">
-      <div class="touch-hero-copy">
-        <p class="eyebrow"><span></span> The personal side of connecting</p>
-        <p class="touch-overline">TOUCH IT / 01</p>
-        <h1>Something to<br><em>hold on to.</em></h1>
-        <p class="touch-intro">A thoughtful gift. A keepsake. A little surprise. Physical things can carry more than meets the eye — a message, a memory, a story or an experience waiting to be opened.</p>
-        <a class="button button-dark" href="#the-experience">Discover the experience <span aria-hidden="true">↓</span></a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="NutsForConnecting home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">nuts<span>for</span>connecting</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a class="active" href="touch-it.html" aria-current="page">Touch It</a><a href="index.html#know-it">Know It</a><a href="index.html#quick-answers">Quick answers</a></nav>
+</header>
+<main>
+  <section class="catalog-hero">
+    <div><p class="eyebrow"><span></span> TOUCH IT COLLECTION</p><h1>Good things.<br><em>With more inside.</em></h1><p>Little keepsakes, thoughtful gifts and unexpected ideas. Choose something physical, then discover the experience that comes with it.</p></div>
+    <div class="catalog-hero-stamp"><span>TOUCH</span><b>+</b><span>EXPERIENCE</span><small>A LITTLE TAP. A LOT MORE.</small></div>
+  </section>
+  <section class="catalog-area" id="collection">
+    <div class="catalog-heading"><div><p class="eyebrow"><span></span> THE COLLECTION</p><h2>Find your <em>something.</em></h2></div><p class="catalog-count">A first look at ideas in development</p></div>
+    <div class="catalog-tools">
+      <div class="catalog-filters" role="group" aria-label="Filter products">
+        <button class="catalog-filter active" type="button" data-filter="all" aria-pressed="true">Everything <span>8</span></button>
+        <button class="catalog-filter" type="button" data-filter="keepsake" aria-pressed="false">Keepsakes</button>
+        <button class="catalog-filter" type="button" data-filter="gift" aria-pressed="false">Gifts</button>
+        <button class="catalog-filter" type="button" data-filter="story" aria-pressed="false">Stories & moments</button>
       </div>
-      <div class="touch-hero-art" aria-label="Illustration of a wrapped gift with a digital message emerging from it">
-        <div class="touch-art-halo"></div>
-        <div class="touch-art-note">A LITTLE<br>MORE INSIDE</div>
-        <svg viewBox="0 0 440 360" role="img" aria-label="Illustrated keepsake box with a message card">
-          <ellipse cx="220" cy="309" rx="155" ry="19" fill="#65734b" opacity=".12"/>
-          <path d="M103 139h235v158H103z" fill="#d8e9a1" stroke="#526638" stroke-width="2.5"/>
-          <path d="M91 119h259v42H91z" fill="#eff5d8" stroke="#526638" stroke-width="2.5"/>
-          <path d="M214 119v178" stroke="#8aa344" stroke-width="17"/>
-          <path d="M220 119c-68 1-79-77-37-72 32 4 37 72 37 72Zm0 0c68 1 79-77 37-72-32 4-37 72-37 72Z" fill="none" stroke="#526638" stroke-width="7" stroke-linecap="round"/>
-          <path d="M244 80q28-44 67-17l-16 83-52-7z" fill="#fffdf6" stroke="#526638" stroke-width="2.5" transform="rotate(8 270 105)"/>
-          <path d="M263 89h30m-30 12h24m-24 12h17" stroke="#a0ad87" stroke-width="4" stroke-linecap="round" transform="rotate(8 270 105)"/>
-          <circle cx="346" cy="91" r="29" fill="#d9ef7b" stroke="#81963e" stroke-width="1.5"/>
-          <path d="M334 91q12-15 24 0m-19 8q9-10 18 0" fill="none" stroke="#526638" stroke-width="3" stroke-linecap="round"/>
-          <path d="M73 205q-18-16-2-31m-8 50q-27-24-4-47" fill="none" stroke="#91a94c" stroke-width="3" stroke-linecap="round"/>
-          <path d="M365 213q19-16 2-31m8 50q27-24 4-47" fill="none" stroke="#91a94c" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-        <span class="touch-art-caption">The object is only the beginning.</span>
-      </div>
-    </section>
-
-    <section class="touch-principle" id="the-experience">
-      <div class="touch-section-heading">
-        <p class="eyebrow"><span></span> The idea behind Touch It</p>
-        <h2>First, something<br><em>you can touch.</em></h2>
-      </div>
-      <div class="touch-principle-copy">
-        <p class="touch-lead">The physical product matters. The tap is what opens up another layer.</p>
-        <p>It might lead to a personal message, a collection of memories, a story, a celebration or something unexpected. The digital experience is there to add meaning to the object — not to replace it.</p>
-      </div>
-    </section>
-
-    <section class="touch-pathways">
-      <div class="touch-pathways-heading">
-        <div>
-          <p class="eyebrow"><span></span> Find your kind of connection</p>
-          <h2>Different things.<br><em>More to them.</em></h2>
-        </div>
-        <p>Touch It brings together physical products with a digital layer. Some are made to give, some to keep, and some simply to make an ordinary moment more interesting.</p>
-      </div>
-      <div class="touch-pathway-grid">
-        <article class="touch-pathway pathway-gift">
-          <div class="pathway-art">
-            <span class="pathway-number">01</span>
-            <svg viewBox="0 0 150 130" aria-hidden="true"><path d="M31 53h88v64H31z" fill="#d9ef7b" stroke="#526638" stroke-width="2"/><path d="M22 39h106v22H22z" fill="#f7f8e9" stroke="#526638" stroke-width="2"/><path d="M75 39v78" stroke="#81963e" stroke-width="8"/><path d="M75 39C42 39 42 4 61 8c13 3 14 31 14 31Zm0 0c33 0 33-35 14-31-13 3-14 31-14 31Z" fill="none" stroke="#526638" stroke-width="3"/></svg>
-          </div>
-          <div class="pathway-copy"><span class="pathway-kicker">MADE TO GIVE</span><h3>Gifts with<br>something extra.</h3><p>A gift can do more than arrive beautifully wrapped. Add a message, a moment or a personal experience that makes it theirs.</p></div>
-        </article>
-        <article class="touch-pathway pathway-keepsake">
-          <div class="pathway-art">
-            <span class="pathway-number">02</span>
-            <svg viewBox="0 0 150 130" aria-hidden="true"><path d="M75 17 119 41v49l-44 24-44-24V41z" fill="#fffdf6" stroke="#526638" stroke-width="2.5"/><path d="M31 42 75 66l44-25M75 66v48" fill="none" stroke="#81963e" stroke-width="2"/><path d="M61 77q14-18 28 0-14 19-28 0Z" fill="#d9ef7b" stroke="#526638" stroke-width="2"/><path d="M75 74v8" stroke="#526638" stroke-width="2"/></svg>
-          </div>
-          <div class="pathway-copy"><span class="pathway-kicker">MADE TO KEEP</span><h3>Little things.<br>Big memories.</h3><p>Objects that hold a story, a voice, a milestone or a memory — ready to revisit whenever you want.</p></div>
-        </article>
-        <article class="touch-pathway pathway-surprise">
-          <div class="pathway-art">
-            <span class="pathway-number">03</span>
-            <svg viewBox="0 0 150 130" aria-hidden="true"><path d="M75 13 88 48l36-15-15 36 28 20-38 3-9 35-17-33-37 12 21-31-25-28 37 5z" fill="#d9ef7b" stroke="#526638" stroke-width="2.5" stroke-linejoin="round"/><circle cx="75" cy="72" r="14" fill="#fffdf6" stroke="#526638" stroke-width="2"/><path d="M75 62v20m-7-10h14" stroke="#526638" stroke-width="2.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="pathway-copy"><span class="pathway-kicker">MADE TO SURPRISE</span><h3>A little<br>unexpected.</h3><p>Playful, curious and clever physical ideas that reveal something extra when someone gives them a tap.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="touch-how">
-      <div class="touch-how-heading">
-        <p class="eyebrow"><span></span> A simple little journey</p>
-        <h2>Tap into<br><em>the extra.</em></h2>
-      </div>
-      <div class="touch-steps">
-        <article><span>01</span><h3>Choose the thing</h3><p>Start with the physical product that catches your eye.</p></article>
-        <article><span>02</span><h3>Make it yours</h3><p>Where personalisation is available, shape the details and the experience around it.</p></article>
-        <article><span>03</span><h3>Give it a tap</h3><p>The NFC touch opens the online experience connected to the item.</p></article>
-      </div>
-    </section>
-
-    <section class="touch-bottom-cta">
-      <p class="eyebrow"><span></span> There is more than one way to connect</p>
-      <h2>Looking for something<br><em>more practical?</em></h2>
-      <p>Explore Know It for useful information and everyday solutions, right where they're needed.</p>
-      <a class="button button-dark" href="index.html#know-it">Explore Know It <span aria-hidden="true">↗</span></a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">nuts<span>for</span>connecting</span></a>
-    <span>Physical things. Digital possibilities.</span>
-    <span>© <span id="year"></span> NutsForConnecting</span>
-  </footer>
-</body>
-</html>
+      <label class="catalog-search"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Find something..." aria-label="Search concepts"></label>
+    </div>
+    <div class="product-grid" id="product-grid">
+      <article class="product-card" data-category="keepsake" data-name="keepsake necklace personal memory jewellery">
+        <div class="product-visual visual-necklace"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a delicate necklace and pendant"><path d="M53 30Q130 185 207 30" fill="none" stroke="#9a9d88" stroke-width="3"/><path d="M130 133v17" stroke="#9a9d88" stroke-width="2"/><path d="M130 145c-20-22-39 3 0 31 39-28 20-53 0-31Z" fill="#d9ef7b" stroke="#66783a" stroke-width="2.5"/><circle cx="130" cy="160" r="5" fill="#fffdf6"/></svg><span class="visual-caption">A little something to keep close</span></div>
+        <div class="product-info"><div class="product-meta"><span>KEEPSAKES</span><span>01 / 08</span></div><h3>The keepsake necklace</h3><p>A wearable keepsake linked to a personal message, memory, photo or voice note.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The keepsake necklace">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="gift" data-name="flip-in keychain key ring photo message">
+        <div class="product-visual visual-keychain"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a flip-in keychain"><circle cx="130" cy="48" r="25" fill="none" stroke="#8b927d" stroke-width="7"/><path d="M130 73v19" stroke="#8b927d" stroke-width="6"/><rect x="77" y="87" width="106" height="86" rx="13" fill="#d9ef7b" stroke="#66783a" stroke-width="2.5"/><path d="M91 101h78v58H91z" fill="#fffdf6" stroke="#9aa67b" stroke-width="1.5"/><path d="M104 118h51m-51 11h39m-39 11h46" stroke="#a4ae91" stroke-width="4" stroke-linecap="round"/><path d="M183 102q26 13 0 28" fill="none" stroke="#66783a" stroke-width="3" stroke-linecap="round"/></svg><span class="visual-caption">Flip it. Find the message.</span></div>
+        <div class="product-info"><div class="product-meta"><span>GIFTS & NOVELTY</span><span>02 / 08</span></div><h3>The flip-in keychain</h3><p>A small, tactile keyring with a flip-in reveal — and a tap that opens its own digital surprise.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The flip-in keychain">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="gift" data-name="if you miss me just tap this message gift">
+        <div class="product-visual visual-miss"><span class="product-flag">CONCEPT PREVIEW</span><div class="miss-token"><span>IF YOU</span><b>MISS<br>ME</b><span>JUST TAP THIS</span><i>♡</i></div><span class="visual-caption">A message for when you need it</span></div>
+        <div class="product-info"><div class="product-meta"><span>PERSONAL GIFTS</span><span>03 / 08</span></div><h3>“If you miss me, tap this”</h3><p>A little physical reminder that opens a personal message, photos, video or recorded voice.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="If you miss me, tap this">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="keepsake" data-name="soundwave jewellery audio voice recording">
+        <div class="product-visual visual-sound"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of soundwave jewellery"><path d="M130 22Q62 93 130 177Q198 93 130 22Z" fill="#f5f3e8" stroke="#9b9b80" stroke-width="2.5"/><path d="M55 103h22l10-25 15 53 14-75 14 91 14-66 13 38 11-16h32" fill="none" stroke="#788c40" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="130" cy="103" r="6" fill="#d9ef7b"/></svg><span class="visual-caption">A voice, turned into a keepsake</span></div>
+        <div class="product-info"><div class="product-meta"><span>KEEPSAKES</span><span>04 / 08</span></div><h3>Soundwave keepsake</h3><p>Turn a meaningful voice recording or sound into a piece of jewellery linked to the original audio.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="Soundwave keepsake">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="gift" data-name="wedding ring box vows wedding keepsake">
+        <div class="product-visual visual-ring"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a wedding ring box"><path d="M55 95 130 56l75 39v65H55z" fill="#dfe7cf" stroke="#73834c" stroke-width="2.5"/><path d="M55 95h150" stroke="#73834c" stroke-width="2"/><path d="M130 56v104" stroke="#a4b17f" stroke-width="2"/><ellipse cx="130" cy="104" rx="25" ry="29" fill="none" stroke="#c5a85e" stroke-width="7"/><path d="M119 73q11-13 22 0" fill="none" stroke="#c5a85e" stroke-width="3"/><path d="M87 177h86" stroke="#9da78a" stroke-width="2"/></svg><span class="visual-caption">Your vows, always within reach</span></div>
+        <div class="product-info"><div class="product-meta"><span>OCCASIONS</span><span>05 / 08</span></div><h3>The vows keepsake box</h3><p>A ring box with a linked wedding page for vows, photos, a song or the story of the day.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The vows keepsake box">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="story" data-name="children book bedtime story voice audio">
+        <div class="product-visual visual-book"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a children's storybook"><path d="M48 49q44-16 82 12v112q-38-28-82-12z" fill="#e5edc8" stroke="#6f8144" stroke-width="2.5"/><path d="M212 49q-44-16-82 12v112q38-28 82-12z" fill="#fffdf6" stroke="#6f8144" stroke-width="2.5"/><path d="M130 61v112" stroke="#6f8144" stroke-width="2"/><path d="M73 82q18-13 38 0m-38 14q18-13 38 0m-38 14q18-13 38 0" stroke="#a2ad8b" stroke-width="3" stroke-linecap="round"/><path d="M156 91q17-23 34 0-17 24-34 0Z" fill="#d9ef7b" stroke="#788c40" stroke-width="2"/><path d="M174 80v22" stroke="#788c40" stroke-width="2"/></svg><span class="visual-caption">Their favourite voice. Their favourite story.</span></div>
+        <div class="product-info"><div class="product-meta"><span>STORIES & MOMENTS</span><span>06 / 08</span></div><h3>The storytime book</h3><p>A children's book with a tap-to-open bedtime story read in a familiar voice.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The storytime book">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="keepsake" data-name="baby milestone keepsake memory box">
+        <div class="product-visual visual-baby"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a baby milestone keepsake box"><rect x="53" y="79" width="154" height="94" rx="7" fill="#e8e4d6" stroke="#8b927d" stroke-width="2.5"/><path d="M44 68h172v25H44z" fill="#d9efc0" stroke="#788c40" stroke-width="2.5"/><path d="M130 68v105" stroke="#a4ad8e" stroke-width="2"/><path d="M116 123q14-18 28 0-14 19-28 0Z" fill="#d9ef7b" stroke="#788c40" stroke-width="2"/><path d="M130 117v13" stroke="#788c40" stroke-width="2"/></svg><span class="visual-caption">A little box full of firsts</span></div>
+        <div class="product-info"><div class="product-meta"><span>FAMILY & MILESTONES</span><span>07 / 08</span></div><h3>The little-firsts box</h3><p>A baby milestone keepsake box paired with a guided place to record the details and memories.</p><div class="product-bottom"><span class="concept-status">Future concept</span><button type="button" class="concept-link" data-concept="The little-firsts box">Explore idea <span>↗</span></button></div></div>
+      </article>
+      <article class="product-card" data-category="gift" data-name="funny reaction novelty gift surprise">
+        <div class="product-visual visual-reaction"><span class="product-flag">CONCEPT PREVIEW</span><div class="reaction-token"><span>OH.</span><b>YOU<br>AGAIN?</b><i>↗</i></div><span class="visual-caption">For the people who get your humour</span></div>
+        <div class="product-info"><div class="product-meta"><span>FUN & NOVELTY</span><span>08 / 08</span></div><h3>The reaction gift</h3><p>A playful physical gift that opens a funny, cheeky or themed digital reveal.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The reaction gift">Explore idea <span>↗</span></button></div></div>
+      </article>
+    </div>
+    <p class="catalog-empty" id="catalog-empty" hidden>No concepts match that search. Try another word or category.</p>
+    <p class="catalog-note">These are concept placeholders to help us shape the catalogue. Illustrations are not product photographs; specifications, materials, availability and prices have not yet been confirmed.</p>
+  </section>
+  <section class="touch-bottom-cta"><p class="eyebrow"><span></span> Not every connection is a keepsake</p><h2>Need something<br><em>more practical?</em></h2><p>Know It is where useful information and everyday solutions live.</p><a class="button button-dark" href="index.html#know-it">Explore Know It <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">nuts<span>for</span>connecting</span></a><span>Physical things. Digital possibilities.</span><span>© <span id="year"></span> NutsForConnecting</span></footer>
+<div class="concept-modal" id="concept-modal" hidden role="dialog" aria-modal="true" aria-labelledby="concept-modal-title"><div class="concept-modal-panel"><button type="button" class="concept-modal-close" aria-label="Close">×</button><p class="eyebrow"><span></span> CONCEPT PREVIEW</p><h2 id="concept-modal-title">Product idea</h2><p>This is an early catalogue placeholder based on an idea already recorded for NutsForConnecting. The physical design, exact digital experience, options and commercial details still need to be worked through.</p><span class="concept-modal-status">Idea only · Not available to order</span></div></div>
+</body></html>
