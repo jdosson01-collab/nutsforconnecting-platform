@@ -474,3 +474,99 @@ body{background:var(--paper);color:var(--ink)}
 .nfc-order-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #eee7df;font-size:12px}.nfc-order-row strong{color:#49372c;text-align:right}.nfc-order-link{display:inline-block;overflow-wrap:anywhere;color:#526647;font-size:12px}
 .nfc-admin-warning{background:#f7eee2;border-radius:8px;padding:12px;font-size:11px;color:#806747;line-height:1.5}.nfc-recipient-media{display:grid;gap:12px;margin:15px 0}.nfc-recipient-media img,.nfc-recipient-media video{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:8px}.nfc-recipient-media audio{width:100%}
 @media(max-width:600px){.nfc-checkout-grid{grid-template-columns:1fr}.nfc-checkout{padding:17px}.nfc-order-page{padding:22px 14px 50px}}
+
+
+/* HOVER monochrome brand system — Dec 2026
+   The parent brand stays neutral; individual recipient templates may retain their own personality. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root {
+  color-scheme: light;
+  --ink: #171717;
+  --muted: #666666;
+  --paper: #f4f4f4;
+  --white: #ffffff;
+  --lime: #d8d8d8;
+  --olive: #444444;
+  --line: rgba(20,20,20,.14);
+  --display: "Montserrat", sans-serif;
+  --body: "DM Sans", sans-serif;
+}
+html, body { background: var(--paper); color: var(--ink); }
+body { font-family: var(--body); }
+h1, h2, h3, h4, .brand-name, .choice-content h3, .answer-item h3,
+.account-wrap h1, .thing-card h2 { font-family: "Montserrat", sans-serif; }
+h1 em, h2 em, .hero h1 em, .answers-heading h2 em,
+.choice-heading h2 em { color: #555555; }
+.site-header {
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid #dedede;
+  box-shadow: 0 3px 16px rgba(0,0,0,.035);
+}
+.brand-name { color: #171717; font-weight: 800; letter-spacing: -.7px; }
+.brand-name span { color: inherit; }
+.brand-mark { border-color: #171717; box-shadow: none; }
+.brand-mark i { border-color: #171717; }
+.site-nav a:hover, .nav-contact span { color: #555555; }
+.eyebrow { color: #555555; }
+.eyebrow > span { background: #555555; box-shadow: 0 0 0 4px rgba(0,0,0,.08); }
+.hero {
+  background: linear-gradient(125deg,#fafafa 0%,#eeeeee 100%);
+}
+.hero:after { border-color: rgba(0,0,0,.09); box-shadow: 0 0 0 35px rgba(0,0,0,.018),0 0 0 70px rgba(0,0,0,.012); }
+.hero h1 { color: #171717; text-shadow: none; }
+.hero-intro, .choice-heading > p, .answers-intro { color: #5f5f5f; }
+.button-dark, .button-light {
+  background: #171717;
+  color: #ffffff;
+  border: 1px solid #171717;
+  box-shadow: 0 5px 0 #000000,0 10px 22px rgba(0,0,0,.12);
+}
+.button-dark span, .button-light span { color: #d0d0d0; }
+.tap-flow {
+  background: linear-gradient(145deg,rgba(255,255,255,.96),rgba(232,232,232,.9));
+  border-color: rgba(255,255,255,.9);
+  box-shadow: 0 20px 42px rgba(0,0,0,.09),inset 0 1px 0 #fff;
+}
+.tap-invite { background: #222; color: #fff; box-shadow: 0 4px 0 #000,0 8px 15px rgba(0,0,0,.12); }
+.tap-circle, .sticker-step .tap-circle, .phone-circle, .result-circle {
+  background: linear-gradient(145deg,#ffffff,#e4e4e4);
+  border-color: #bdbdbd;
+  box-shadow: 0 7px 0 rgba(0,0,0,.08),0 14px 22px rgba(0,0,0,.09),inset 0 2px 4px #fff;
+}
+.nfc-symbol { color: #222; }
+.tap-step b { color: #222; }
+.tap-step small, .art-caption { color: #666; }
+.flow-line { background: #888; }
+.flow-line:after { border-color: #555; }
+.quick-answers { background: #fff; }
+.answer-item {
+  background: linear-gradient(145deg,#fff,#f1f1f1);
+  border-color: #e1e1e1;
+  box-shadow: 0 4px 0 rgba(0,0,0,.025),0 10px 22px rgba(0,0,0,.045);
+}
+.answer-icon { background: #e8e8e8; color: #333; box-shadow: none; }
+.answer-item h3 { color: #222; }
+.answer-item p { color: #666; }
+.choice-section { background: linear-gradient(180deg,#f0f0f0 0%,#e7e7e7 100%); }
+.choice-section:before { border-color: rgba(0,0,0,.08); box-shadow: 0 0 0 30px rgba(0,0,0,.015),0 0 0 60px rgba(0,0,0,.01); }
+.touch-card, .know-card {
+  background: linear-gradient(135deg,#f7f7f7 0%,#e6e6e6 100%);
+}
+.choice-card { border-color: #fff; box-shadow: 0 6px 0 rgba(0,0,0,.045),0 16px 30px rgba(0,0,0,.075); }
+.choice-index, .choice-content p { color: #666; }
+.choice-link span, .custom-prompt a span { color: #444; }
+.contact-strip { background: #dedede; }
+.contact-strip .eyebrow, .contact-strip > p { color: #555; }
+.site-footer {
+  background: #171717;
+  color: #c9c9c9;
+  border-top: 1px solid rgba(255,255,255,.12);
+}
+.footer-brand .brand-name, .footer-brand .brand-mark, .footer-brand .brand-mark i { color: #fff; border-color: #fff; }
+.footer-brand .brand-name span { color: #fff; }
+.product-visual svg, .choice-visual svg, .tap-circle svg { filter: grayscale(1); }
+.product-visual { background-color: #ededed; }
+.account-panel, .thing-card { background: #fff; border-color: #e1e1e1; box-shadow: 0 8px 24px rgba(0,0,0,.045); }
+@media (prefers-reduced-motion: no-preference) {
+  .choice-card, .answer-item, .button { transition-duration: .2s; }
+}
