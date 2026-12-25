@@ -45,6 +45,7 @@
   hero.innerHTML=files.photo[0]?'<img src="'+makeUrl(files.photo[0])+'" alt="Selected memory">':'<span>♡</span>';
   gallery.innerHTML=files.photo.length?files.photo.map((f,i)=>'<figure><img src="'+makeUrl(f)+'" alt="Memory '+(i+1)+'"><figcaption>Memory '+(i+1)+'</figcaption></figure>').join(""):'<span class="gallery-placeholder">Your selected photos will appear here.</span>';
   q("#gallery-link-caption").textContent=files.photo.length?files.photo.length+" photo memories · tap to open":"A place for your photos";
+  q("#open-preview-gallery").querySelector("b").textContent=template==="gallery"?"View the full gallery":"Our little moments";
  }
  function renderRecipientExtras(){
   const el=q("#preview-extra-content");if(!el)return;const bits=[];
