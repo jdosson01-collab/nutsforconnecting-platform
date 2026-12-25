@@ -94,6 +94,18 @@ Owners manage the experience from Account > My Things. Editing is not embedded a
 ### Browse and buy
 Shop → category/collection → product detail → choose physical options → configure digital experience (if included) → preview → basket → sign in/create account as required → customer details and delivery address → courier quote → payment → order confirmation.
 
+### Delivery, payment and order release
+
+The checkout sequence is deliberately staged:
+1. Basket review and confirmation of product configurations and quantities.
+2. Customer contact details and a clearly labelled delivery address (not a residential-address question).
+3. Courier quote based on the delivery destination, with the fee added to the order total and shown before payment.
+4. Payment using the selected South African payment provider.
+5. Payment-provider confirmation verified server-side.
+6. Only a verified successful payment releases the order to HOVER's production, provisioning and fulfilment workflow.
+
+An order/checkout record may be retained before payment with an explicit status such as `awaiting_payment`. Failed, abandoned or unverified payments must not trigger production, provisioning or dispatch. The basket must persist across refreshes and return visits on the same browser/device; cross-device synchronisation requires the eventual customer account and server-side cart service. A local-browser prototype may retain a checkout draft for demonstration, but it is not a secure production store for personal information.
+
 ### Return customer
 Shop or Account → sign in → restore basket / view orders / continue configuration / manage My Things.
 
