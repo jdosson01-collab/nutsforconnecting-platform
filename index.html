@@ -1,165 +1,81 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f4f4">
-  <meta name="description" content="Clever physical products that connect to useful information and personal digital experiences.">
-  <title>HOVER — A little tap. A lot more.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Shop HOVER: physical products with more to discover through a simple tap.">
+<title>HOVER — A little tap. A lot more.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="HOVER home">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
-      <span class="brand-name">HOVER</span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-      <span></span><span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a href="touch-it.html">Touch It</a>
-      <a href="my-things.html">My Things</a>
-      <a href="#know-it">Know It</a>
-      <a href="#quick-answers">Quick answers</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Physical meets digital</p>
-        <h1>A little tap.<br><em>A lot more.</em></h1>
-        <p class="hero-intro">Clever things you can tap into. Discover gifts, keepsakes and useful products that connect the physical world to something more.</p>
-        <a class="button button-dark" href="touch-it.html">Explore what connects <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="hero-art" aria-label="Three-step illustration: tap an NFC sticker with a phone, then a digital experience or information opens">
-        <div class="tap-flow">
-          <span class="tap-invite">GO ON. TAP IT.</span>
-          <div class="tap-step sticker-step">
-            <div class="tap-circle"><span class="nfc-symbol">)))</span></div>
-            <b>Tap point</b>
-            <small>A little NFC sticker</small>
-          </div>
-          <span class="flow-line" aria-hidden="true"></span>
-          <div class="tap-step phone-step">
-            <div class="tap-circle phone-circle">
-              <svg viewBox="0 0 100 100" role="img" aria-label="Phone tapping an NFC sticker">
-                <rect x="34" y="12" width="38" height="72" rx="8" fill="#263129" transform="rotate(10 53 48)"/>
-                <rect x="38" y="19" width="30" height="56" rx="4" fill="#f8f8ef" transform="rotate(10 53 48)"/>
-                <path d="M49 37q10-8 18 2m-22 5q15-13 27 2" fill="none" stroke="#8ca640" stroke-width="3" stroke-linecap="round"/>
-                <path d="M18 62q8-15 18-4l8 9q5 7-1 12l-8 7q-7 4-12-3L13 73q-4-6 5-11Z" fill="#e9b69a" stroke="#9d715b" stroke-width="1.5"/>
-                <path d="M31 62l8-12q3-4 6-1t-1 7l-4 8" fill="#e9b69a" stroke="#9d715b" stroke-width="1.5"/>
-                <path d="M17 47q-8-10 2-18m-9 24q-12-15 2-29" fill="none" stroke="#8ca640" stroke-width="2.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <b>Give it a tap</b>
-            <small>Bring your phone close</small>
-          </div>
-          <span class="flow-line" aria-hidden="true"></span>
-          <div class="tap-step result-step">
-            <div class="tap-circle result-circle">
-              <svg viewBox="0 0 100 100" role="img" aria-label="A digital page opening">
-                <rect x="22" y="18" width="56" height="64" rx="7" fill="#fffefa" stroke="#43502b" stroke-width="2"/>
-                <path d="M22 31h56" stroke="#43502b" stroke-width="2"/>
-                <circle cx="31" cy="25" r="2" fill="#9bb84a"/><circle cx="38" cy="25" r="2" fill="#9bb84a"/>
-                <rect x="32" y="42" width="36" height="19" rx="4" fill="#d9ef7b"/>
-                <path d="M34 69h31" stroke="#aab4a1" stroke-width="3" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <b>There it is</b>
-            <small>A page, message or useful info</small>
-          </div>
-        </div>
-        <p class="art-caption">One little tap. Your next step opens.</p>
-      </div>
-    </section>
-
-    <section class="quick-answers" id="quick-answers" aria-labelledby="answers-title">
-      <div class="answers-heading">
-        <p class="eyebrow"><span></span> New to NFC?</p>
-        <h2 id="answers-title">A few things<br><em>worth knowing.</em></h2>
-        <p class="answers-intro">It's simpler than it sounds. Here's the short version.</p>
-      </div>
-      <div class="answer-list">
-        <article class="answer-item">
-          <span class="answer-icon">N</span>
-          <div><h3>What is NFC?</h3><p>Near Field Communication. It lets two devices exchange a small amount of information when they're held close together.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></span>
-          <div><h3>Do I need an app?</h3><p>No special app is needed for a standard NFC link. A compatible phone can open it using its built-in NFC capability.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0m-9 3a4 4 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>
-          <div><h3>Do I need internet?</h3><p>For an online page or experience, yes. Some basic information can instead be stored directly on the NFC tag and read without internet.</p></div>
-        </article>
-        <article class="answer-item">
-          <span class="answer-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/><path d="M4 5v14"/></svg></span>
-          <div><h3>Is it like a QR code?</h3><p>They can both open a link, but they work differently. A QR code is scanned with a camera; NFC uses a short-range wireless tap, so there's no camera scan.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="choice-section" aria-labelledby="choose-title">
-      <div class="choice-heading">
-        <div>
-          <p class="eyebrow"><span></span> Two ways to connect</p>
-          <h2 id="choose-title">What are you<br><em>looking for?</em></h2>
-        </div>
-        <p>Start with something personal, or find a clever way to make everyday information more useful.</p>
-      </div>
-      <div class="choice-grid">
-        <article class="choice-card touch-card" id="touch-it">
-          <div class="choice-visual">
-            <span class="visual-orbit"></span>
-            <svg viewBox="0 0 160 130" role="img" aria-label="Illustration of a gift with a tap symbol">
-              <path d="M35 55h90v62H35z" fill="#d8ef78" stroke="#43502b" stroke-width="2"/>
-              <path d="M25 42h110v20H25z" fill="#edf5ce" stroke="#43502b" stroke-width="2"/>
-              <path d="M80 42v75" stroke="#829a3d" stroke-width="9"/>
-              <path d="M80 42C47 42 43 4 63 8c16 3 17 34 17 34Zm0 0c33 0 37-38 17-34-16 3-17 34-17 34Z" fill="none" stroke="#43502b" stroke-width="3"/>
-              <path d="M111 80q15 8 0 16m8-24q25 16 0 32" fill="none" stroke="#718c32" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="choice-content">
-            <span class="choice-index">01 / PERSONAL & CREATIVE</span>
-            <h3>Touch It</h3>
-            <p>Gifts, keepsakes and little surprises that open up messages, memories and experiences.</p>
-            <a class="choice-link" href="touch-it.html">Explore Touch It <span>↗</span></a>
-          </div>
-        </article>
-        <article class="choice-card know-card" id="know-it">
-          <div class="choice-visual">
-            <span class="visual-orbit"></span>
-            <svg viewBox="0 0 160 130" role="img" aria-label="Illustration of an information tag">
-              <path d="M35 16h65l27 27v72H35z" fill="#f4f2e9" stroke="#425046" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M100 16v28h27" fill="none" stroke="#425046" stroke-width="2.5"/>
-              <circle cx="80" cy="58" r="18" fill="#d8ef78"/>
-              <path d="M80 48v21m-7-14q7-10 14 0" fill="none" stroke="#43502b" stroke-width="2.5" stroke-linecap="round"/>
-              <path d="M54 88h53M54 98h40" stroke="#a5afa3" stroke-width="4" stroke-linecap="round"/>
-              <path d="M117 70q12 6 0 12m7-20q22 14 0 28" fill="none" stroke="#718c32" stroke-width="2.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="choice-content">
-            <span class="choice-index">02 / PRACTICAL & USEFUL</span>
-            <h3>Know It</h3>
-            <p>Useful details, essential information and clever everyday solutions, right where they're needed.</p>
-            <span class="choice-link">Explore Know It <span>↗</span></span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a>
-    <span>Physical things. Digital possibilities.</span>
-    <span>© <span id="year"></span> HOVER</span>
-  </footer>
-</body>
-</html>
+<body class="hover-shop-home">
+<header class="site-header">
+ <a class="brand" href="index.html" aria-label="HOVER home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+ <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+  <a class="active" href="index.html" aria-current="page">Shop</a><a href="touch-it.html">Touch It</a><a href="know-it.html">Know It</a><a href="#about">About</a><a href="#help">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a>
+ </nav>
+</header>
+<main>
+ <section class="shop-hero">
+  <div class="shop-hero-copy">
+   <p class="eyebrow"><span></span> PHYSICAL THINGS. MORE TO DISCOVER.</p>
+   <h1>A little tap.<br><em>A lot more.</em></h1>
+   <p>Discover thoughtful gifts, personal keepsakes and clever everyday products. The thing you hold is only the beginning.</p>
+   <a class="shop-primary" href="#shop-collections">Explore the shop <span>↓</span></a>
+   <div class="shop-proof"><span>01</span> Choose something physical <i></i><span>02</span> Discover what it connects to</div>
+  </div>
+  <div class="shop-hero-visual" aria-label="HOVER physical-to-digital product illustration">
+   <div class="hero-orbit hero-orbit-a"></div><div class="hero-orbit hero-orbit-b"></div>
+   <div class="hero-tap-disc"><span class="hero-emblem"><i></i><i></i></span><small>YOUR LITTLE TAP POINT</small></div>
+   <div class="hero-phone"><div class="hero-phone-camera"></div><div class="hero-phone-screen"><span>HOVER EXPERIENCE</span><b>Something<br>personal.</b><i></i><i></i><i></i><small>A LITTLE TAP. A LOT MORE.</small></div></div>
+   <span class="hero-note hero-note-one">THE PHYSICAL PIECE</span><span class="hero-note hero-note-two">THE EXPERIENCE</span>
+  </div>
+ </section>
+ <section class="shop-intro-strip"><span>THOUGHTFUL OBJECTS</span><i></i><span>USEFUL SOLUTIONS</span><i></i><span>CONNECTED EXPERIENCES</span></section>
+ <section class="shop-collections" id="shop-collections">
+  <div class="shop-section-heading"><div><p class="eyebrow"><span></span> FIND YOUR WAY IN</p><h2>What are you<br><em>looking for?</em></h2></div><p>Browse everything, or explore the two ways HOVER products connect the physical world to something more.</p></div>
+  <div class="shop-collection-grid">
+   <a class="shop-collection-card shop-all-card" href="#shop-products"><div class="collection-art collection-art-all"><span class="collection-ring"></span><span class="collection-tile">H</span><span class="collection-caption">THE HOVER SHOP</span></div><div class="collection-copy"><span>THE FULL COLLECTION</span><h3>Shop all</h3><p>Explore products and ideas across HOVER.</p><b>Browse the shop ↗</b></div></a>
+   <a class="shop-collection-card" href="touch-it.html"><div class="collection-art collection-art-touch"><span class="touch-object"><i></i><b>♡</b></span><span class="collection-caption">A LITTLE SOMETHING TO KEEP</span></div><div class="collection-copy"><span>PERSONAL & CREATIVE</span><h3>Touch It</h3><p>Gifts, keepsakes and personal experiences.</p><b>Explore Touch It ↗</b></div></a>
+   <a class="shop-collection-card" href="know-it.html"><div class="collection-art collection-art-know"><span class="know-card-art"><i></i><i></i><i></i></span><span class="collection-caption">USEFUL, RIGHT WHERE YOU NEED IT</span></div><div class="collection-copy"><span>PRACTICAL & USEFUL</span><h3>Know It</h3><p>Information and clever everyday solutions.</p><b>Explore Know It ↗</b></div></a>
+  </div>
+ </section>
+ <section class="shop-products" id="shop-products">
+  <div class="shop-section-heading products-heading"><div><p class="eyebrow"><span></span> THE IDEA SHELF</p><h2>Worth a closer <em>look.</em></h2></div><p>These are the product concepts currently being developed. We’ll add specifications, options and prices as each product is approved for sale.</p></div>
+  <div class="shop-toolbar"><label class="shop-search"><span aria-hidden="true">⌕</span><input id="shop-search" type="search" placeholder="Search products and ideas" aria-label="Search products and ideas"></label><div class="shop-filter-list" role="group" aria-label="Filter ideas"><button class="shop-filter is-active" data-filter="all" aria-pressed="true">All ideas</button><button class="shop-filter" data-filter="keepsake" aria-pressed="false">Keepsakes</button><button class="shop-filter" data-filter="gift" aria-pressed="false">Gifts</button><button class="shop-filter" data-filter="story" aria-pressed="false">Stories</button></div></div>
+  <div class="shop-product-grid" id="shop-product-grid">
+   <article class="shop-product-card" data-category="keepsake" data-search="keepsake necklace personal memory jewellery">
+    <a class="shop-product-art product-art-necklace" href="touch-it.html" aria-label="Explore keepsake necklace concept"><span class="product-state">IN DEVELOPMENT</span><svg viewBox="0 0 300 230" role="img" aria-label="Minimal line illustration of a necklace and pendant"><path d="M65 30Q150 210 235 30" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M150 152v18" stroke="currentColor" stroke-width="2"/><path d="M150 160c-27-30-52 4 0 42 52-38 27-72 0-42Z" fill="white" stroke="currentColor" stroke-width="2.5"/></svg><span class="art-index">01</span></a>
+    <div class="shop-product-copy"><span>KEEPSAKES</span><h3>The keepsake necklace</h3><p>A wearable keepsake that opens a personal message, memory, photo or voice note.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
+   </article>
+   <article class="shop-product-card" data-category="gift" data-search="if you miss me tap this personal message sticker gift">
+    <a class="shop-product-art product-art-miss" href="miss-me.html" aria-label="Explore If You Miss Me concept"><span class="product-state">IN DEVELOPMENT</span><div class="miss-art-token"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i><small>JUST TAP THIS</small></div><span class="art-index">02</span></a>
+    <div class="shop-product-copy"><span>PERSONAL GIFTS</span><h3>If you miss me, tap this</h3><p>A physical reminder that opens a message, photos, video or recorded voice.</p><a href="miss-me.html">Explore the idea <b>↗</b></a></div>
+   </article>
+   <article class="shop-product-card" data-category="gift" data-search="wedding ring box vows keepsake">
+    <a class="shop-product-art product-art-ring" href="touch-it.html" aria-label="Explore vows keepsake box concept"><span class="product-state">IN DEVELOPMENT</span><div class="ring-box-art"><span></span></div><span class="art-index">03</span></a>
+    <div class="shop-product-copy"><span>OCCASIONS</span><h3>The vows keepsake box</h3><p>A keepsake box with a connected place for vows, photos and the story of the day.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
+   </article>
+   <article class="shop-product-card" data-category="story" data-search="children storytime book bedtime voice audio">
+    <a class="shop-product-art product-art-book" href="touch-it.html" aria-label="Explore storytime book concept"><span class="product-state">IN DEVELOPMENT</span><div class="story-book-art"><span>ONCE UPON<br>A TAP</span><i>✳</i></div><span class="art-index">04</span></a>
+    <div class="shop-product-copy"><span>STORIES & MOMENTS</span><h3>The storytime book</h3><p>A children's book with a tap-to-open bedtime story in a familiar voice.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
+   </article>
+   <article class="shop-product-card" data-category="keepsake" data-search="baby milestone little firsts memory box">
+    <a class="shop-product-art product-art-baby" href="touch-it.html" aria-label="Explore little firsts box concept"><span class="product-state">FUTURE CONCEPT</span><div class="baby-box-art"><span>THE LITTLE<br>FIRSTS</span><i>♡</i></div><span class="art-index">05</span></a>
+    <div class="shop-product-copy"><span>FAMILY & MILESTONES</span><h3>The little-firsts box</h3><p>A physical keepsake box paired with a guided place to record milestones.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
+   </article>
+   <article class="shop-product-card" data-category="gift" data-search="reaction funny novelty surprise gift">
+    <a class="shop-product-art product-art-reaction" href="touch-it.html" aria-label="Explore reaction gift concept"><span class="product-state">IN DEVELOPMENT</span><div class="reaction-art"><small>OH.</small><b>YOU<br>AGAIN?</b><i>↗</i></div><span class="art-index">06</span></a>
+    <div class="shop-product-copy"><span>FUN & NOVELTY</span><h3>The reaction gift</h3><p>A playful physical gift with a funny, cheeky or themed digital reveal.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
+   </article>
+  </div>
+  <p class="shop-no-results" id="shop-no-results" hidden>No ideas match that search. Try another word or category.</p>
+  <p class="shop-catalog-note">Concept previews are not available to order. Product designs, specifications, materials and prices will be published when confirmed.</p>
+ </section>
+ <section class="shop-how" id="about"><div><p class="eyebrow"><span></span> HOW HOVER WORKS</p><h2>Something to hold.<br><em>More to discover.</em></h2><p>HOVER brings physical products and connected experiences together. A tap can open a personal memory, useful information or something unexpected — on a compatible phone, without needing a special app for a standard NFC link.</p></div><div class="shop-how-steps"><article><b>01</b><div><h3>Choose your thing</h3><p>Find a physical product that fits the moment or solves the need.</p></div></article><article><b>02</b><div><h3>Make it yours</h3><p>Where available, choose the options and connected experience that come with it.</p></div></article><article><b>03</b><div><h3>Tap into more</h3><p>The physical product opens its connected experience when it’s tapped.</p></div></article></div></section>
+ <section class="shop-help" id="help"><div><p class="eyebrow"><span></span> NEED A HAND?</p><h2>Good questions.<br><em>Clear answers.</em></h2></div><div><p>Want to understand how NFC works, what a product includes or how connected experiences are managed?</p><a href="index.html#help">Visit HOVER help <b>↗</b></a><a href="account.html">Go to your account <b>↗</b></a></div></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a><span>A little tap. A lot more.</span><span>© <span id="year"></span> HOVER</span></footer>
+</body></html>
