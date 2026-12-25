@@ -702,3 +702,19 @@ h1 em,h2 em{color:#666}
 @media(max-width:650px){.touch-page .site-nav,.miss-page .site-nav,.sticker-builder-page .site-nav{background:#fff}}
 
 .shop-help{align-items:start}.shop-help .help-intro{font-size:12px;line-height:1.7;color:#666;max-width:350px}.shop-faq-list details{border-bottom:1px solid #d8d8d8;padding:15px 0}.shop-faq-list summary{cursor:pointer;list-style:none;font:700 11px Montserrat,sans-serif;display:flex;justify-content:space-between;gap:15px}.shop-faq-list summary::-webkit-details-marker{display:none}.shop-faq-list summary:after{content:"+";font:400 18px Montserrat,sans-serif}.shop-faq-list details[open] summary:after{content:"−"}.shop-faq-list details p{font-size:11px;line-height:1.7;color:#666;max-width:580px;margin:12px 0 0}
+
+
+/* HOVER basket navigation preview */
+.basket-nav-wrap{position:relative;display:inline-flex;align-items:center}
+.basket-nav-preview{display:none;position:absolute;z-index:1000;right:0;top:calc(100% + 12px);width:min(330px,88vw);padding:18px;background:#fff;border:1px solid #d8d8d8;box-shadow:0 14px 36px rgba(0,0,0,.12);color:#111;text-align:left}
+.basket-nav-wrap:hover .basket-nav-preview,.basket-nav-wrap:focus-within .basket-nav-preview{display:block}
+.basket-nav-preview:before{content:"";position:absolute;left:0;right:0;top:-13px;height:13px}
+.basket-preview-heading{font:700 12px var(--display,Montserrat),sans-serif;margin:0 0 12px}
+.basket-preview-line{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #eee;font-size:11px}
+.basket-preview-line span{font-weight:600;max-width:180px}
+.basket-preview-line small,.basket-preview-more{color:#777;font-size:10px;white-space:nowrap}
+.basket-preview-total{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-top:1px solid #ddd;font-size:11px}
+.basket-preview-link{display:block;background:#111;color:#fff!important;text-align:center;padding:11px;text-decoration:none;font:700 10px var(--display,Montserrat),sans-serif}
+.basket-preview-empty{font-size:12px;color:#666;margin:0 0 10px}
+.basket-nav-preview>a:not(.basket-preview-link){font-size:11px;color:#111}
+@media(max-width:760px){.basket-nav-wrap{display:block}.basket-nav-preview{right:0;top:100%;}.basket-nav-wrap:focus-within .basket-nav-preview{display:block}}
