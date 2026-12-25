@@ -1,0 +1,26 @@
+/* HOVER local basket prototype. Separate database from legacy test orders. No payment or server sync. */
+(()=> {
+ const DB="hover-basket-demo", STORE="lines";
+ const open=()=>new Promise((res,rej)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE,{keyPath:"id"});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
+ const all=async()=>{const d=await open();return new Promise((res,rej)=>{const r=d.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>res(r.result||[]);r.onerror=()=>rej(r.error)})};
+ const put=async x=>{const d=await open();return new Promise((res,rej)=>{const t=d.transaction(STORE,"readwrite");t.objectStore(STORE).put(x);t.oncomplete=res;t.onerror=()=>rej(t.error)})};
+ const del=async id=>{const d=await open();return new Promise((res,rej)=>{const t=d.transaction(STORE,"readwrite");t.objectStore(STORE).delete(id);t.oncomplete=res;t.onerror=()=>rej(t.error)})};
+ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const count=async()=>{const lines=await all(),n=lines.reduce((a,x)=>a+(x.quantity||1),0);document.querySelectorAll(".basket-count").forEach(e=>e.textContent=n);};
+ const render=async()=>{const root=document.querySelector("#basket-lines");if(!root){count();return}const lines=await all();count();const total=lines.reduce((a,x)=>a+(x.quantity||1),0);document.querySelector("#basket-item-count").textContent=total+" "+(total===1?"item":"items");
+ if(!lines.length){root.innerHTML='<section class="basket-empty"><div class="basket-mark"><span></span><span></span></div><h2>Nothing here just yet.</h2><p>When you add a product or a configuration, it will appear here.</p><a class="shop-primary" href="index.html#shop-products">Explore the shop ↗</a></section>';document.querySelector("#basket-summary").innerHTML='<p>Your basket is empty.</p>';return}
+ root.innerHTML=lines.map(x=>'<article class="basket-line"><div class="basket-line-art"><span class="brand-mark"><i></i><i></i></span></div><div class="basket-line-info"><p class="eyebrow">'+esc(x.kind||"PRODUCT")+'</p><h2>'+esc(x.name)+'</h2><p>'+esc((x.details||[]).join(" · "))+'</p><small>Price: to be confirmed</small><div class="basket-line-actions"><label>Qty <input type="number" min="1" max="99" value="'+(x.quantity||1)+'" data-qty="'+esc(x.id)+'"></label><button type="button" data-remove="'+esc(x.id)+'">Remove</button>'+(x.editUrl?'<a href="'+esc(x.editUrl)+'">Edit configuration</a>':"")+'</div></div><strong class="basket-line-price">Price pending</strong></article>').join("");
+ document.querySelector("#basket-summary").innerHTML='<h2>Order summary</h2><p>'+total+' '+(total===1?"item":"items")+'</p><p class="basket-price-note">Product prices have not yet been approved. Checkout and payment are not enabled.</p><button class="shop-primary" type="button" disabled>Checkout unavailable</button>';
+ root.querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",async()=>{await del(b.dataset.remove);render()}));
+ root.querySelectorAll("[data-qty]").forEach(i=>i.addEventListener("change",async()=>{const x=(await all()).find(x=>x.id===i.dataset.qty);if(x){x.quantity=Math.max(1,Math.min(99,Number(i.value)||1));await put(x);render()}}));
+ };
+ document.addEventListener("click",async e=>{const b=e.target.closest("#add-config-to-basket");if(!b)return;
+ const selected=(s,a)=>document.querySelector(s+".selected")?.getAttribute(a)||"";
+ const label=(s)=>document.querySelector(s+".selected")?.innerText.trim().replace(/\s+/g," ")||"";
+ const files=[...document.querySelectorAll("[data-media] input[type=file]")].flatMap(i=>[...i.files].map(f=>({name:f.name,type:f.type,size:f.size,blob:f})));
+ const id="cfg-"+Date.now()+"-"+Math.random().toString(36).slice(2,8);
+ const line={id,kind:"CUSTOMISED PRODUCT",name:"If You Miss Me — custom sticker",quantity:1,createdAt:new Date().toISOString(),details:[label("[data-sticker]"),label("[data-package]"),label("[data-template]")].filter(Boolean),configuration:{sticker:selected("[data-sticker]","data-sticker"),package:selected("[data-package]","data-package"),template:selected("[data-template]","data-template"),message:document.querySelector("#gift-message")?.value||"",customWord:document.querySelector("#sticker-custom-word")?.value||"",files},editUrl:"sticker-config.html"};
+ b.disabled=true;b.textContent="Adding…";try{await put(line);location.href="basket.html"}catch(err){console.error(err);b.disabled=false;b.textContent="Add to basket";alert("Could not save this configuration in this browser.")}});
+ document.addEventListener("DOMContentLoaded",render);if(document.readyState!=="loading")render();
+ window.HoverBasket={add:async line=>{line.id=line.id||"item-"+Date.now();line.quantity=line.quantity||1;await put(line);await render()},refresh:render};
+})();
