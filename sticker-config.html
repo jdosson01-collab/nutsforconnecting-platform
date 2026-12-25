@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f1eb"><title>Build Your NFC Sticker — NutsForConnecting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body class="sticker-builder-page">
+<header class="site-header"><a class="brand" href="index.html" aria-label="NutsForConnecting home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">nuts<span>for</span>connecting</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="site-nav" id="site-nav"><a class="active" href="touch-it.html">Touch It</a><a href="index.html#know-it">Know It</a><a href="index.html#quick-answers">Quick answers</a></nav></header>
+<main class="sticker-builder">
+<section class="builder-top"><a href="miss-me.html" class="builder-back">← Back to If You Miss Me</a><p class="eyebrow"><span></span> YOUR LITTLE NFC STICKER</p><h1>Make it <em>yours.</em></h1><p>Choose what the sticker looks like, what your person finds when they tap it, and how that moment is presented.</p><div class="builder-progress"><span class="is-active">01 <b>Sticker</b></span><i></i><span>02 <b>Content</b></span><i></i><span>03 <b>Page style</b></span><i></i><span>04 <b>Review</b></span></div></section>
+<div class="builder-layout">
+<div class="builder-main">
+<section class="builder-section" id="sticker-designs"><div class="builder-section-head"><span class="builder-step">01</span><div><p class="eyebrow">THE PHYSICAL DESIGN</p><h2>What should the sticker <em>look like?</em></h2><p>Choose the artwork that will be printed on the physical sticker. The photo, voice or video is opened digitally after the NFC tap — it is not printed onto the sticker.</p></div></div>
+<div class="sticker-design-grid" role="group" aria-label="Choose sticker design">
+<button class="sticker-design selected" type="button" data-sticker="little-love" aria-pressed="true"><span class="sticker-art sticker-love"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i></span><span class="sticker-design-name">A little love</span><span class="sticker-design-desc">The classic message</span></button>
+<button class="sticker-design" type="button" data-sticker="you-and-me" aria-pressed="false"><span class="sticker-art sticker-us"><i>♡</i><b>YOU<br>+ ME</b><small>ALWAYS</small></span><span class="sticker-design-name">You + me</span><span class="sticker-design-desc">Simple and sweet</span></button>
+<button class="sticker-design" type="button" data-sticker="tap-here" aria-pressed="false"><span class="sticker-art sticker-tap"><b>YOUR<br>PERSON</b><i>↗</i><small>TAP HERE</small></span><span class="sticker-design-name">Tap here</span><span class="sticker-design-desc">Playful and direct</span></button>
+<button class="sticker-design" type="button" data-sticker="soft-note" aria-pressed="false"><span class="sticker-art sticker-note"><i>♡</i><b>a little<br>piece of me</b><small>FOR YOU</small></span><span class="sticker-design-name">A little piece</span><span class="sticker-design-desc">Quiet and personal</span></button>
+<button class="sticker-design" type="button" data-sticker="minimal" aria-pressed="false"><span class="sticker-art sticker-minimal"><b>♡</b><small>JUST TAP</small></span><span class="sticker-design-name">Minimal</span><span class="sticker-design-desc">Understated</span></button>
+<button class="sticker-design" type="button" data-sticker="personal" aria-pressed="false"><span class="sticker-art sticker-personal"><small>MADE FOR</small><b>YOUR<br>PERSON</b><i>♡</i></span><span class="sticker-design-name">Personalised</span><span class="sticker-design-desc">Add a short name or word</span></button>
+</div>
+<div class="builder-custom-word" id="custom-word-wrap" hidden><label for="sticker-custom-word">Add a short name or word <span>Optional</span></label><input id="sticker-custom-word" maxlength="18" placeholder="e.g. Ants, my love, sunshine"><small>We’ll show this in the sticker preview. Final print character limits still need confirming.</small></div>
+</section>
+<section class="builder-section" id="content-options"><div class="builder-section-head"><span class="builder-step">02</span><div><p class="eyebrow">WHAT THEY FIND WHEN THEY TAP</p><h2>Choose your <em>content.</em></h2><p>Pick a starting package, then add the content you want to include. Your files are not uploaded or stored in this prototype.</p></div></div>
+<div class="content-package-grid">
+<button class="content-package selected" data-package="note" type="button" aria-pressed="true"><span class="package-kicker">THE STARTING POINT</span><b>A note from you</b><span class="package-includes">Written message</span><strong>Price to be set</strong></button>
+<button class="content-package" data-package="photos" type="button" aria-pressed="false"><span class="package-kicker">A LITTLE GALLERY</span><b>Photos & a note</b><span class="package-includes">Written message + photos</span><strong>Price to be set</strong></button>
+<button class="content-package" data-package="voice" type="button" aria-pressed="false"><span class="package-kicker">HEAR YOUR VOICE</span><b>Voice & memories</b><span class="package-includes">Message + photos + voice</span><strong>Price to be set</strong></button>
+<button class="content-package" data-package="full" type="button" aria-pressed="false"><span class="package-kicker">THE FULL MEMORY</span><b>Everything together</b><span class="package-includes">Message + photos + voice + video</span><strong>Price to be set</strong></button>
+</div>
+<div class="content-editor">
+<div class="content-editor-heading"><div><span class="package-kicker">MAKE IT PERSONAL</span><h3>Your content</h3></div><span class="prototype-label">LOCAL PREVIEW ONLY</span></div>
+<label class="builder-field">Your written message<textarea id="gift-message" maxlength="1200" rows="4" placeholder="Write the words you want them to find..."></textarea><span class="field-foot"><span id="message-count">0</span>/1,200 characters</span></label>
+<div class="upload-fields">
+<label class="upload-field" id="photo-field"><span class="upload-icon">▧</span><b>Add photos</b><small>Choose the pictures you want them to see.</small><input type="file" id="photo-upload" accept="image/*" multiple><span class="upload-action">Choose photos</span><span class="upload-result" id="photo-result">No photos selected</span></label>
+<label class="upload-field" id="audio-field"><span class="upload-icon">♫</span><b>Add a voice note</b><small>A recording they can listen to.</small><input type="file" id="audio-upload" accept="audio/*"><span class="upload-action">Choose audio</span><span class="upload-result" id="audio-result">No audio selected</span></label>
+<label class="upload-field" id="video-field"><span class="upload-icon">▶</span><b>Add a video</b><small>A little moment they can watch.</small><input type="file" id="video-upload" accept="video/*"><span class="upload-action">Choose video</span><span class="upload-result" id="video-result">No video selected</span></label>
+</div>
+<div class="storage-meter"><div><span>Selected files</span><b id="total-size">0 MB</b></div><div class="storage-track"><i id="storage-fill"></i></div><small>This is a size estimate from files selected on your device. Package limits and included storage are still to be defined.</small></div>
+</div>
+</section>
+<section class="builder-section" id="page-templates"><div class="builder-section-head"><span class="builder-step">03</span><div><p class="eyebrow">THE DIGITAL EXPERIENCE</p><h2>Choose how it <em>opens.</em></h2><p>This is the page your person sees on their phone after tapping the sticker. It is separate from the artwork printed on the sticker.</p></div></div>
+<div class="page-template-grid">
+<button type="button" class="page-template selected" data-template="letter" aria-pressed="true"><span class="template-mini template-letter"><small>A LITTLE NOTE FOR YOU</small><b>Wish I was<br>there. ♡</b><i></i><i></i></span><b>Love letter</b><small>Warm, simple and personal</small></button>
+<button type="button" class="page-template" data-template="gallery" aria-pressed="false"><span class="template-mini template-gallery"><i></i><i></i><i></i><b>our little moments</b></span><b>Photo memories</b><small>Let the pictures lead</small></button>
+<button type="button" class="page-template" data-template="minimal" aria-pressed="false"><span class="template-mini template-minimal"><b>♡</b><small>something just for you</small><i></i></span><b>Quiet & minimal</b><small>Understated and clean</small></button>
+</div>
+</section>
+<section class="builder-section builder-review" id="review-order"><div class="builder-section-head"><span class="builder-step">04</span><div><p class="eyebrow">BEFORE IT BECOMES A GIFT</p><h2>Take a <em>look.</em></h2><p>Check the sticker design and the digital page together. This is a working preview, not a final production proof.</p></div></div>
+<div class="final-preview-grid"><div class="final-sticker-preview"><span>YOUR STICKER</span><div id="final-sticker" class="sticker-art sticker-love"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i></div><p id="final-sticker-name">A little love</p></div><div class="final-phone-wrap"><span>WHAT THEY SEE AFTER THE TAP</span><div class="final-phone"><div class="final-phone-screen template-letter" id="final-phone-screen"><small>A LITTLE NOTE FOR YOU</small><div class="final-phone-photo" id="preview-photo"><span>♡</span></div><b id="preview-message">Wish I was there. ♡</b><div class="preview-media" id="preview-media">Your memories will appear here</div><small>made with love</small></div></div></div></div>
+<div class="order-summary"><div><p class="eyebrow">YOUR SELECTION</p><h3>Sticker gift summary</h3><p id="summary-sticker">Sticker: A little love</p><p id="summary-package">Content: A note from you</p><p id="summary-template">Page style: Love letter</p></div><div class="summary-price"><span>Estimated total</span><strong id="estimated-total">To be confirmed</strong><small>Pricing is not live yet. No payment or order will be taken here.</small></div></div>
+<div class="builder-next-note"><b>What happens next?</b><p>Once product limits, hosting periods and prices are confirmed, this flow can calculate a real total and take the customer through final proof approval and checkout.</p></div>
+</section>
+</div>
+<aside class="builder-preview-rail"><div class="rail-sticky"><p class="eyebrow">YOUR LIVE PREVIEW</p><div id="rail-sticker" class="sticker-art sticker-love"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i></div><div class="rail-divider"></div><div class="rail-phone-mini"><div class="rail-screen"><small id="rail-template-label">LOVE LETTER</small><b id="rail-message">Wish I was there. ♡</b><span id="rail-content-label">A note from you</span></div></div><div class="rail-price"><span>YOUR PRICE</span><b>To be confirmed</b><small>Package pricing pending cost validation</small></div><a href="#review-order" class="rail-review-link">Review your choices ↓</a></div></aside>
+</div>
+<div class="builder-disclaimer">Prototype only: selections and previews work in this browser, but files are not transmitted, saved to an account or attached to an order. Prices, file allowances, hosting period and final product specifications are not yet approved.</div>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">nuts<span>for</span>connecting</span></a><span>Physical things. Digital possibilities.</span><span>© <span id="year"></span> NutsForConnecting</span></footer>
+</body></html>
