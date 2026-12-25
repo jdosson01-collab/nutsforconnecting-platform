@@ -1,65 +1,4 @@
-const menuToggle = document.querySelector(".menu-toggle");
-const siteNav = document.querySelector(".site-nav");
-
-if (menuToggle && siteNav) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = siteNav.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-  });
-  siteNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      siteNav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open navigation");
-    });
-  });
-}
-const year = document.querySelector("#year");
-if (year) year.textContent = new Date().getFullYear();
-
-
-// Touch It catalogue: local search, category filters and concept previews.
-const productCards = [...document.querySelectorAll(".product-card")];
-const filterButtons = [...document.querySelectorAll(".catalog-filter")];
-const productSearch = document.querySelector("#product-search");
-const emptyMessage = document.querySelector("#catalog-empty");
-let activeProductFilter = "all";
-function filterTouchProducts() {
-  const term = (productSearch?.value || "").trim().toLowerCase();
-  let visible = 0;
-  productCards.forEach((card) => {
-    const categoryMatch = activeProductFilter === "all" || card.dataset.category === activeProductFilter;
-    const searchMatch = !term || (card.dataset.name + " " + card.innerText).toLowerCase().includes(term);
-    const show = categoryMatch && searchMatch;
-    card.hidden = !show;
-    if (show) visible += 1;
-  });
-  if (emptyMessage) emptyMessage.hidden = visible !== 0;
-}
-filterButtons.forEach((button) => button.addEventListener("click", () => {
-  activeProductFilter = button.dataset.filter;
-  filterButtons.forEach((item) => {
-    const active = item === button;
-    item.classList.toggle("active", active);
-    item.setAttribute("aria-pressed", String(active));
-  });
-  filterTouchProducts();
-}));
-if (productSearch) productSearch.addEventListener("input", filterTouchProducts);
-const conceptModal = document.querySelector("#concept-modal");
-const conceptTitle = document.querySelector("#concept-modal-title");
-function closeConceptModal() { if (conceptModal) conceptModal.hidden = true; }
-document.querySelectorAll(".concept-link").forEach((button) => button.addEventListener("click", () => {
-  if (conceptTitle) conceptTitle.textContent = button.dataset.concept || "Product idea";
-  if (conceptModal) conceptModal.hidden = false;
-}));
-document.querySelector(".concept-modal-close")?.addEventListener("click", closeConceptModal);
-conceptModal?.addEventListener("click", (event) => { if (event.target === conceptModal) closeConceptModal(); });
-document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeConceptModal(); });
-
-
-/* Sticker configurator: browser-only prototype interactions; no file upload or persistence. */
+/* Sticker configurator: local-only prototype interactions. */
 (() => {
  const root=document.querySelector(".sticker-builder-page"); if(!root)return;
  const stickerNames={"little-love":"A little love","you-and-me":"You + me","tap-here":"Tap here","soft-note":"A little piece","minimal":"Minimal","personal":"Personalised"};
@@ -67,16 +6,63 @@ document.addEventListener("keydown", (event) => { if (event.key === "Escape") cl
  const templateNames={letter:"Love letter",gallery:"Photo memories",minimal:"Quiet & minimal"};
  let sticker="little-love",pack="note",template="letter",files={photo:[],audio:[],video:[]},urls=[];
  const q=s=>document.querySelector(s);
+ const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function setSelected(selector,attr,value){document.querySelectorAll(selector).forEach(el=>{const yes=el.getAttribute(attr)===value;el.classList.toggle("selected",yes);el.setAttribute("aria-pressed",String(yes));});}
- function stickerMarkup(){const custom=q("#sticker-custom-word")?.value.trim();let b=q("#final-sticker");let r=q("#rail-sticker");[b,r].forEach(el=>{if(!el)return;el.className="sticker-art sticker-"+(sticker==="little-love"?"love":sticker==="you-and-me"?"us":sticker==="tap-here"?"tap":sticker==="soft-note"?"note":sticker==="minimal"?"minimal":"personal");let label=sticker==="little-love"?'<small>IF YOU</small><b>MISS<br>ME</b><i>♡</i>':sticker==="you-and-me"?'<i>♡</i><b>YOU<br>+ ME</b><small>ALWAYS</small>':sticker==="tap-here"?'<b>YOUR<br>PERSON</b><i>↗</i><small>TAP HERE</small>':sticker==="soft-note"?'<i>♡</i><b>a little<br>piece of me</b><small>FOR YOU</small>':sticker==="minimal"?'<b>♡</b><small>JUST TAP</small>':'<small>MADE FOR</small><b>'+((custom||"YOUR PERSON").replace(/[<>]/g,""))+'</b><i>♡</i>';el.innerHTML=label;});q("#final-sticker-name").textContent=stickerNames[sticker];q("#summary-sticker").textContent="Sticker: "+stickerNames[sticker];}
+ function stickerMarkup(){
+  const custom=q("#sticker-custom-word")?.value.trim();
+  [q("#final-sticker"),q("#rail-sticker")].forEach(el=>{if(!el)return;el.className="sticker-art sticker-"+(sticker==="little-love"?"love":sticker==="you-and-me"?"us":sticker==="tap-here"?"tap":sticker==="soft-note"?"note":sticker==="minimal"?"minimal":"personal");
+   const label=sticker==="little-love"?"<small>IF YOU</small><b>MISS<br>ME</b><i>♡</i>":sticker==="you-and-me"?"<i>♡</i><b>YOU<br>+ ME</b><small>ALWAYS</small>":sticker==="tap-here"?"<b>YOUR<br>PERSON</b><i>↗</i><small>TAP HERE</small>":sticker==="soft-note"?"<i>♡</i><b>a little<br>piece of me</b><small>FOR YOU</small>":sticker==="minimal"?"<b>♡</b><small>JUST TAP</small>":"<small>MADE FOR</small><b>"+escapeHTML(custom||"YOUR PERSON")+"</b><i>♡</i>";
+   el.innerHTML=label;
+  });
+  q("#final-sticker-name").textContent=stickerNames[sticker];q("#summary-sticker").textContent="Sticker: "+stickerNames[sticker];
+ }
  document.querySelectorAll("[data-sticker]").forEach(btn=>btn.addEventListener("click",()=>{sticker=btn.dataset.sticker;setSelected("[data-sticker]","data-sticker",sticker);q("#custom-word-wrap").hidden=sticker!=="personal";stickerMarkup();}));
  q("#sticker-custom-word")?.addEventListener("input",stickerMarkup);
- function applyPackage(){const allowed={note:[],photos:["photo"],voice:["photo","audio"],full:["photo","audio","video"]}[pack];document.querySelectorAll("[data-media]").forEach(field=>{const active=allowed.includes(field.dataset.media);field.classList.toggle("is-locked",!active);const input=field.querySelector("input");input.disabled=!active;if(!active){input.value="";files[field.dataset.media]=[];}});refreshFiles();q("#summary-package").textContent="Content: "+packageNames[pack];q("#rail-content-label").textContent=packageNames[pack];}
+ function applyPackage(){
+  const allowed={note:[],photos:["photo"],voice:["photo","audio"],full:["photo","audio","video"]}[pack];
+  document.querySelectorAll("[data-media]").forEach(field=>{const active=allowed.includes(field.dataset.media);field.classList.toggle("is-locked",!active);const input=field.querySelector("input");input.disabled=!active;if(!active){input.value="";files[field.dataset.media]=[];}});
+  refreshFiles();q("#summary-package").textContent="Content: "+packageNames[pack];q("#rail-content-label").textContent=packageNames[pack];renderRecipientExtras();
+ }
  document.querySelectorAll("[data-package]").forEach(btn=>btn.addEventListener("click",()=>{pack=btn.dataset.package;setSelected("[data-package]","data-package",pack);applyPackage();}));
- document.querySelectorAll("[data-template]").forEach(btn=>btn.addEventListener("click",()=>{template=btn.dataset.template;setSelected("[data-template]","data-template",template);q("#summary-template").textContent="Page style: "+templateNames[template];q("#rail-template-label").textContent=templateNames[template].toUpperCase();q("#final-phone-screen").className="final-phone-screen template-"+template;}));
- q("#gift-message")?.addEventListener("input",e=>{q("#message-count").textContent=e.target.value.length;const val=e.target.value.trim();q("#preview-message").textContent=val||"Wish I was there. ♡";q("#rail-message").textContent=val||"Wish I was there. ♡";});
+ function applyTemplate(){
+  q("#final-phone-screen").className="recipient-page template-"+template;
+  q("#summary-template").textContent="Page style: "+templateNames[template];q("#rail-template-label").textContent=templateNames[template].toUpperCase();q("#recipient-template-name").textContent=templateNames[template];
+  const settings={letter:["A LITTLE SOMETHING FOR YOU","A little piece of me.","For the moments when you wish I was a little closer."],gallery:["SOME OF OUR FAVOURITE MOMENTS","Our little story.","A collection of moments I want you to keep."],minimal:["JUST FOR YOU","A little reminder.","Something small, just to bring me close."]}[template];
+  q("#recipient-kicker").textContent=settings[0];q("#recipient-heading").textContent=settings[1];q("#recipient-intro").textContent=settings[2];
+ }
+ document.querySelectorAll("[data-template]").forEach(btn=>btn.addEventListener("click",()=>{template=btn.dataset.template;setSelected("[data-template]","data-template",template);applyTemplate();}));
+ q("#gift-message")?.addEventListener("input",e=>{q("#message-count").textContent=e.target.value.length;q("#preview-message").textContent=e.target.value.trim()||"Wish I was there. ♡";q("#rail-message").textContent=e.target.value.trim()||"Wish I was there. ♡";});
  function fmt(n){return n<1024*1024?(n/1024).toFixed(0)+" KB":(n/1024/1024).toFixed(2)+" MB";}
- function refreshFiles(){let total=0;Object.values(files).flat().forEach(f=>total+=f.size);q("#total-size").textContent=fmt(total);q("#storage-fill").style.width=Math.min(100,total/(100*1024*1024)*100)+"%";q("#photo-result").textContent=files.photo.length?files.photo.length+" photo(s) · "+fmt(files.photo.reduce((a,f)=>a+f.size,0)):"No photos selected";q("#audio-result").textContent=files.audio[0]?files.audio[0].name+" · "+fmt(files.audio[0].size):"No audio selected";q("#video-result").textContent=files.video[0]?files.video[0].name+" · "+fmt(files.video[0].size):"No video selected";let labels=[];if(files.photo.length)labels.push(files.photo.length+" photo(s)");if(files.audio.length)labels.push("voice note");if(files.video.length)labels.push("video");q("#preview-media").textContent=labels.length?labels.join(" · "):"Your memories will appear here";const photo=files.photo[0];const target=q("#preview-photo");urls.forEach(URL.revokeObjectURL);urls=[];target.innerHTML=photo?'<img alt="Selected photo preview" src="'+(urls.push(URL.createObjectURL(photo)),urls[urls.length-1])+'">':'<span>♡</span>';}
- [["photo-upload","photo"],["audio-upload","audio"],["video-upload","video"]].forEach(([id,type])=>q("#"+id)?.addEventListener("change",e=>{files[type]=[...e.target.files];refreshFiles();}));
- stickerMarkup();applyPackage();q("#summary-template").textContent="Page style: "+templateNames[template];
+ function clearUrls(){urls.forEach(URL.revokeObjectURL);urls=[];}
+ function makeUrl(file){const u=URL.createObjectURL(file);urls.push(u);return u;}
+ function renderPhotoPreviews(){
+  const wrap=q("#photo-selection-preview");if(!wrap)return;
+  wrap.innerHTML=files.photo.length?files.photo.map((f,i)=>'<div class="selected-photo-thumb"><img src="'+makeUrl(f)+'" alt="Selected photo '+(i+1)+'"><button type="button" data-remove-photo="'+i+'" aria-label="Remove photo '+(i+1)+'">×</button><small>'+escapeHTML(f.name)+'</small></div>').join(""):'<span class="photo-preview-empty">Your selected photos will appear here.</span>';
+  wrap.querySelectorAll("[data-remove-photo]").forEach(btn=>btn.addEventListener("click",()=>{files.photo.splice(Number(btn.dataset.removePhoto),1);const dt=new DataTransfer();files.photo.forEach(f=>dt.items.add(f));q("#photo-upload").files=dt.files;refreshFiles();}));
+ }
+ function renderRecipientGallery(){
+  const gallery=q("#recipient-gallery-grid"),hero=q("#preview-photo");if(!gallery||!hero)return;
+  hero.innerHTML=files.photo[0]?'<img src="'+makeUrl(files.photo[0])+'" alt="Selected memory">':'<span>♡</span>';
+  gallery.innerHTML=files.photo.length?files.photo.map((f,i)=>'<figure><img src="'+makeUrl(f)+'" alt="Memory '+(i+1)+'"><figcaption>Memory '+(i+1)+'</figcaption></figure>').join(""):'<span class="gallery-placeholder">Your selected photos will appear here.</span>';
+  q("#gallery-link-caption").textContent=files.photo.length?files.photo.length+" photo memories · tap to open":"A place for your photos";
+ }
+ function renderRecipientExtras(){
+  const el=q("#preview-extra-content");if(!el)return;const bits=[];
+  if(["voice","full"].includes(pack))bits.push('<div class="recipient-audio-card"><span>♫</span><div><b>A voice note for you</b><small>Press play to hear a message</small></div><button type="button" disabled>▶</button></div>');
+  if(pack==="full")bits.push('<div class="recipient-video-card"><span>▶</span><div><b>A little video</b><small>Your video memory will play here</small></div></div>');
+  el.innerHTML=bits.join("");
+ }
+ function refreshFiles(){
+  let total=0;Object.values(files).flat().forEach(f=>total+=f.size);
+  q("#total-size").textContent=total?(total/1024/1024).toFixed(2)+" MB":"0 MB";q("#storage-fill").style.width=Math.min(100,total/(100*1024*1024)*100)+"%";
+  q("#photo-result").textContent=files.photo.length?files.photo.length+" photo(s) · "+fmt(files.photo.reduce((a,f)=>a+f.size,0)):"No photos selected";
+  q("#audio-result").textContent=files.audio[0]?files.audio[0].name+" · "+fmt(files.audio[0].size):"No audio selected";
+  q("#video-result").textContent=files.video[0]?files.video[0].name+" · "+fmt(files.video[0].size):"No video selected";
+  renderPhotoPreviews();renderRecipientGallery();renderRecipientExtras();
+ }
+ document.querySelectorAll("[data-media]").forEach(field=>field.querySelector("input")?.addEventListener("change",e=>{files[field.dataset.media]=[...e.target.files];refreshFiles();}));
+ q("#open-preview-gallery")?.addEventListener("click",()=>{q("#recipient-gallery-overlay").hidden=false;});
+ q("#close-preview-gallery")?.addEventListener("click",()=>{q("#recipient-gallery-overlay").hidden=true;});
+ stickerMarkup();applyPackage();applyTemplate();
+ window.addEventListener("beforeunload",clearUrls);
 })();
