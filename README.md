@@ -20,7 +20,7 @@ Open `index.html` in a browser. The Google Fonts stylesheet requires an internet
 
 - The homepage introduces NutsForConnecting as a broad physical-to-digital solutions business, not a single-product shop.
 - Touch It is one discovery route within the wider business, not the definition of the whole venture.
-- The Touch It page currently establishes the experience and discovery direction; a verified product catalogue still needs to be populated from the approved product inventory.
+- The Touch It page now includes an eight-card concept catalogue for layout testing; concepts remain unapproved and are not available for purchase.
 - “Know It” and “Touch It” are presented as complementary experience types, not mutually exclusive product categories.
 - Contact details have intentionally been left out until the correct business contact channel is confirmed.
 - No customer data, authentication, payments, NFC provisioning or backend services are implemented yet.
