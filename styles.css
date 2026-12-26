@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 :root {
   --ink:#202224; --muted:#68736b; --paper:#f5f4ee; --white:#fffefa;
-  --hover-orange:#e9783f; --hover-orange:#e9783f; --line:rgba(32,34,36,.14);
+  --hover-orange:#e9783f; --line:rgba(32,34,36,.14);
   --display:"Manrope",sans-serif; --body:"DM Sans",sans-serif;
 }
 *{box-sizing:border-box}
