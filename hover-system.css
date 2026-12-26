@@ -7,7 +7,7 @@
  --hover-body:"DM Sans",sans-serif;--hover-editorial:"Instrument Serif",serif;
  /* Legacy component tokens now resolve to the HOVER palette */
  --ink:var(--hover-ink);--muted:var(--hover-muted);--paper:var(--hover-paper);--white:var(--hover-white);
- --lime:var(--hover-orange);--olive:var(--hover-orange);--line:var(--hover-line);
+ --hover-orange:var(--hover-orange);--hover-orange:var(--hover-orange);--line:var(--hover-line);
  --display:var(--hover-display);--body:var(--hover-body);
 }
 html{scroll-behavior:smooth}
@@ -87,7 +87,7 @@ body:not(.hover-shop-home) .product-info p,body:not(.hover-shop-home) .miss-item
 body:not(.hover-shop-home) .product-visual,body:not(.hover-shop-home) .miss-item-art,body:not(.hover-shop-home) .know-illustration{
  background:radial-gradient(circle at 50% 40%,#55595a,#292d2f 75%)!important;color:#fff!important
 }
-body:not(.hover-shop-home) .product-visual svg [fill="#d9ef7b"]{fill:var(--hover-orange)!important}
+body:not(.hover-shop-home) .product-visual svg [fill="#e9783f"]{fill:var(--hover-orange)!important}
 body:not(.hover-shop-home) .concept-status,body:not(.hover-shop-home) .product-flag{color:#a95d37!important}
 body:not(.hover-shop-home) .concept-link,body:not(.hover-shop-home) .miss-config-link{color:var(--hover-orange)!important}
 body:not(.hover-shop-home) .catalog-filter{border:1px solid var(--hover-line)!important;border-radius:3px!important;background:transparent!important;color:var(--hover-ink)!important}
@@ -168,9 +168,9 @@ body:not(.hover-shop-home) .site-nav a:focus-visible,body:not(.hover-shop-home) 
  body:not(.hover-shop-home) .builder-layout{grid-template-columns:1fr!important}
 }
 /* Replace remaining legacy lime/olive artwork accents */
-body:not(.hover-shop-home) .product-visual svg path[stroke="#9a9d88"]{stroke:#d7c7ba!important}
-body:not(.hover-shop-home) .product-visual svg path[stroke="#66783a"]{stroke:var(--hover-orange)!important}
-body:not(.hover-shop-home) .product-visual svg [fill="#d9ef7b"],
+body:not(.hover-shop-home) .product-visual svg path[stroke="#777875"]{stroke:#d7c7ba!important}
+body:not(.hover-shop-home) .product-visual svg path[stroke="#202224"]{stroke:var(--hover-orange)!important}
+body:not(.hover-shop-home) .product-visual svg [fill="#e9783f"],
 body:not(.hover-shop-home) .miss-token i,body:not(.hover-shop-home) .miss-heart,
 body:not(.hover-shop-home) .miss-screen-heart{color:var(--hover-orange)!important;fill:var(--hover-orange)!important}
 body:not(.hover-shop-home) .know-card-art i:nth-child(2){background:var(--hover-orange)!important}
