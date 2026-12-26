@@ -137,7 +137,7 @@ Mobile header:
 
 The active destination may be highlighted, but pages must not invent their own navigation menus. Product detail/configurator pages retain the shared global header. Account pages may add a secondary account navigation inside the account area, not replace the global navigation.
 
-Remove My Things from global navigation. It lives under Account. Remove page-specific navigation variations and inconsistent promotional/banner systems. Each page uses the same global structure; page-specific hero copy and calls to action may vary according to the page's job.
+Account is the only customer destination. Product ownership, editing and connected-experience management are handled inside Account; there is no separate product-management page. Remove page-specific navigation variations and inconsistent promotional/banner systems. Each page uses the same global structure; page-specific hero copy and calls to action may vary according to the page's job.
 
 ## 5. Product information model
 
@@ -263,7 +263,7 @@ The shop makes the existing commercial process visible and transactional online.
 - A persistent basket and customer account relationship.
 - Server-created orders and verified payment status.
 - An order record that connects the purchased physical item to its configuration, production/dispatch work and, where applicable, its connected digital experience.
-- Customer access to order history and management of owned products through Account, including My Things.
+- Customer access to order history and management of owned products and connected experiences through Account.
 
 These are platform capabilities and integration work. They are not, by themselves, new recurring operating-cost categories. Any chosen third-party platform or provider must be assessed for its actual fee, but no additional subscription or service is assumed until a provider is selected.
 
