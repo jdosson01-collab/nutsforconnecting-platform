@@ -72,4 +72,4 @@
 
 
 /* HOVER shop catalogue interactions. */
-(()=>{const year=document.querySelector("#year");if(year)year.textContent=new Date().getFullYear();const grid=document.querySelector("#shop-product-grid");if(!grid)return;let filter="all";const search=document.querySelector("#shop-search"),buttons=[...document.querySelectorAll(".shop-filter")],cards=[...grid.querySelectorAll(".shop-product-card")],empty=document.querySelector("#shop-no-results");const apply=()=>{const q=(search?.value||"").trim().toLowerCase();let shown=0;cards.forEach(card=>{const match=(filter==="all"||card.dataset.category===filter)&&(!q||(card.dataset.search+" "+card.textContent).toLowerCase().includes(q));card.hidden=!match;if(match)shown++;});if(empty)empty.hidden=shown!==0;};buttons.forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;buttons.forEach(x=>{const active=x===b;x.classList.toggle("is-active",active);x.setAttribute("aria-pressed",String(active));});apply();}));search?.addEventListener("input",apply);})();
+(()=>{const year=document.querySelector("#year");if(year)year.textContent=new Date().getFullYear();})();

@@ -3,16 +3,16 @@
 HOVER is a physical-products business with connected digital experiences. The public site is organised as an online shop; Touch It and Know It are product-experience collections, not separate businesses or mutually exclusive product types.
 
 ## Current storefront
-- `index.html` — shop-first homepage, collection routes, searchable/filterable idea shelf and how HOVER works.
+- `index.html` — two-door home page: Touch It and Know It.
 - `help.html` — dedicated Help and FAQ destination, also reachable from the shared navigation.
-- `touch-it.html` — Touch It collection and product concept previews.
-- `know-it.html` — Know It collection introduction.
-- `miss-me.html` and `sticker-config.html` — existing If You Miss Me product exploration and configurator prototype.
+- `touch-it.html` — Touch It products; the sticker is the first one (`sticker.html`).
+- `know-it.html` — Know It items.
+- `sticker.html` and `sticker-config.html` — sticker product page and personalising prototype.
 - `basket.html` — basket entry/empty state.
 - `account.html` — account area prototype.
 - `recipient.html`, `order-confirmation.html`, `orders.html` — recipient and order-flow demonstrations.
 - `styles.css` — original layout and component foundations.
-- `hover-premium.css` — homepage premium visual direction.
+- `layout.css`, `brand.css` — current layouts and logo lock-up.
 - `hover-system.css` — shared HOVER palette, typography, navigation, controls and responsive design system for secondary pages.
 - `hover-pages.css` — consolidated page layouts and page-specific presentation, loaded after the shared design system.
 - `script.js` — shared navigation and configurator/catalogue interactions.
