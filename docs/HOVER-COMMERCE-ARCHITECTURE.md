@@ -53,7 +53,7 @@ Do not show invented prices, stock, shipping promises, reviews or availability. 
 
 ### B. Customer account — relationship, purchases and management
 
-Account is the customer's identity and control area, not a sibling destination to My Things.
+Account is the customer's identity and control area, the single customer destination; all personal product management lives inside Account.
 
 Account entry points:
 - Header Account link/icon
@@ -64,14 +64,14 @@ Account entry points:
 Customer account sections:
 - Overview / dashboard
 - My Orders
-- My Things
+- Your products
 - My Profile and addresses
 - Saved basket / saved items (where supported)
 - Sharing and permissions
 - Security, password and sessions
 - Support / help requests
 
-My Things is one section inside the account. It is the customer's collection of owned or managed connected products and experiences. It is not the login page, not the public shop and not a separate top-level destination.
+Your products is the account section containing the customer's owned or managed connected products and experiences. Account is the only customer destination and the only sign-in entry point.
 
 Purchaser, owner, administrator, contributor and recipient may be different people. The account model must preserve those roles. A recipient must not be forced to register merely to view an ordinary gift experience. A recipient may later be invited to contribute or accept ownership through a deliberate flow.
 
@@ -87,7 +87,7 @@ The tap experience:
 - May have product-specific page structures, content types and presentation themes
 - Must support access rules where content is private or restricted
 
-Owners manage the experience from Account > My Things. Editing is not embedded as an accidental public link on the recipient page.
+Owners manage the experience from Account > Your products. Editing is not embedded as an accidental public link on the recipient page.
 
 ## 3. Primary customer journeys
 
@@ -107,10 +107,10 @@ The checkout sequence is deliberately staged:
 An order/checkout record may be retained before payment with an explicit status such as `awaiting_payment`. Failed, abandoned or unverified payments must not trigger production, provisioning or dispatch. The basket must persist across refreshes and return visits on the same browser/device; cross-device synchronisation requires the eventual customer account and server-side cart service. A local-browser prototype may retain a checkout draft for demonstration, but it is not a secure production store for personal information.
 
 ### Return customer
-Shop or Account → sign in → restore basket / view orders / continue configuration / manage My Things.
+Shop or Account → sign in → restore basket / view orders / continue configuration / manage their products.
 
 ### Gift purchaser and recipient
-Purchaser buys and configures the product → HOVER provisions the product and stable tap address → recipient taps and views the experience without needing an account → purchaser/owner can later update it through Account > My Things.
+Purchaser buys and configures the product → HOVER provisions the product and stable tap address → recipient taps and views the experience without needing an account → purchaser/owner can later update it through Account > Your products.
 
 ### Information-led product
 Customer selects a Know It product → product detail explains what is stored on-tag and what requires a hosted page → selects required options → basket and checkout → owner/admin manages hosted information where applicable. Offline capability must be technically tested and stated accurately per product.
@@ -181,7 +181,7 @@ Do not present these prototypes as real:
 - Shared baskets
 - Payment processing
 - Order submission or fulfilment
-- Customer-wide My Things
+- Customer-wide product management inside Account
 - Online media hosting
 - NFC provisioning or stable production URLs
 
@@ -215,7 +215,7 @@ Security requirements:
 3. Define the product catalogue schema and configuration rules so Touch It, Know It and other business umbrellas can coexist without duplicating product logic.
 4. Select and verify the production commerce, authentication, database, storage and payment architecture before implementing real accounts or checkout.
 5. Build the basket and checkout against server-validated product data and real order/payment services.
-6. Build customer Account with My Orders and My Things as sections.
+6. Build customer Account with Orders and Your products as sections.
 7. Build the connected experience runtime, owner editor, sharing/permissions and NFC provisioning.
 8. Test the complete purchaser, owner, contributor and recipient journeys on mobile and desktop before launch.
 
@@ -233,7 +233,7 @@ Do not delete local IndexedDB demo data or imply it has been migrated. Do not re
 
 - No production authentication, commerce backend, payment integration, shared customer database, online media hosting or NFC provisioning is implemented.
 - Current product cards are concept placeholders and some interactions are preview-only.
-- The current Account and My Things pages are separate prototypes and must be consolidated into the customer-account hierarchy.
+- The the former separate product-management page has been retired; its product-management functions belong inside Account.
 - The current global navigation differs between pages and must be standardised.
 - The available Business Bible in the Library is version 0.5. Reconcile this architecture against the user's newer Business Bible version 8 when it is supplied; do not silently treat older document wording as newer decisions.
 
