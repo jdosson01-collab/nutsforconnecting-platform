@@ -119,15 +119,15 @@ Customer selects a Know It product → product detail explains what is stored on
 
 Use one shared site header and footer across all public shop pages and all customer account pages.
 
-Desktop header:
-- HOVER logo → home/shop
-- Shop (all products)
+Desktop header (current prototype):
+- HOVER logo → home
+- Home
 - Touch It
 - Know It
 - About
 - Help
 - Account
-- Basket icon with item count
+- Basket with item count
 
 Mobile header:
 - HOVER logo
@@ -234,8 +234,8 @@ Do not delete local IndexedDB demo data or imply it has been migrated. Do not re
 - No production authentication, commerce backend, payment integration, shared customer database, online media hosting or NFC provisioning is implemented.
 - Current product cards are concept placeholders and some interactions are preview-only.
 - The the former separate product-management page has been retired; its product-management functions belong inside Account.
-- The current global navigation differs between pages and must be standardised.
-- The available Business Bible in the Library is version 0.5. Reconcile this architecture against the user's newer Business Bible version 8 when it is supplied; do not silently treat older document wording as newer decisions.
+- The shared navigation is present across the current pages, but page-level link targets still need checking. At inspection, `delivery-details.html` labelled a link "About" while pointing it to `help.html`; this must point to `about.html`.
+- This architecture is a proposed implementation document, not the authority for business decisions. Reconcile it against the latest user-confirmed HOVER decisions and current Business Bible in the Library. Do not hard-code an assumed Bible version here; later explicit user decisions take precedence over older document wording.
 
 ## 11. Commercial impact of the e-commerce storefront
 
