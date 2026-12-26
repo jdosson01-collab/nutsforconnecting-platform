@@ -5,44 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Your HOVER account</title>
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="hover-premium.css">
-<style>
-.account-shell{max-width:1080px;margin:48px auto 80px;padding:0 24px}
-.account-heading{max-width:650px;margin-bottom:30px}
-.account-heading h1{font:800 clamp(38px,6vw,58px)/1 var(--display);letter-spacing:-3px;margin:0 0 12px}
-.account-heading p{color:var(--muted);line-height:1.7;font-size:14px}
-.account-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:start}
-.account-menu,.account-content{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px}
-.account-menu{display:grid;gap:7px}
-.account-menu button{border:0;background:transparent;text-align:left;padding:13px 12px;border-radius:8px;font:600 12px var(--body);color:var(--ink);cursor:pointer}
-.account-menu button[aria-selected=true]{background:#e9eddd}
-.account-content{padding:clamp(20px,4vw,36px);min-height:410px}
-.account-content h2{font:750 25px var(--display);letter-spacing:-.8px;margin:0 0 8px}
-.account-copy{font-size:12px;color:var(--muted);line-height:1.7;margin:0 0 23px;max-width:570px}
-.account-form{max-width:470px}
-.account-form label{display:block;font-size:11px;font-weight:700;margin:16px 0 7px}
-.account-form input{width:100%;padding:13px;border:1px solid var(--line);border-radius:7px;background:white;font:14px var(--body)}
-.account-form .button{margin-top:20px;border:0;cursor:pointer}
-.account-small{font-size:11px;color:var(--muted);line-height:1.6;margin-top:16px}
-.account-inline{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:11px}
-.account-inline button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer;font:600 11px var(--body)}
-.account-callout{background:#f0f1e9;border-radius:9px;padding:15px 17px;margin-top:25px;font-size:11px;line-height:1.65;color:#59634f}
-.account-callout strong{display:block;color:var(--ink);margin-bottom:4px}
-.account-security-row{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}
-.account-security-row:last-child{border-bottom:0}
-.account-security-row b{font:700 13px var(--display)}
-.account-security-row p{font-size:11px;color:var(--muted);margin:5px 0 0;line-height:1.5}
-.account-security-row button{border:1px solid var(--line);background:white;border-radius:5px;padding:9px 12px;font:600 10px var(--body);white-space:nowrap;cursor:pointer}
-.account-state{font-size:11px;color:#7b5a26;line-height:1.6;margin-top:18px}
-.account-panel[hidden]{display:none}
-.account-workspace{grid-column:1/-1}.account-workspace-menu{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}.account-workspace-menu button{border:1px solid var(--line)}.account-workspace-menu button[aria-selected=true]{background:#f7e5da;border-color:#e9783f}.account-product-card{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:12px;background:#fffefa;margin:18px 0}.account-product-card h3{font:700 19px var(--display);margin:0 0 8px}.account-product-card p{font-size:12px;color:var(--muted);line-height:1.6;margin:4px 0}.account-editor{display:grid;gap:14px;margin-top:20px}.account-editor label{display:block;font-size:11px;font-weight:700;margin-bottom:7px}.account-editor textarea,.account-editor select,.account-editor input{width:100%;padding:13px;border:1px solid var(--line);border-radius:7px;background:white;font:14px var(--body)}.account-editor textarea{min-height:130px;resize:vertical}.account-photo-list{font-size:11px;color:var(--muted);line-height:1.7}.account-actions{display:flex;gap:10px;flex-wrap:wrap}.account-actions button,.account-actions a{cursor:pointer}.account-demo-note{font-size:11px;color:#866044;line-height:1.6;margin-top:12px}
-@media(max-width:680px){.account-workspace-menu{grid-template-columns:repeat(2,minmax(0,1fr))}.account-product-card{grid-template-columns:1fr}}
-@media(max-width:680px){.account-shell{margin-top:34px;padding:0 17px}.account-layout{grid-template-columns:1fr;gap:12px}.account-menu{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px}.account-menu button{padding:11px 8px;text-align:center;font-size:10px}.account-content{min-height:360px}.account-security-row{align-items:flex-start}.account-security-row button{font-size:9px}}
-</style>
 <script src="script.js" defer></script><script src="hover-cart.js" defer></script>
 <script src="account.js" defer></script>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="hover-system.css">
+<link rel="stylesheet" href="hover-pages.css">
 </head>
 <body>
 <header class="site-header">
