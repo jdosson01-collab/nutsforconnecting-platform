@@ -36,3 +36,34 @@
  .h-doors{grid-template-columns:1fr 1fr}
  .h-how ol{grid-template-columns:repeat(3,1fr)}
 }
+/* Tighter spacing. */
+.h-wrap{padding:22px 20px 24px;gap:16px}
+.h-home .h-hero h1{font-size:clamp(38px,5vw,56px)}
+.h-lead{margin:12px 0 16px}
+.h-note{margin-top:10px}
+.h-visual{height:180px}
+.h-phone{width:136px;height:180px;padding:16px 10px;border-width:6px;border-radius:22px;transform:rotate(4deg)}
+.h-phone b{font-size:25px;margin:14px 0}
+.h-token{width:84px;height:84px;bottom:0}
+.h-section{padding:20px 20px}
+.h-door{padding:16px}
+.h-icons{margin-bottom:10px}.h-icons svg{width:56px!important;height:56px!important}
+.h-door p{margin:6px 0 8px}
+.h-home .h-how h2{font-size:24px;margin-bottom:12px}
+.h-how{padding-bottom:28px}
+.h-how ol{gap:12px}
+.h-how li svg{width:52px!important;height:52px!important}
+@media(min-width:760px){
+ .h-wrap{padding:32px}
+ .h-visual{height:250px}
+ .h-phone{width:170px;height:240px;padding:28px 14px}
+ .h-phone b{font-size:32px;margin:26px 0}
+ .h-token{width:104px;height:104px;bottom:8px}
+ .h-section{padding:28px 32px}
+ .h-door{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-content:start}
+ .h-icons{flex-direction:column;grid-row:span 3;margin:0;gap:8px}
+ .h-door h3,.h-door p{grid-column:2}
+}
+.h-phone span{white-space:nowrap;font-size:10px;line-height:1.3;padding:7px 2px}
+.h-phone b{line-height:1.1;margin-top:26px}
+@media(min-width:760px){.h-door{grid-template-rows:min-content min-content 1fr}.h-phone b{margin-top:40px}}
