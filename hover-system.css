@@ -7,7 +7,7 @@
  --hover-body:"DM Sans",sans-serif;--hover-editorial:"Instrument Serif",serif;
  /* Legacy component tokens now resolve to the HOVER palette */
  --ink:var(--hover-ink);--muted:var(--hover-muted);--paper:var(--hover-paper);--white:var(--hover-white);
- --hover-orange:var(--hover-orange);--hover-orange:var(--hover-orange);--line:var(--hover-line);
+ --line:var(--hover-line);
  --display:var(--hover-display);--body:var(--hover-body);
 }
 html{scroll-behavior:smooth}
