@@ -37,3 +37,4 @@ body.v2{background:#f5f1eb;color:#202224}
  .tiles{grid-template-columns:repeat(3,1fr)}
  .p2{grid-template-columns:1fr 1fr;align-items:start}
 }
+.v2 .v2-intro{margin:0 0 18px;max-width:52ch;line-height:1.5;color:#565953}
