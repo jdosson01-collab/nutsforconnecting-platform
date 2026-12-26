@@ -7,13 +7,14 @@ Status: Working implementation map — structure and integration first
 
 HOVER is one integrated platform, not a collection of disconnected microsites. Shared records and services must carry information between the public site, product configuration, checkout, customer account, recipient pages and business administration. A single source of truth must own each record.
 
-Build order:
-1. Screen and journey structure.
-2. Shared data model and service architecture.
-3. Authentication, accounts and permissions.
-4. Product/order/content workflows.
-5. Cross-role integration and end-to-end testing.
-6. Visual design refinement.
+Current build order:
+1. Apply the already-approved HOVER visual identity consistently across every existing page and remove conflicting legacy presentation rules.
+2. Complete the standard Buy and Customize journeys for the one selected product, through basket, delivery details, delivery-cost confirmation, payment state and order confirmation.
+3. Verify those journeys end to end before expanding the product catalogue.
+4. Define and implement shared data, authentication, permissions and production services needed to replace local prototype behaviour.
+5. Integrate account ownership, recipient experiences and business fulfilment, then test across separate devices and roles.
+
+The visual direction is already decided; it is not a future discovery task. The one-product scope is intentional and is the test case for completing commerce, not a request to populate the whole catalogue first.
 
 Do not spend build time polishing colours, fonts or decorative artwork while core journeys are incomplete. Keep layouts usable and consistent enough to test.
 
@@ -210,6 +211,13 @@ Test complete journeys across separate browsers/devices and user roles, includin
 
 ### Checkpoint G — visual refinement
 Only after the above is stable, consolidate CSS and apply the finished HOVER identity and page-specific experience styling.
+
+## Current agreed implementation decisions — 26 December 2026
+
+- Apply the approved HOVER design system to all pages now: charcoal, warm off-white and tangerine; Space Grotesk display, DM Sans body/interface and Instrument Serif editorial accents.
+- Do not retain page-specific legacy themes, old font families, inline style overrides or conflicting duplicate visual systems. Keep necessary layout/interaction structure while consolidating presentation into the shared stylesheets.
+- The homepage's premium visual direction is the reference. Secondary pages should share its identity while retaining page-appropriate layouts and content hierarchy.
+- Complete the selected product's ordinary Buy path as well as its Customize path before broadening the catalogue. A single active product is deliberate for end-to-end validation.
 
 ## Working review rule
 
