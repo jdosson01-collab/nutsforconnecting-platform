@@ -5,6 +5,10 @@
  --hover-line:rgba(25,27,29,.14);--hover-orange:#e9783f;--hover-orange-bright:#f08a50;
  --hover-orange-soft:#f5e4d9;--hover-display:"Space Grotesk",sans-serif;
  --hover-body:"DM Sans",sans-serif;--hover-editorial:"Instrument Serif",serif;
+ /* Legacy component tokens now resolve to the HOVER palette */
+ --ink:var(--hover-ink);--muted:var(--hover-muted);--paper:var(--hover-paper);--white:var(--hover-white);
+ --lime:var(--hover-orange);--olive:var(--hover-orange);--line:var(--hover-line);
+ --display:var(--hover-display);--body:var(--hover-body);
 }
 html{scroll-behavior:smooth}
 body:not(.hover-shop-home){margin:0!important;background:var(--hover-paper)!important;color:var(--hover-ink)!important;font-family:var(--hover-body)!important;-webkit-font-smoothing:antialiased}
@@ -163,3 +167,11 @@ body:not(.hover-shop-home) .site-nav a:focus-visible,body:not(.hover-shop-home) 
  body:not(.hover-shop-home) .field.full,body:not(.hover-shop-home) .edit-grid .wide{grid-column:auto!important}
  body:not(.hover-shop-home) .builder-layout{grid-template-columns:1fr!important}
 }
+/* Replace remaining legacy lime/olive artwork accents */
+body:not(.hover-shop-home) .product-visual svg path[stroke="#9a9d88"]{stroke:#d7c7ba!important}
+body:not(.hover-shop-home) .product-visual svg path[stroke="#66783a"]{stroke:var(--hover-orange)!important}
+body:not(.hover-shop-home) .product-visual svg [fill="#d9ef7b"],
+body:not(.hover-shop-home) .miss-token i,body:not(.hover-shop-home) .miss-heart,
+body:not(.hover-shop-home) .miss-screen-heart{color:var(--hover-orange)!important;fill:var(--hover-orange)!important}
+body:not(.hover-shop-home) .know-card-art i:nth-child(2){background:var(--hover-orange)!important}
+body:not(.hover-shop-home) .concept-link:hover,body:not(.hover-shop-home) .miss-config-link:hover{color:#b9582d!important}
