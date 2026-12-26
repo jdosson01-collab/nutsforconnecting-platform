@@ -3,7 +3,8 @@
 HOVER is a physical-products business with connected digital experiences. The public site is organised as an online shop; Touch It and Know It are product-experience collections, not separate businesses or mutually exclusive product types.
 
 ## Current storefront
-- `index.html` — shop-first homepage, collection routes, searchable/filterable idea shelf, how HOVER works and quick answers.
+- `index.html` — shop-first homepage, collection routes, searchable/filterable idea shelf and how HOVER works.
+- `help.html` — dedicated Help and FAQ destination, also reachable from the shared navigation.
 - `touch-it.html` — Touch It collection and product concept previews.
 - `know-it.html` — Know It collection introduction.
 - `miss-me.html` and `sticker-config.html` — existing If You Miss Me product exploration and configurator prototype.
@@ -11,7 +12,9 @@ HOVER is a physical-products business with connected digital experiences. The pu
 - `account.html` — account area prototype.
 - `my-things.html` — customer product-management prototype.
 - `recipient.html`, `order-confirmation.html`, `orders.html` — recipient and order-flow demonstrations.
-- `styles.css` — shared design system; black/white/greys, Montserrat headings and DM Sans body text.
+- `styles.css` — original layout and component foundations.
+- `hover-premium.css` — homepage premium visual direction.
+- `hover-system.css` — shared HOVER palette, typography, controls, page surfaces and responsive overrides for every secondary page.
 - `script.js` — shared navigation and configurator/catalogue interactions.
 - `order-flow.js` — local-only demonstration order flow.
 
@@ -19,7 +22,7 @@ HOVER is a physical-products business with connected digital experiences. The pu
 - Brand: HOVER.
 - Tagline: “A little tap. A lot more.”
 - Existing circular two-stroke emblem is retained.
-- Monochrome black, white and greys; Montserrat for headings/brand and DM Sans for body copy.
+- Warm paper, charcoal and restrained tangerine; Space Grotesk display, DM Sans interface/body and Instrument Serif editorial accents.
 - Shared global navigation: Shop, Touch It, Know It, About, Help, Account and Basket.
 - My Things lives inside Account; it is not a global navigation destination.
 
