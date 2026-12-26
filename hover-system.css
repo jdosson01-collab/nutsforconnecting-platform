@@ -168,7 +168,7 @@ body:not(.hover-shop-home) .site-nav a:focus-visible,body:not(.hover-shop-home) 
  body:not(.hover-shop-home) .builder-layout{grid-template-columns:1fr!important}
 }
 /* Keep legacy artwork accents on the HOVER palette. */
-body:not(.hover-shop-home) .product-visual svg path[stroke="#777875"]{stroke:#d7c7ba!important}
+body:not(.hover-shop-home) .product-visual svg path[stroke="#737572"]{stroke:#d7c7ba!important}
 body:not(.hover-shop-home) .product-visual svg path[stroke="#202224"]{stroke:var(--hover-orange)!important}
 body:not(.hover-shop-home) .product-visual svg [fill="#e9783f"],
 body:not(.hover-shop-home) .miss-token i,body:not(.hover-shop-home) .miss-heart,
