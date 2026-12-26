@@ -13,7 +13,8 @@ HOVER is a physical-products business with connected digital experiences. The pu
 - `recipient.html`, `order-confirmation.html`, `orders.html` — recipient and order-flow demonstrations.
 - `styles.css` — original layout and component foundations.
 - `hover-premium.css` — homepage premium visual direction.
-- `hover-system.css` — shared HOVER palette, typography, controls, page surfaces and responsive overrides for every secondary page.
+- `hover-system.css` — shared HOVER palette, typography, navigation, controls and responsive design system for secondary pages.
+- `hover-pages.css` — consolidated page layouts and page-specific presentation, loaded after the shared design system.
 - `script.js` — shared navigation and configurator/catalogue interactions.
 - `order-flow.js` — local-only demonstration order flow.
 
@@ -28,6 +29,6 @@ HOVER is a physical-products business with connected digital experiences. The pu
 ## Important current status
 This is a frontend prototype, not a production transactional shop. The product tiles on the homepage are existing concepts and are explicitly labelled in development/future concept. No unapproved prices, stock levels or product specifications have been invented.
 
-The current account, basket and order flows are presentation/prototype screens. Authentication, shared customer database, production basket persistence, payment processing, order creation, media hosting and NFC provisioning are not connected. The local IndexedDB demonstration data must not be represented as cross-device customer data or migrated/deleted without an explicit data review.
+The current account, basket and order flows are presentation/prototype screens. The active commerce build is deliberately being developed around one selected product first, so its standard Buy path and its Customize path can each be completed and tested end to end before the catalogue expands. Do not treat the one-product scope as a missing-catalogue defect. Authentication, shared customer database, production basket persistence, payment processing, order creation, media hosting and NFC provisioning are not connected. The local IndexedDB demonstration data must not be represented as cross-device customer data or migrated/deleted without an explicit data review.
 
 Production commerce and connected-product services must be selected and implemented before HOVER accepts real customer orders or personal content.
