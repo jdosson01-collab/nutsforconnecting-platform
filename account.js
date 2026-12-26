@@ -15,7 +15,7 @@
  document.querySelectorAll("[data-demo-notice]").forEach(b=>b.addEventListener("click",()=>{if(state)state.textContent="Session management will be connected when the authentication service is implemented."}));
  async function createDemo(){
   let o=await get(DEMO_ID);
-  if(!o)o={id:DEMO_ID,createdAt:new Date().toISOString(),status:"DEMONSTRATION — NOT A PAID ORDER",customer:{name:"HOVER demonstration",email:DEMO_EMAIL,phone:""},recipientName:"Anthony",productName:"If You Miss Me, Tap This — NFC sticker (demonstration)",sticker:"little-love",customWord:"",pack:"photos",template:"letter",message:"",media:{photo:[],audio:[],video:[]},totalBytes:0,isDemo:true};
+  if(!o)o={id:DEMO_ID,createdAt:new Date().toISOString(),status:"DEMONSTRATION — NOT A PAID ORDER",customer:{name:"HOVER demonstration",email:DEMO_EMAIL,phone:""},recipientName:"Anthony",productName:"Custom sticker (demonstration)",sticker:"little-love",customWord:"",pack:"photos",template:"letter",message:"",media:{photo:[],audio:[],video:[]},totalBytes:0,isDemo:true};
   await save(o);showWorkspace("products",o.id);
  }
  function showWorkspace(view="overview",itemId=DEMO_ID){
@@ -29,7 +29,7 @@
  async function renderView(view,itemId){
   if(view==="overview"){
    const orders=await all();
-   workspaceContent.innerHTML='<h2>Your account.</h2><p class="account-copy">Manage your purchases, products and connected experiences from here.</p><div class="account-product-card"><div><h3>Your products</h3><p>'+orders.length+' local demonstration item(s) available in this browser.</p></div><button class="button button-dark" type="button" data-open-products>View products →</button></div>';
+   workspaceContent.innerHTML='<h2>Your account.</h2><p class="account-copy">Manage your orders and products here.</p><div class="account-product-card"><div><h3>Your products</h3><p>'+orders.length+' local demonstration item(s) available in this browser.</p></div><button class="button button-dark" type="button" data-open-products>View products →</button></div>';
    workspaceContent.querySelector("[data-open-products]").onclick=()=>showWorkspace("products",itemId);return;
   }
   if(view==="products"){await renderProducts(itemId);return}
@@ -39,7 +39,7 @@
  async function renderProducts(itemId){
   const orders=(await all()).sort((a,b)=>(b.createdAt||"").localeCompare(a.createdAt||""));
   const selected=orders.find(o=>o.id===itemId)||orders.find(o=>o.id===DEMO_ID);
-  workspaceContent.innerHTML='<h2>Your products.</h2><p class="account-copy">Products connected to your account will appear here. Select a product to manage its experience.</p>'+(orders.length?orders.map(o=>'<article class="account-product-card"><div><h3>'+safe(o.recipientName||"Your product")+'</h3><p>'+safe(o.productName||"HOVER product")+'</p><p>'+safe(packageNames[o.pack]||o.pack||"")+' · '+safe(themes[o.template]||"")+'</p><p>'+(o.isDemo?"Demonstration item · no payment or production":"Order "+safe((o.id||"").slice(0,8).toUpperCase()))+'</p></div><button class="button button-dark" type="button" data-edit-item="'+safe(o.id)+'">Manage product →</button></article>').join(""):'<p class="account-copy">No products are linked to this local demonstration account yet.</p>')+'<p class="account-demo-note">This is browser-local demonstration data, not a live customer account.</p>';
+  workspaceContent.innerHTML='<h2>Your products.</h2><p class="account-copy">Products connected to your account will appear here. Select a product to edit what it opens.</p>'+(orders.length?orders.map(o=>'<article class="account-product-card"><div><h3>'+safe(o.recipientName||"Your product")+'</h3><p>'+safe(o.productName||"HOVER product")+'</p><p>'+safe(packageNames[o.pack]||o.pack||"")+' · '+safe(themes[o.template]||"")+'</p><p>'+(o.isDemo?"Demonstration item · no payment or production":"Order "+safe((o.id||"").slice(0,8).toUpperCase()))+'</p></div><button class="button button-dark" type="button" data-edit-item="'+safe(o.id)+'">Manage product →</button></article>').join(""):'<p class="account-copy">No products are linked to this local demonstration account yet.</p>')+'<p class="account-demo-note">This is browser-local demonstration data, not a live customer account.</p>';
   workspaceContent.querySelectorAll("[data-edit-item]").forEach(b=>b.onclick=()=>showWorkspace("products",b.dataset.editItem));
   if(selected)await renderEditor(selected);
  }
