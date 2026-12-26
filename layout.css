@@ -1,0 +1,40 @@
+/* Layout v2: home, Touch It and product pages. Phone first. */
+body.v2{background:#f5f1eb;color:#202224}
+.v2 main{max-width:1040px;margin:0 auto;padding:16px}
+.v2 .v2-title{font:700 clamp(28px,7vw,48px)/1.05 "Space Grotesk",sans-serif;margin:4px 0 14px;color:#202224}
+.v2 .v2-title em{font-family:"Instrument Serif",serif;font-weight:400;color:#d9662b}
+.v2 h2{font:600 18px/1.2 "Space Grotesk",sans-serif;margin:0;color:#202224}
+.v2 svg{display:block;width:100%;height:100%}
+.doors{display:grid;gap:12px}
+.door{display:flex;flex-direction:column;background:#fffdf6;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 6px 20px #0000000d}
+.door-art{display:flex;justify-content:center;gap:4px;background:#27292b;padding:10px;height:clamp(150px,27svh,300px)}
+.door-art svg{flex:1;min-width:0;max-width:240px}
+.door-copy{padding:12px 16px}
+.door-copy p{margin:2px 0 0;color:#565953}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{display:block;text-align:center;text-decoration:none;color:inherit;background:#fffdf6;border-radius:16px;overflow:hidden;padding-bottom:10px}
+.tile-art{background:#27292b;aspect-ratio:5/4;padding:8px;margin-bottom:8px}
+.tile small{color:#6d7069}
+.tile.is-soon .tile-art{opacity:.55}
+.v2-back{display:inline-block;padding:6px 0;color:#565953;text-decoration:none}
+.p2{display:grid;gap:14px}
+.p2-art{background:#27292b;border-radius:18px;height:clamp(150px,28svh,420px);padding:10px}
+.v2-product .v2-title{margin-bottom:4px}
+.p2-info p{margin:0 0 10px}
+.p2-info h2{margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid #c9c4ba;background:#fffdf6;color:#202224;font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:#202224;border-color:#202224;color:#fff}
+.v2 .price{margin:14px 0 8px;font-weight:700}
+.v2 .btn{display:block;box-sizing:border-box;width:100%;min-height:48px;line-height:48px;text-align:center;border:0;border-radius:12px;background:#d9662b;color:#fff;font:600 16px/48px "DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+.v2 .btn.ghost{background:transparent;color:#202224;border:1.5px solid #202224;line-height:45px}
+#demo{border:0;border-radius:28px;width:min(300px,84vw);padding:24px;text-align:center;background:#fffdf6;color:#202224}
+#demo::backdrop{background:#000a}
+.demo-heart{font-size:64px;color:#d9662b}
+#demo-line{font:italic 30px/1.15 "Instrument Serif",serif}
+.demo-media{margin:18px 0;padding:12px;border-radius:12px;background:#f0ece3}
+@media(min-width:760px){
+ .doors{grid-template-columns:1fr 1fr}
+ .tiles{grid-template-columns:repeat(3,1fr)}
+ .p2{grid-template-columns:1fr 1fr;align-items:start}
+}

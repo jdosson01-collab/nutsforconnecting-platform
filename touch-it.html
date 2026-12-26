@@ -1,72 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f4f4">
-  <meta name="description" content="Browse physical gifts, jewellery and keepsakes with a digital experience built in.">
-  <title>Touch It — HOVER</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pick a piece, then make what it opens personal.">
+<title>Touch It — HOVER</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="hover-system.css"><link rel="stylesheet" href="layout.css">
 <script src="script.js" defer></script><script src="hover-cart.js" defer></script>
-<link rel="stylesheet" href="hover-system.css">
-<link rel="stylesheet" href="hover-pages.css">
 </head>
-<body class="touch-page">
+<body class="v2 v2-touch">
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="HOVER home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">H<span class="brand-o">O</span>VER</span></a>
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
-  <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Shop</a><a class="active" href="touch-it.html" aria-current="page">Touch It</a><a href="know-it.html">Know It</a><a href="about.html">About</a><a href="help.html">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a></nav>
+ <a class="brand" href="index.html" aria-label="HOVER home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">H<span class="brand-o">O</span>VER</span></a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+ <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+  <a href="index.html">Shop</a><a class="active" href="touch-it.html" aria-current="page">Touch It</a><a href="know-it.html">Know It</a><a href="about.html">About</a><a href="help.html">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a>
+ </nav>
 </header>
 <main>
-  <section class="catalog-hero">
-    <div><p class="eyebrow"><span></span> TOUCH IT COLLECTION</p><h1>Good things.<br><em>With more inside.</em></h1><p>Keepsakes, thoughtful gifts and little surprises made personal.</p></div>
-    <div class="catalog-hero-stamp"><span>TOUCH</span><b>+</b><span>EXPERIENCE</span><small>A LITTLE TAP. A LOT MORE.</small></div>
-  </section>
-  <section class="catalog-area" id="collection">
-    <div class="catalog-heading"><div><p class="eyebrow"><span></span> THE COLLECTION</p><h2>Find your <em>something.</em></h2></div><p class="catalog-count">Ideas taking shape</p></div>
-    <div class="catalog-tools">
-      <div class="catalog-filters" role="group" aria-label="Filter products">
-        <button class="catalog-filter active" type="button" data-filter="all" aria-pressed="true">Everything <span>6</span></button>
-        <button class="catalog-filter" type="button" data-filter="keepsake" aria-pressed="false">Keepsakes</button>
-        <button class="catalog-filter" type="button" data-filter="gift" aria-pressed="false">Gifts</button>
-        <button class="catalog-filter" type="button" data-filter="story" aria-pressed="false">Stories & moments</button>
-      </div>
-      <label class="catalog-search"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Find something..." aria-label="Search concepts"></label>
-    </div>
-    <div class="product-grid" id="product-grid">
-      <article class="product-card" data-category="keepsake" data-name="keepsake necklace personal memory jewellery">
-        <div class="product-visual visual-necklace"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a delicate necklace and pendant"><path d="M53 30Q130 185 207 30" fill="none" stroke="#777875" stroke-width="3"/><path d="M130 133v17" stroke="#777875" stroke-width="2"/><path d="M130 145c-20-22-39 3 0 31 39-28 20-53 0-31Z" fill="#e9783f" stroke="#202224" stroke-width="2.5"/><circle cx="130" cy="160" r="5" fill="#fffdf6"/></svg><span class="visual-caption">A little something to keep close</span></div>
-        <div class="product-info"><div class="product-meta"><span>KEEPSAKES</span><span>01 / 06</span></div><h3>The keepsake necklace</h3><p>A keepsake that opens a personal message, photo or voice note.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The keepsake necklace">Explore <span>↗</span></button></div></div>
-      </article>
-      
-      <article class="product-card" data-category="gift" data-name="if you miss me just tap this message gift">
-        <div class="product-visual visual-miss"><span class="product-flag">CONCEPT PREVIEW</span><div class="miss-token"><span>IF YOU</span><b>MISS<br>ME</b><span>JUST TAP THIS</span><i>♡</i></div><span class="visual-caption">A message for when you need it</span></div>
-        <div class="product-info"><div class="product-meta"><span>PERSONAL GIFTS</span><span>02 / 06</span></div><h3>“If you miss me, tap this”</h3><p>A little reminder with your message, photos, video or voice.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><a class="concept-link" href="miss-me.html">Explore idea <span>↗</span></a></div></div>
-      </article>
-      
-      <article class="product-card" data-category="gift" data-name="wedding ring box vows wedding keepsake">
-        <div class="product-visual visual-ring"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a wedding ring box"><path d="M55 95 130 56l75 39v65H55z" fill="#f3f1ec" stroke="#777875" stroke-width="2.5"/><path d="M55 95h150" stroke="#777875" stroke-width="2"/><path d="M130 56v104" stroke="#777875" stroke-width="2"/><ellipse cx="130" cy="104" rx="25" ry="29" fill="none" stroke="#c5a85e" stroke-width="7"/><path d="M119 73q11-13 22 0" fill="none" stroke="#c5a85e" stroke-width="3"/><path d="M87 177h86" stroke="#777875" stroke-width="2"/></svg><span class="visual-caption">Your vows, always within reach</span></div>
-        <div class="product-info"><div class="product-meta"><span>OCCASIONS</span><span>03 / 06</span></div><h3>The vows keepsake box</h3><p>A keepsake for vows, photos and the story of your day.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The vows keepsake box">Explore idea <span>↗</span></button></div></div>
-      </article>
-      <article class="product-card" data-category="story" data-name="children book bedtime story voice audio">
-        <div class="product-visual visual-book"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a children's storybook"><path d="M48 49q44-16 82 12v112q-38-28-82-12z" fill="#e9783f" stroke="#777875" stroke-width="2.5"/><path d="M212 49q-44-16-82 12v112q38-28 82-12z" fill="#fffdf6" stroke="#777875" stroke-width="2.5"/><path d="M130 61v112" stroke="#777875" stroke-width="2"/><path d="M73 82q18-13 38 0m-38 14q18-13 38 0m-38 14q18-13 38 0" stroke="#777875" stroke-width="3" stroke-linecap="round"/><path d="M156 91q17-23 34 0-17 24-34 0Z" fill="#e9783f" stroke="#777875" stroke-width="2"/><path d="M174 80v22" stroke="#777875" stroke-width="2"/></svg><span class="visual-caption">Their favourite voice. Their favourite story.</span></div>
-        <div class="product-info"><div class="product-meta"><span>STORIES & MOMENTS</span><span>04 / 06</span></div><h3>The storytime book</h3><p>A bedtime story read in a familiar voice.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The storytime book">Explore idea <span>↗</span></button></div></div>
-      </article>
-      <article class="product-card" data-category="keepsake" data-name="baby milestone keepsake memory box">
-        <div class="product-visual visual-baby"><span class="product-flag">CONCEPT PREVIEW</span><svg viewBox="0 0 260 210" role="img" aria-label="Illustration of a baby milestone keepsake box"><rect x="53" y="79" width="154" height="94" rx="7" fill="#e8e4d6" stroke="#8b927d" stroke-width="2.5"/><path d="M44 68h172v25H44z" fill="#e9783f" stroke="#777875" stroke-width="2.5"/><path d="M130 68v105" stroke="#777875" stroke-width="2"/><path d="M116 123q14-18 28 0-14 19-28 0Z" fill="#e9783f" stroke="#777875" stroke-width="2"/><path d="M130 117v13" stroke="#777875" stroke-width="2"/></svg><span class="visual-caption">A little box full of firsts</span></div>
-        <div class="product-info"><div class="product-meta"><span>FAMILY & MILESTONES</span><span>05 / 06</span></div><h3>The little-firsts box</h3><p>A baby milestone keepsake box paired with a guided place to record the details and memories.</p><div class="product-bottom"><span class="concept-status">Future concept</span><button type="button" class="concept-link" data-concept="The little-firsts box">Explore idea <span>↗</span></button></div></div>
-      </article>
-      <article class="product-card" data-category="gift" data-name="funny reaction novelty gift surprise">
-        <div class="product-visual visual-reaction"><span class="product-flag">CONCEPT PREVIEW</span><div class="reaction-token"><span>OH.</span><b>YOU<br>AGAIN?</b><i>↗</i></div><span class="visual-caption">For the people who get your humour</span></div>
-        <div class="product-info"><div class="product-meta"><span>FUN & NOVELTY</span><span>06 / 06</span></div><h3>The reaction gift</h3><p>A playful physical gift that opens a funny, cheeky or themed digital reveal.</p><div class="product-bottom"><span class="concept-status">In the idea book</span><button type="button" class="concept-link" data-concept="The reaction gift">Explore idea <span>↗</span></button></div></div>
-      </article>
-    </div>
-    <p class="catalog-empty" id="catalog-empty" hidden>No concepts match that search. Try another word or category.</p>
-    <p class="catalog-note">These are concept placeholders to help us shape the catalogue. Illustrations are not product photographs; specifications, materials, availability and prices have not yet been confirmed.</p>
-  </section>
-  <section class="touch-bottom-cta"><p class="eyebrow"><span></span> Not every connection is a keepsake</p><h2>Need something<br><em>more practical?</em></h2><p>Know It is where useful information and everyday solutions live.</p><a class="button button-dark" href="index.html#know-it">Explore Know It <span aria-hidden="true">↗</span></a></section>
+ <h1 class="v2-title">Touch <em>It.</em></h1>
+ <div class="tiles"><a class="tile" href="sticker.html"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Round NFC sticker"><circle cx="100" cy="100" r="74" fill="#fffdf6"/><circle cx="100" cy="100" r="64" fill="none" stroke="#e9783f" stroke-width="3"/><path transform="translate(100 72) scale(1.6)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#e9783f"/></svg></div><h2>Sticker</h2></a><div class="tile is-soon"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Card"><g transform="rotate(-8 100 100)"><rect x="35" y="58" width="130" height="84" rx="10" fill="#fffdf6"/><path transform="translate(100 84) scale(1)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#e9783f"/></g></svg></div><h2>Card</h2><small>Coming soon</small></div><div class="tile is-soon"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Necklace"><path d="M40 30Q100 190 160 30" fill="none" stroke="#fffdf6" stroke-width="3"/><path transform="translate(100 126) scale(1.3)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#e9783f"/></svg></div><h2>Necklace</h2><small>Coming soon</small></div><div class="tile is-soon"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Figurine"><circle cx="100" cy="66" r="26" fill="#fffdf6"/><path d="M62 154q0-58 38-58t38 58z" fill="#fffdf6"/><rect x="50" y="154" width="100" height="16" rx="5" fill="#e9783f"/></svg></div><h2>Figurine</h2><small>Coming soon</small></div><div class="tile is-soon"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Legacy box"><rect x="45" y="82" width="110" height="76" rx="6" fill="#c89565"/><rect x="38" y="60" width="124" height="28" rx="6" fill="#dbad7d"/><path transform="translate(100 103) scale(0.9)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#fffdf6"/></svg></div><h2>Legacy box</h2><small>Coming soon</small></div><div class="tile is-soon"><div class="tile-art"><svg viewBox="0 0 200 200" role="img" aria-label="Storybook"><path d="M32 52q38-12 68 10v96q-30-22-68-10z" fill="#e9783f"/><path d="M168 52q-38-12-68 10v96q30-22 68-10z" fill="#fffdf6"/></svg></div><h2>Storybook</h2><small>Coming soon</small></div></div>
 </main>
-<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">H<span class="brand-o">O</span>VER</span></a><span>Physical things. Digital possibilities.</span><span>© <span id="year"></span> HOVER</span></footer>
-<div class="concept-modal" id="concept-modal" hidden role="dialog" aria-modal="true" aria-labelledby="concept-modal-title"><div class="concept-modal-panel"><button type="button" class="concept-modal-close" aria-label="Close">×</button><p class="eyebrow"><span></span> CONCEPT PREVIEW</p><h2 id="concept-modal-title">Product idea</h2><p>This is an early catalogue placeholder based on an idea already recorded for HOVER. The physical design, exact digital experience, options and commercial details still need to be worked through.</p><span class="concept-modal-status">Idea only · Not available to order</span></div></div>
-</body></html>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a><span>A little tap. A lot more.</span><span>© <span id="year"></span> HOVER</span></footer>
+</body>
+</html>

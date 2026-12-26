@@ -2,83 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" content="Shop HOVER: physical products with more to discover through a simple tap.">
+<meta name="description" content="Physical things that open something more with a tap.">
 <title>HOVER — A little tap. A lot more.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="hover-premium.css"><script src="script.js" defer></script><script src="hover-cart.js" defer></script>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="hover-system.css"><link rel="stylesheet" href="layout.css">
+<script src="script.js" defer></script><script src="hover-cart.js" defer></script>
 </head>
-<body class="hover-shop-home">
+<body class="v2 v2-home">
 <header class="site-header">
  <a class="brand" href="index.html" aria-label="HOVER home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">H<span class="brand-o">O</span>VER</span></a>
  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
  <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-  <a class="active" href="index.html" aria-current="page">Shop</a><a href="touch-it.html">Touch It</a><a href="know-it.html">Know It</a><a href="about.html">About</a><a href="help.html">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a>
+  <a href="index.html">Shop</a><a href="touch-it.html">Touch It</a><a href="know-it.html">Know It</a><a href="about.html">About</a><a href="help.html">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a>
  </nav>
 </header>
-<main>
- <section class="shop-hero shop-hero-refined">
-  <div class="shop-hero-copy">
-   <p class="eyebrow"><span></span> PHYSICAL THINGS. MORE TO DISCOVER.</p>
-   <h1>A little tap.<br><em>A lot more.</em></h1>
-   <p class="hero-lead">Thoughtful gifts, personal keepsakes and useful everyday products — each one connected to something extra.</p>
-   <p class="hero-value">A physical product, paired with a connected experience.</p>
-   <a class="shop-primary" href="#shop-collections">Explore products <span>↓</span></a>
-   <div class="shop-proof"><span>01</span> Choose something physical <i></i><span>02</span> Discover what it connects to</div>
-  </div>
-  <div class="shop-hero-visual" aria-label="HOVER physical-to-digital product illustration">
-   <div class="hero-orbit hero-orbit-a"></div><div class="hero-orbit hero-orbit-b"></div>
-   <div class="hero-tap-disc"><span class="hero-emblem"><i></i><i></i></span><small>YOUR LITTLE TAP POINT</small></div>
-   <div class="hero-phone"><div class="hero-phone-camera"></div><div class="hero-phone-screen"><span>HOVER EXPERIENCE</span><b>Something<br>personal.</b><i></i><i></i><i></i><small>A LITTLE TAP. A LOT MORE.</small></div></div>
-   <span class="hero-note hero-note-one">THE PHYSICAL PIECE</span><span class="hero-note hero-note-two">THE EXPERIENCE</span>
-  </div>
- </section>
- <section class="shop-intro-strip"><span>THOUGHTFUL OBJECTS</span><i></i><span>USEFUL SOLUTIONS</span><i></i><span>CONNECTED EXPERIENCES</span></section>
- <section class="shop-collections hover-directions" id="shop-collections">
-  <div class="shop-section-heading"><div><p class="eyebrow"><span></span> TWO WAYS TO HOVER</p><h2>More than<br><em>meets the eye.</em></h2></div><p>Some things make you smile. Others make life a little easier. Every HOVER product starts with something real.</p></div>
-  <div class="shop-collection-grid">
-   <a class="shop-collection-card" href="touch-it.html"><div class="collection-art collection-art-touch"><span class="touch-object"><i></i><b>♡</b></span><span class="collection-caption">A LITTLE JOY, MADE PERSONAL</span></div><div class="collection-copy"><span>GIFTS · KEEPSAKES · MOMENTS</span><h3>Touch It</h3><p>Thoughtful things that make someone feel special.</p><b>Explore Touch It ↗</b></div></a>
-   <a class="shop-collection-card" href="know-it.html"><div class="collection-art collection-art-know"><span class="know-card-art"><i></i><i></i><i></i></span><span class="collection-caption">THE RIGHT INFO, RIGHT THERE</span></div><div class="collection-copy"><span>INFORMATION · ACCESS · EVERYDAY USE</span><h3>Know It</h3><p>Useful details, ready when you need them.</p><b>Explore Know It ↗</b></div></a>
-  </div>
- </section>
- <section class="shop-products" id="shop-products">
-  <div class="shop-section-heading products-heading"><div><p class="eyebrow"><span></span> THE IDEA SHELF</p><h2>Worth a closer <em>look.</em></h2></div><p>These are the product concepts currently being developed. We’ll add specifications, options and prices as each product is approved for sale.</p></div>
-  <div class="shop-toolbar"><label class="shop-search"><span aria-hidden="true">⌕</span><input id="shop-search" type="search" placeholder="Search products and ideas" aria-label="Search products and ideas"></label><div class="shop-filter-list" role="group" aria-label="Filter ideas"><button class="shop-filter is-active" data-filter="all" aria-pressed="true">All ideas</button><button class="shop-filter" data-filter="keepsake" aria-pressed="false">Keepsakes</button><button class="shop-filter" data-filter="gift" aria-pressed="false">Gifts</button><button class="shop-filter" data-filter="story" aria-pressed="false">Stories</button></div></div>
-  <div class="shop-product-grid" id="shop-product-grid">
-   <article class="shop-product-card" data-category="keepsake" data-search="keepsake necklace personal memory jewellery">
-    <a class="shop-product-art product-art-necklace" href="touch-it.html" aria-label="Explore keepsake necklace concept"><span class="product-state">IN DEVELOPMENT</span><svg viewBox="0 0 300 230" role="img" aria-label="Minimal line illustration of a necklace and pendant"><path d="M65 30Q150 210 235 30" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M150 152v18" stroke="currentColor" stroke-width="2"/><path d="M150 160c-27-30-52 4 0 42 52-38 27-72 0-42Z" fill="white" stroke="currentColor" stroke-width="2.5"/></svg><span class="art-index">01</span></a>
-    <div class="shop-product-copy"><span>KEEPSAKES</span><h3>The keepsake necklace</h3><p>A wearable keepsake that opens a personal message, memory, photo or voice note.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
-   </article>
-   <article class="shop-product-card" data-category="gift" data-search="if you miss me tap this personal message sticker gift">
-    <a class="shop-product-art product-art-miss" href="miss-me.html" aria-label="Explore If You Miss Me concept"><span class="product-state">IN DEVELOPMENT</span><div class="miss-art-token"><small>IF YOU</small><b>MISS<br>ME</b><i>♡</i><small>JUST TAP THIS</small></div><span class="art-index">02</span></a>
-    <div class="shop-product-copy"><span>PERSONAL GIFTS</span><h3>If you miss me, tap this</h3><p>A physical reminder that opens a message, photos, video or recorded voice.</p><a href="miss-me.html">Explore the idea <b>↗</b></a></div>
-   </article>
-   <article class="shop-product-card" data-category="gift" data-search="wedding ring box vows keepsake">
-    <a class="shop-product-art product-art-ring" href="touch-it.html" aria-label="Explore vows keepsake box concept"><span class="product-state">IN DEVELOPMENT</span><div class="ring-box-art"><span></span></div><span class="art-index">03</span></a>
-    <div class="shop-product-copy"><span>OCCASIONS</span><h3>The vows keepsake box</h3><p>A keepsake box with a connected place for vows, photos and the story of the day.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
-   </article>
-   <article class="shop-product-card" data-category="story" data-search="children storytime book bedtime voice audio">
-    <a class="shop-product-art product-art-book" href="touch-it.html" aria-label="Explore storytime book concept"><span class="product-state">IN DEVELOPMENT</span><div class="story-book-art"><span>ONCE UPON<br>A TAP</span><i>✳</i></div><span class="art-index">04</span></a>
-    <div class="shop-product-copy"><span>STORIES & MOMENTS</span><h3>The storytime book</h3><p>A children's book with a tap-to-open bedtime story in a familiar voice.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
-   </article>
-   <article class="shop-product-card" data-category="keepsake" data-search="baby milestone little firsts memory box">
-    <a class="shop-product-art product-art-baby" href="touch-it.html" aria-label="Explore little firsts box concept"><span class="product-state">FUTURE CONCEPT</span><div class="baby-box-art"><span>THE LITTLE<br>FIRSTS</span><i>♡</i></div><span class="art-index">05</span></a>
-    <div class="shop-product-copy"><span>FAMILY & MILESTONES</span><h3>The little-firsts box</h3><p>A physical keepsake box paired with a guided place to record milestones.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
-   </article>
-   <article class="shop-product-card" data-category="gift" data-search="reaction funny novelty surprise gift">
-    <a class="shop-product-art product-art-reaction" href="touch-it.html" aria-label="Explore reaction gift concept"><span class="product-state">IN DEVELOPMENT</span><div class="reaction-art"><small>OH.</small><b>YOU<br>AGAIN?</b><i>↗</i></div><span class="art-index">06</span></a>
-    <div class="shop-product-copy"><span>FUN & NOVELTY</span><h3>The reaction gift</h3><p>A playful physical gift with a funny, cheeky or themed digital reveal.</p><a href="touch-it.html">Explore the idea <b>↗</b></a></div>
-   </article>
-  </div>
-  <p class="shop-no-results" id="shop-no-results" hidden>No ideas match that search. Try another word or category.</p>
-  <p class="shop-catalog-note">Concept previews are not available to order. Product designs, specifications, materials and prices will be published when confirmed.</p>
- </section>
- <section class="shop-explain shop-explain-refined" id="about">
-  <div class="explain-intro"><p class="eyebrow"><span></span> HOW HOVER WORKS</p><h2>One tap.<br><em>That's the idea.</em></h2><p>Every HOVER product starts with something real: an object you can hold, give or use. A small NFC touchpoint connects it to a digital experience — personal, useful or unexpected.</p><p class="explain-value-note">The physical product and what it connects to are designed to work together.</p></div>
-  <div class="explain-steps"><article><span>01</span><div><h3>Choose your thing</h3><p>Pick a product for the person, place or moment.</p></div></article><article><span>02</span><div><h3>Tap with your phone</h3><p>Bring a compatible phone close to the HOVER touchpoint.</p></div></article><article><span>03</span><div><h3>Discover more</h3><p>A page opens with the content or information connected to that product.</p></div></article></div>
-  <div class="explain-faq" id="help"><p class="eyebrow"><span></span> QUICK ANSWERS</p><details><summary>What is NFC?</summary><p>NFC is a short-range wireless technology. It lets a compatible phone read a small chip when you bring the phone close to it.</p></details><details><summary>Do I need an app?</summary><p>No special app is needed for a standard HOVER web link. Your phone uses its built-in NFC feature.</p></details><details><summary>Do I need internet?</summary><p>You’ll need internet to open a hosted page. Some basic information can be stored on a tag itself, depending on the product.</p></details><details><summary>Can I change what the tap opens?</summary><p>Some products include an editable experience. The product page will explain what you can update.</p></details></div>
- </section>
+<main id="shop-collections">
+ <h1 class="v2-title" id="shop-products">A little tap. <em>A lot more.</em></h1>
+ <div class="doors">
+  <a class="door" href="touch-it.html"><div class="door-art"><svg viewBox="0 0 200 200" role="img" aria-label="Necklace"><path d="M40 30Q100 190 160 30" fill="none" stroke="#fffdf6" stroke-width="3"/><path transform="translate(100 126) scale(1.3)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#e9783f"/></svg><svg viewBox="0 0 200 200" role="img" aria-label="Round NFC sticker"><circle cx="100" cy="100" r="74" fill="#fffdf6"/><circle cx="100" cy="100" r="64" fill="none" stroke="#e9783f" stroke-width="3"/><path transform="translate(100 72) scale(1.6)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#e9783f"/></svg><svg viewBox="0 0 200 200" role="img" aria-label="Legacy box"><rect x="45" y="82" width="110" height="76" rx="6" fill="#c89565"/><rect x="38" y="60" width="124" height="28" rx="6" fill="#dbad7d"/><path transform="translate(100 103) scale(0.9)" d="M0 8C-12-10-34 8 0 32C34 8 12-10 0 8Z" fill="#fffdf6"/></svg></div><div class="door-copy"><h2>Touch It</h2><p>For someone you love</p></div></a>
+  <a class="door" href="know-it.html"><div class="door-art"><svg viewBox="0 0 200 200" role="img" aria-label="Information plaque"><rect x="52" y="34" width="96" height="132" rx="12" fill="#fffdf6"/><path d="M72 68h56M72 92h40M72 116h50" stroke="#e9783f" stroke-width="7" stroke-linecap="round"/></svg></div><div class="door-copy"><h2>Know It</h2><p>For things people need to know</p></div></a>
+ </div>
 </main>
 <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">HOVER</span></a><span>A little tap. A lot more.</span><span>© <span id="year"></span> HOVER</span></footer>
-</body></html>
+</body>
+</html>
