@@ -3,3 +3,10 @@ html body .brand-mark.brand-mark{display:inline-block!important;width:36px!impor
 .brand-mark *,.brand-mark::before,.brand-mark::after{display:none!important}
 html body .site-footer .brand-mark.brand-mark{background-image:url(logo-light.svg)!important}
 .brand-name{font-family:"Montserrat",sans-serif!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important}
+
+/* Selected choices stay readable */
+html body .sticker-design.selected,html body .content-package.selected,html body .page-template.selected{background:#fff6f1!important;color:#171d1a!important;border-color:#e9783f!important}
+html body .sticker-design.selected>:not(.sticker-art),html body .content-package.selected *{color:#171d1a!important}
+html body .builder-top p{color:rgba(255,255,255,.75)!important}
+/* Less empty space on About */
+html body.about-page .about-section{padding-top:36px;padding-bottom:36px}

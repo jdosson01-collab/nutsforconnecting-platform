@@ -20,9 +20,8 @@
 </header>
 <main class="account-shell">
 <div class="account-heading">
-<p class="eyebrow">YOUR HOVER ACCOUNT</p>
-<h1>Your account.<br><em>All in one place.</em></h1>
-<p>Sign in to manage your products and connected experiences.</p>
+<h1>Your <em>account.</em></h1>
+<p>Sign in to manage your products and the pages they open.</p>
 </div>
 <div class="account-layout">
 <nav class="account-menu" aria-label="Account sections" role="tablist">
@@ -33,17 +32,17 @@
 </nav>
 <section class="account-content">
 <section class="account-panel" id="panel-signin" role="tabpanel">
-<h2>Welcome back.</h2><p class="account-copy">Access your products and the experiences connected to them.</p>
+<h2>Sign in.</h2><p class="account-copy">See your products and edit what they open.</p>
 <form class="account-form" data-demo-form>
 <label for="signin-email">Email address</label><input id="signin-email" type="email" autocomplete="email" placeholder="you@example.com" required>
 <label for="signin-password">Password</label><input id="signin-password" type="password" autocomplete="current-password" placeholder="Your password" required>
 <button class="button button-dark" type="submit">Sign in <span>→</span></button>
 </form>
 <div class="account-inline"><button type="button" data-go="forgot">Forgot your password?</button><button type="button" data-go="register">Create an account</button></div>
-<div class="account-callout"><strong>Project demonstration</strong>Open the Anthony example to see how a purchased product will appear inside Account and how its connected experience can be edited.<p><button class="button button-dark" type="button" id="open-anthony-demo">Open Anthony demonstration →</button></p></div>
+<div class="account-callout"><strong>Project demonstration</strong>Open the Anthony example to see how a product you bought will appear here and how you can edit its page.<p><button class="button button-dark" type="button" id="open-anthony-demo">Open Anthony demonstration →</button></p></div>
 </section>
 <section class="account-panel" id="panel-register" role="tabpanel" hidden>
-<h2>Create your HOVER account.</h2><p class="account-copy">One account for your HOVER products and connected experiences.</p>
+<h2>Create account.</h2><p class="account-copy">One account for all your Hover products.</p>
 <form class="account-form" data-demo-form>
 <label for="register-name">Your name</label><input id="register-name" type="text" autocomplete="name" placeholder="Name" required>
 <label for="register-email">Email address</label><input id="register-email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -53,7 +52,7 @@
 </form>
 </section>
 <section class="account-panel" id="panel-forgot" role="tabpanel" hidden>
-<h2>Let's get you back in.</h2><p class="account-copy">Enter your account email and we’ll send a password-reset link.</p>
+<h2>Reset password.</h2><p class="account-copy">Enter your account email and we’ll send a password-reset link.</p>
 <form class="account-form" data-demo-form>
 <label for="reset-email">Email address</label><input id="reset-email" type="email" autocomplete="email" placeholder="you@example.com" required>
 <button class="button button-dark" type="submit">Send reset link <span>→</span></button>
@@ -65,7 +64,7 @@
 <div class="account-security-row"><div><b>Change password</b><p>Update your current password after signing in.</p></div><button type="button" data-go="change-password">Change</button></div>
 <div class="account-security-row"><div><b>Forgotten password</b><p>Recover access using a secure, time-limited reset link.</p></div><button type="button" data-go="forgot">Reset password</button></div>
 <div class="account-security-row"><div><b>Sign-in sessions</b><p>Review and sign out of other devices.</p></div><button type="button" data-demo-notice>Coming with account services</button></div>
-<div class="account-callout"><strong>Account protection</strong>Passwords will be securely hashed by the authentication service. HOVER will not store readable passwords. Reset tokens and active sessions will be handled server-side.</div>
+<div class="account-callout"><strong>Account protection</strong>Once accounts are live, passwords will be stored scrambled (hashed), so Hover cannot read them.</div>
 </section>
 <section class="account-panel" id="panel-change-password" role="tabpanel" hidden>
 <h2>Change your password.</h2><p class="account-copy">Choose a new password for your HOVER account.</p>
