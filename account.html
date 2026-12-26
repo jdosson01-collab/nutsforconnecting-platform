@@ -35,6 +35,8 @@
 .account-security-row button{border:1px solid var(--line);background:white;border-radius:5px;padding:9px 12px;font:600 10px var(--body);white-space:nowrap;cursor:pointer}
 .account-state{font-size:11px;color:#7b5a26;line-height:1.6;margin-top:18px}
 .account-panel[hidden]{display:none}
+.account-workspace{grid-column:1/-1}.account-workspace-menu{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}.account-workspace-menu button{border:1px solid var(--line)}.account-workspace-menu button[aria-selected=true]{background:#f7e5da;border-color:#e9783f}.account-product-card{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:12px;background:#fffefa;margin:18px 0}.account-product-card h3{font:700 19px var(--display);margin:0 0 8px}.account-product-card p{font-size:12px;color:var(--muted);line-height:1.6;margin:4px 0}.account-editor{display:grid;gap:14px;margin-top:20px}.account-editor label{display:block;font-size:11px;font-weight:700;margin-bottom:7px}.account-editor textarea,.account-editor select,.account-editor input{width:100%;padding:13px;border:1px solid var(--line);border-radius:7px;background:white;font:14px var(--body)}.account-editor textarea{min-height:130px;resize:vertical}.account-photo-list{font-size:11px;color:var(--muted);line-height:1.7}.account-actions{display:flex;gap:10px;flex-wrap:wrap}.account-actions button,.account-actions a{cursor:pointer}.account-demo-note{font-size:11px;color:#866044;line-height:1.6;margin-top:12px}
+@media(max-width:680px){.account-workspace-menu{grid-template-columns:repeat(2,minmax(0,1fr))}.account-product-card{grid-template-columns:1fr}}
 @media(max-width:680px){.account-shell{margin-top:34px;padding:0 17px}.account-layout{grid-template-columns:1fr;gap:12px}.account-menu{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px}.account-menu button{padding:11px 8px;text-align:center;font-size:10px}.account-content{min-height:360px}.account-security-row{align-items:flex-start}.account-security-row button{font-size:9px}}
 </style>
 <script src="script.js" defer></script><script src="hover-cart.js" defer></script>
@@ -70,6 +72,7 @@
 <button class="button button-dark" type="submit">Sign in <span>→</span></button>
 </form>
 <div class="account-inline"><button type="button" data-go="forgot">Forgot your password?</button><button type="button" data-go="register">Create an account</button></div>
+<div class="account-callout"><strong>Project demonstration</strong>Open the Anthony example to see how a purchased product will appear inside Account and how its connected experience can be edited.<p><button class="button button-dark" type="button" id="open-anthony-demo">Open Anthony demonstration →</button></p></div>
 </section>
 <section class="account-panel" id="panel-register" role="tabpanel" hidden>
 <h2>Create your HOVER account.</h2><p class="account-copy">One account for your HOVER products and connected experiences.</p>
@@ -105,8 +108,19 @@
 <button class="button button-dark" type="submit">Update password <span>→</span></button>
 </form>
 </section>
-<div class="account-inline"><a href="my-things.html">My Things →</a></div>
 <p class="account-state" id="account-state" aria-live="polite">Preview only: account services are not connected. Do not enter a real password or personal account details here.</p>
+</section>
+<section class="account-content account-workspace" id="account-workspace" hidden>
+ <div class="account-heading"><p class="eyebrow">YOUR HOVER ACCOUNT</p><h2>Account overview.</h2><p class="account-copy">Your purchases, products and connected experiences in one place.</p></div>
+ <nav class="account-menu account-workspace-menu" aria-label="Account areas">
+  <button type="button" data-account-view="overview" aria-selected="true">Overview</button>
+  <button type="button" data-account-view="products" aria-selected="false">Your products</button>
+  <button type="button" data-account-view="orders" aria-selected="false">Orders</button>
+  <button type="button" data-account-view="profile" aria-selected="false">Profile</button>
+  <button type="button" data-account-view="sharing" aria-selected="false">Sharing</button>
+  <button type="button" data-account-view="security" aria-selected="false">Security</button>
+ </nav>
+ <div id="account-workspace-content"></div>
 </section>
 </div>
 </main>
