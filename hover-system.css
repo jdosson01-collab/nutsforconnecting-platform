@@ -5,7 +5,7 @@
  --hover-line:rgba(25,27,29,.14);--hover-orange:#e9783f;--hover-orange-bright:#f08a50;
  --hover-orange-soft:#f5e4d9;--hover-display:"Space Grotesk",sans-serif;
  --hover-body:"DM Sans",sans-serif;--hover-editorial:"Instrument Serif",serif;
- /* Legacy component tokens now resolve to the HOVER palette */
+ /* Shared component tokens use the HOVER palette. */
  --ink:var(--hover-ink);--muted:var(--hover-muted);--paper:var(--hover-paper);--white:var(--hover-white);
  --line:var(--hover-line);
  --display:var(--hover-display);--body:var(--hover-body);
@@ -167,7 +167,7 @@ body:not(.hover-shop-home) .site-nav a:focus-visible,body:not(.hover-shop-home) 
  body:not(.hover-shop-home) .field.full,body:not(.hover-shop-home) .edit-grid .wide{grid-column:auto!important}
  body:not(.hover-shop-home) .builder-layout{grid-template-columns:1fr!important}
 }
-/* Replace remaining legacy lime/olive artwork accents */
+/* Keep legacy artwork accents on the HOVER palette. */
 body:not(.hover-shop-home) .product-visual svg path[stroke="#777875"]{stroke:#d7c7ba!important}
 body:not(.hover-shop-home) .product-visual svg path[stroke="#202224"]{stroke:var(--hover-orange)!important}
 body:not(.hover-shop-home) .product-visual svg [fill="#e9783f"],
