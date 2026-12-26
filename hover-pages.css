@@ -174,7 +174,7 @@ body:not(.hover-shop-home) .site-footer{background:var(--hover-charcoal);color:r
 .account-small{font-size:11px;color:var(--muted);line-height:1.6;margin-top:16px}
 .account-inline{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:11px}
 .account-inline button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer;font:600 11px var(--body)}
-.account-callout{background:var(--hover-orange-soft);border-radius:9px;padding:15px 17px;margin-top:25px;font-size:11px;line-height:1.65;color:#59634f}
+.account-callout{background:var(--hover-orange-soft);border-radius:9px;padding:15px 17px;margin-top:25px;font-size:11px;line-height:1.65;color:#737572}
 .account-callout strong{display:block;color:var(--ink);margin-bottom:4px}
 .account-security-row{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}
 .account-security-row:last-child{border-bottom:0}
