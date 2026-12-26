@@ -10,7 +10,6 @@ HOVER is a physical-products business with connected digital experiences. The pu
 - `miss-me.html` and `sticker-config.html` — existing If You Miss Me product exploration and configurator prototype.
 - `basket.html` — basket entry/empty state.
 - `account.html` — account area prototype.
-- `my-things.html` — customer product-management prototype.
 - `recipient.html`, `order-confirmation.html`, `orders.html` — recipient and order-flow demonstrations.
 - `styles.css` — original layout and component foundations.
 - `hover-premium.css` — homepage premium visual direction.
@@ -24,7 +23,7 @@ HOVER is a physical-products business with connected digital experiences. The pu
 - Existing circular two-stroke emblem is retained.
 - Warm paper, charcoal and restrained tangerine; Space Grotesk display, DM Sans interface/body and Instrument Serif editorial accents.
 - Shared global navigation: Shop, Touch It, Know It, About, Help, Account and Basket.
-- My Things lives inside Account; it is not a global navigation destination.
+- Account is the single customer destination. Product ownership, editing and connected-experience management live inside Account.
 
 ## Important current status
 This is a frontend prototype, not a production transactional shop. The product tiles on the homepage are existing concepts and are explicitly labelled in development/future concept. No unapproved prices, stock levels or product specifications have been invented.
