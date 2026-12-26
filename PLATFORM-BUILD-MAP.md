@@ -20,7 +20,7 @@ Do not spend build time polishing colours, fonts or decorative artwork while cor
 ## Roles and access boundaries
 
 - **Purchaser:** selects/configures a product, supplies purchaser and recipient details, pays when payments are implemented, and receives order confirmation.
-- **Owner:** controls the digital item after purchase or transfer; manages its content, sharing and permitted settings through My Things.
+- **Owner:** controls the digital item after purchase or transfer; manages its content, sharing and permitted settings through their HOVER Account.
 - **Administrator:** manages platform/business settings and authorised operational records.
 - **Contributor:** adds or updates content only where the owner has granted specific permissions.
 - **Recipient:** opens the experience through the stable NFC URL. No account should be required merely to enjoy a gift.
@@ -53,9 +53,9 @@ A person may hold more than one role. Roles and permissions attach to the releva
 
 The current "If You Miss Me, Tap This" configurator is a useful prototype to audit and reuse selectively. Do not assume its local preview/storage implementation is production-ready.
 
-### Customer account — My Things
+### Customer account
 - Account overview / dashboard
-- My Things collection (all owned items)
+- Your products (all owned items and connected experiences)
 - Individual item detail
 - Edit digital experience/content
 - Add media to an existing item
@@ -140,8 +140,8 @@ Use stable internal IDs. The public NFC URL must remain stable when content is e
 4. Successful payment/approved test order creates or activates the product instance and digital experience.
 5. The experience receives a stable public identifier/URL; the physical NFC tag is assigned that URL.
 6. The purchaser is linked to the relevant account and ownership rules are applied.
-7. My Things reads owned product instances and experiences from the same records.
-8. Owner edits update the canonical experience; recipient view reads the published/permitted version of that same experience.
+7. Account > Your products reads owned product instances and experiences from the same records.
+8. Owner edits inside Account update the canonical experience; recipient view reads the published/permitted version of that same experience.
 9. Contributor invitations create scoped permission grants against a specific item or collection.
 10. Business operations reads order/fulfilment/tag status from the same order and product records, subject to staff permissions.
 
@@ -164,7 +164,7 @@ No page should maintain its own separate copy of an order, owner, product or exp
 These are confirmed from the current repository files inspected for this map:
 - The project is primarily static HTML/CSS/JavaScript; README states authentication, payments, NFC provisioning and backend services are not implemented.
 - `order-flow.js` stores demo orders and uploaded media in browser IndexedDB. This is browser/device/origin-local, not a shared customer database.
-- `my-things.js` also relies on browser-local data and a sessionStorage email marker; this is not secure authentication.
+- The retired standalone product-management page relied on browser-local data and a sessionStorage email marker; this was not secure authentication.
 - `orders.html` is a local demo order list and is not password protected.
 - Recipient pages currently retrieve locally stored order/media data, so the recipient link is not yet a durable cross-device hosted experience.
 - Some Touch It concept actions are placeholders rather than complete product journeys.
@@ -200,7 +200,7 @@ Define entities, relationships, permissions, API contracts and storage boundarie
 Implement registration, login, logout, password change, password reset and server-side sessions. Add role and permission enforcement.
 
 ### Checkpoint D — integrated product journey
-Connect catalogue → configurator → checkout/order → product instance → My Things → recipient URL → business fulfilment.
+Connect catalogue → configurator → checkout/order → product instance → Account product management → recipient URL → business fulfilment.
 
 ### Checkpoint E — content and collaboration
 Connect owner editing, additional media, contributors, invitations, collection experiences and ownership transfer.
