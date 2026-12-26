@@ -1,8 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 :root {
   --ink:#202224; --muted:#68736b; --paper:#f5f4ee; --white:#fffefa;
   --hover-orange:#e9783f; --line:rgba(32,34,36,.14);
-  --display:"Manrope",sans-serif; --body:"DM Sans",sans-serif;
+  --display:"Space Grotesk",sans-serif; --body:"DM Sans",sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -489,13 +490,13 @@ body{background:var(--paper);color:var(--ink)}
   --hover-orange:#e9783f;
   --hover-orange:#e9783f;
   --line: rgba(20,20,20,.14);
-  --display: "Montserrat", sans-serif;
+  --display: "Space Grotesk", sans-serif;
   --body: "DM Sans", sans-serif;
 }
 html, body { background: var(--paper); color: var(--ink); }
 body { font-family: var(--body); }
 h1, h2, h3, h4, .brand-name, .choice-content h3, .answer-item h3,
-.account-wrap h1, .thing-card h2 { font-family: "Montserrat", sans-serif; }
+.account-wrap h1, .thing-card h2 { font-family: "Space Grotesk", sans-serif; }
 h1 em, h2 em, .hero h1 em, .answers-heading h2 em,
 .choice-heading h2 em { color: #555555; }
 .site-header {
@@ -582,10 +583,10 @@ h1 em, h2 em, .hero h1 em, .answers-heading h2 em,
   --hover-orange:#e9783f;
   --hover-orange:#e9783f;
   --line:rgba(20,20,20,.13);
-  --display:"Montserrat",sans-serif;
+  --display:"Space Grotesk",sans-serif;
 }
 body { background:#f5f5f5; color:#202020; }
-h1,h2,h3,h4,.brand-name,.choice-content h3,.answer-item h3 { font-family:"Montserrat",sans-serif; }
+h1,h2,h3,h4,.brand-name,.choice-content h3,.answer-item h3 { font-family:"Space Grotesk",sans-serif; }
 .site-header { background:#fff; }
 .hero { background:linear-gradient(135deg,#fafafa 0%,#eeeeee 100%); }
 .choice-section { background:#f0f0f0; }
@@ -632,50 +633,50 @@ h1,h2,h3,h4,.brand-name,.choice-content h3,.answer-item h3 { font-family:"Montse
 .miss-page .miss-how-grid article { background:#fff; border-color:#dedede; }
 .miss-page .miss-end a { color:#222; border-color:#777; }
 
-/* HOVER typography is Montserrat-led; body copy stays highly readable. */
+/* HOVER typography is Space Grotesk-led; body copy stays highly readable. */
 .site-nav,.product-info p,.miss-page p,.account-wrap p { font-family:"DM Sans",sans-serif; }
-.brand-name { font-family:"Montserrat",sans-serif; font-weight:800; }
+.brand-name { font-family:"Space Grotesk",sans-serif; font-weight:800; }
 
-/* HOVER storefront refresh — monochrome brand, Montserrat display */
-:root{--ink:#111;--muted:#666;--paper:#fff;--white:#fafafa;--hover-orange:#e9783f;--hover-orange:#e9783f;--line:rgba(0,0,0,.14);--display:"Montserrat",sans-serif;--body:"DM Sans",sans-serif}
+/* HOVER storefront refresh — monochrome brand, Space Grotesk display */
+:root{--ink:#111;--muted:#666;--paper:#fff;--white:#fafafa;--hover-orange:#e9783f;--hover-orange:#e9783f;--line:rgba(0,0,0,.14);--display:"Space Grotesk",sans-serif;--body:"DM Sans",sans-serif}
 body{background:#fff;color:#111}
-h1,h2,h3,.brand-name,.button,.site-nav,.eyebrow{font-family:"Montserrat",sans-serif}
+h1,h2,h3,.brand-name,.button,.site-nav,.eyebrow{font-family:"Space Grotesk",sans-serif}
 h1 em,h2 em{color:#666}
 .eyebrow{color:#666}.eyebrow>span{background:#111;box-shadow:0 0 0 4px rgba(0,0,0,.08)}
 .site-header{background:#fff;border-color:#e5e5e5}.brand-mark{border-color:#111}.brand-mark i{border-color:#111}.brand-name{font-weight:800;letter-spacing:-1px}
 .site-nav a:hover,.site-nav a.active{color:#555}.nav-basket{border:1px solid #111;padding:10px 13px}.basket-count{display:inline-grid;place-items:center;margin-left:6px;width:19px;height:19px;border-radius:50%;background:#111;color:#fff;font-size:10px}
 .site-footer{background:#111;color:#bbb}.footer-brand .brand-name{color:#fff}.footer-brand .brand-mark,.footer-brand .brand-mark i{border-color:#fff}
 .shop-hero{padding:74px 8vw 68px;min-height:530px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;overflow:hidden}
-.shop-hero-copy{max-width:590px}.shop-hero h1{font:800 clamp(54px,6.6vw,88px)/1.04 "Montserrat",sans-serif;letter-spacing:-5px;margin:0 0 24px}.shop-hero h1 em{font-style:normal;color:#777}.shop-hero-copy>p:not(.eyebrow){max-width:470px;font-size:15px;line-height:1.8;color:#555;margin:0 0 29px}
-.shop-primary{display:inline-flex;align-items:center;gap:28px;padding:16px 20px;background:#111;color:white;font:700 11px "Montserrat",sans-serif}.shop-primary span{font-size:17px}
-.shop-proof{display:flex;align-items:center;gap:10px;margin-top:35px;color:#777;font:600 9px "Montserrat",sans-serif;letter-spacing:.3px}.shop-proof span{color:#111}.shop-proof i{height:1px;width:26px;background:#bbb}
+.shop-hero-copy{max-width:590px}.shop-hero h1{font:800 clamp(54px,6.6vw,88px)/1.04 "Space Grotesk",sans-serif;letter-spacing:-5px;margin:0 0 24px}.shop-hero h1 em{font-style:normal;color:#777}.shop-hero-copy>p:not(.eyebrow){max-width:470px;font-size:15px;line-height:1.8;color:#555;margin:0 0 29px}
+.shop-primary{display:inline-flex;align-items:center;gap:28px;padding:16px 20px;background:#111;color:white;font:700 11px "Space Grotesk",sans-serif}.shop-primary span{font-size:17px}
+.shop-proof{display:flex;align-items:center;gap:10px;margin-top:35px;color:#777;font:600 9px "Space Grotesk",sans-serif;letter-spacing:.3px}.shop-proof span{color:#111}.shop-proof i{height:1px;width:26px;background:#bbb}
 .shop-hero-visual{height:390px;position:relative;display:flex;align-items:center;justify-content:center;background:#f5f5f5;overflow:hidden}
 .hero-orbit{position:absolute;border:1px solid #d2d2d2;border-radius:50%}.hero-orbit-a{width:330px;height:330px}.hero-orbit-b{width:430px;height:245px;transform:rotate(-30deg);border-style:dashed}
 .hero-tap-disc{position:absolute;left:14%;top:29%;width:142px;height:142px;border:1px solid #111;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;box-shadow:0 15px 35px #0000000d;transform:rotate(-10deg);z-index:2}
 .hero-emblem{width:45px;height:45px;border:1.8px solid #111;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:5px;transform:rotate(-35deg)}.hero-emblem i{width:7px;height:19px;border:1.8px solid #111;border-radius:8px}.hero-emblem i:last-child{height:12px}
-.hero-tap-disc small,.hero-phone-screen>span,.hero-phone-screen>small{font:700 7px "Montserrat",sans-serif;letter-spacing:1px}
+.hero-tap-disc small,.hero-phone-screen>span,.hero-phone-screen>small{font:700 7px "Space Grotesk",sans-serif;letter-spacing:1px}
 .hero-phone{position:absolute;right:17%;top:12%;height:285px;width:154px;border:6px solid #111;border-radius:27px;background:#111;padding:5px;transform:rotate(8deg);z-index:3;box-shadow:18px 20px 35px #0000001c}
 .hero-phone-camera{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:38px;height:5px;background:#111;border-radius:5px;z-index:2}
 .hero-phone-screen{height:100%;border-radius:18px;background:#fff;padding:38px 13px 12px;display:flex;flex-direction:column;align-items:flex-start}
-.hero-phone-screen>span{font-size:6px;color:#777}.hero-phone-screen b{font:700 16px/1.25 "Montserrat",sans-serif;margin:34px 0 20px;align-self:center;text-align:center}.hero-phone-screen i{height:4px;background:#ddd;width:100%;margin:4px 0;border-radius:4px}.hero-phone-screen i:nth-last-child(2){width:75%}.hero-phone-screen i:last-of-type{width:55%}.hero-phone-screen>small{font-size:5px;color:#888;margin-top:auto}
-.hero-note{position:absolute;font:700 7px "Montserrat",sans-serif;letter-spacing:1.2px;color:#777}.hero-note-one{left:8%;bottom:18%}.hero-note-two{right:8%;top:16%}
-.shop-intro-strip{padding:17px 8vw;border-top:1px solid #eee;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;font:700 9px "Montserrat",sans-serif;letter-spacing:1.3px;color:#666}.shop-intro-strip i{width:4px;height:4px;background:#111;border-radius:50%}
-.shop-collections,.shop-products{padding:76px 8vw 80px}.shop-section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:32px}.shop-section-heading .eyebrow{margin-bottom:15px}.shop-section-heading h2,.shop-how h2,.shop-help h2{font:800 clamp(34px,4vw,52px)/1.12 "Montserrat",sans-serif;letter-spacing:-2.5px;margin:0}.shop-section-heading>p{max-width:340px;font-size:12px;line-height:1.8;color:#666;margin:0 0 4px}
+.hero-phone-screen>span{font-size:6px;color:#777}.hero-phone-screen b{font:700 16px/1.25 "Space Grotesk",sans-serif;margin:34px 0 20px;align-self:center;text-align:center}.hero-phone-screen i{height:4px;background:#ddd;width:100%;margin:4px 0;border-radius:4px}.hero-phone-screen i:nth-last-child(2){width:75%}.hero-phone-screen i:last-of-type{width:55%}.hero-phone-screen>small{font-size:5px;color:#888;margin-top:auto}
+.hero-note{position:absolute;font:700 7px "Space Grotesk",sans-serif;letter-spacing:1.2px;color:#777}.hero-note-one{left:8%;bottom:18%}.hero-note-two{right:8%;top:16%}
+.shop-intro-strip{padding:17px 8vw;border-top:1px solid #eee;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;font:700 9px "Space Grotesk",sans-serif;letter-spacing:1.3px;color:#666}.shop-intro-strip i{width:4px;height:4px;background:#111;border-radius:50%}
+.shop-collections,.shop-products{padding:76px 8vw 80px}.shop-section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:32px}.shop-section-heading .eyebrow{margin-bottom:15px}.shop-section-heading h2,.shop-how h2,.shop-help h2{font:800 clamp(34px,4vw,52px)/1.12 "Space Grotesk",sans-serif;letter-spacing:-2.5px;margin:0}.shop-section-heading>p{max-width:340px;font-size:12px;line-height:1.8;color:#666;margin:0 0 4px}
 .shop-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.shop-collection-card{border:1px solid #e4e4e4;display:flex;flex-direction:column;min-width:0;transition:transform .2s,border-color .2s}.shop-collection-card:hover{transform:translateY(-4px);border-color:#999}
-.collection-art{height:220px;position:relative;display:grid;place-items:center;overflow:hidden;background:#f4f4f4}.collection-art-touch{background:#eee}.collection-art-know{background:#f6f6f6}.collection-ring{width:155px;height:155px;border:1px solid #aaa;border-radius:50%;position:absolute}.collection-tile{width:92px;height:112px;background:#111;color:#fff;display:grid;place-items:center;font:800 48px "Montserrat",sans-serif;transform:rotate(-8deg);box-shadow:12px 15px 24px #0002}.collection-caption{position:absolute;bottom:17px;left:18px;font:700 7px "Montserrat",sans-serif;letter-spacing:1.1px;color:#777}
-.touch-object{width:110px;height:130px;border:1px solid #111;background:#fff;display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(8deg);box-shadow:12px 14px 24px #0001}.touch-object:before{content:"";position:absolute;inset:9px;border:1px solid #ccc}.touch-object b{font:400 43px "Montserrat",sans-serif}.touch-object i{position:absolute;top:12px;right:14px;width:8px;height:8px;border:1px solid #111;border-radius:50%}
+.collection-art{height:220px;position:relative;display:grid;place-items:center;overflow:hidden;background:#f4f4f4}.collection-art-touch{background:#eee}.collection-art-know{background:#f6f6f6}.collection-ring{width:155px;height:155px;border:1px solid #aaa;border-radius:50%;position:absolute}.collection-tile{width:92px;height:112px;background:#111;color:#fff;display:grid;place-items:center;font:800 48px "Space Grotesk",sans-serif;transform:rotate(-8deg);box-shadow:12px 15px 24px #0002}.collection-caption{position:absolute;bottom:17px;left:18px;font:700 7px "Space Grotesk",sans-serif;letter-spacing:1.1px;color:#777}
+.touch-object{width:110px;height:130px;border:1px solid #111;background:#fff;display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(8deg);box-shadow:12px 14px 24px #0001}.touch-object:before{content:"";position:absolute;inset:9px;border:1px solid #ccc}.touch-object b{font:400 43px "Space Grotesk",sans-serif}.touch-object i{position:absolute;top:12px;right:14px;width:8px;height:8px;border:1px solid #111;border-radius:50%}
 .know-card-art{width:130px;height:94px;border:1px solid #111;background:#fff;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:20px;transform:rotate(-7deg);box-shadow:12px 14px 24px #0001}.know-card-art i{height:3px;background:#222;width:100%}.know-card-art i:nth-child(2){width:70%}.know-card-art i:nth-child(3){width:85%}
-.collection-copy{padding:22px 22px 24px}.collection-copy>span,.shop-product-copy>span{font:700 8px "Montserrat",sans-serif;letter-spacing:1.1px;color:#777}.collection-copy h3{font:800 25px "Montserrat",sans-serif;letter-spacing:-1px;margin:9px 0}.collection-copy p{font-size:11px;line-height:1.7;color:#666;min-height:38px}.collection-copy b,.shop-product-copy>a{font:700 10px "Montserrat",sans-serif;border-bottom:1px solid #aaa;padding-bottom:5px;display:inline-block;margin-top:8px}
-.shop-products{background:#f7f7f7;border-top:1px solid #eee}.products-heading{margin-bottom:28px}.shop-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}.shop-search{height:44px;min-width:245px;max-width:330px;flex:1;background:#fff;border:1px solid #ddd;display:flex;align-items:center;gap:10px;padding:0 13px}.shop-search span{font-size:21px;color:#777}.shop-search input{border:0;outline:0;width:100%;font:12px "DM Sans",sans-serif}.shop-filter-list{display:flex;gap:7px;flex-wrap:wrap}.shop-filter{border:1px solid #ccc;background:transparent;padding:10px 13px;font:600 9px "Montserrat",sans-serif;cursor:pointer;color:#555}.shop-filter.is-active,.shop-filter:hover{background:#111;border-color:#111;color:#fff}
-.shop-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}.shop-product-card{background:#fff;border:1px solid #e6e6e6;min-width:0}.shop-product-art{height:230px;display:grid;place-items:center;position:relative;overflow:hidden;background:#eee}.shop-product-art svg{width:75%;height:80%;color:#111}.product-state{position:absolute;z-index:2;top:13px;left:13px;background:#fff;border:1px solid #ccc;padding:7px 9px;font:700 7px "Montserrat",sans-serif;letter-spacing:.7px}.art-index{position:absolute;right:14px;bottom:12px;font:700 10px "Montserrat",sans-serif;color:#888}
+.collection-copy{padding:22px 22px 24px}.collection-copy>span,.shop-product-copy>span{font:700 8px "Space Grotesk",sans-serif;letter-spacing:1.1px;color:#777}.collection-copy h3{font:800 25px "Space Grotesk",sans-serif;letter-spacing:-1px;margin:9px 0}.collection-copy p{font-size:11px;line-height:1.7;color:#666;min-height:38px}.collection-copy b,.shop-product-copy>a{font:700 10px "Space Grotesk",sans-serif;border-bottom:1px solid #aaa;padding-bottom:5px;display:inline-block;margin-top:8px}
+.shop-products{background:#f7f7f7;border-top:1px solid #eee}.products-heading{margin-bottom:28px}.shop-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}.shop-search{height:44px;min-width:245px;max-width:330px;flex:1;background:#fff;border:1px solid #ddd;display:flex;align-items:center;gap:10px;padding:0 13px}.shop-search span{font-size:21px;color:#777}.shop-search input{border:0;outline:0;width:100%;font:12px "DM Sans",sans-serif}.shop-filter-list{display:flex;gap:7px;flex-wrap:wrap}.shop-filter{border:1px solid #ccc;background:transparent;padding:10px 13px;font:600 9px "Space Grotesk",sans-serif;cursor:pointer;color:#555}.shop-filter.is-active,.shop-filter:hover{background:#111;border-color:#111;color:#fff}
+.shop-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}.shop-product-card{background:#fff;border:1px solid #e6e6e6;min-width:0}.shop-product-art{height:230px;display:grid;place-items:center;position:relative;overflow:hidden;background:#eee}.shop-product-art svg{width:75%;height:80%;color:#111}.product-state{position:absolute;z-index:2;top:13px;left:13px;background:#fff;border:1px solid #ccc;padding:7px 9px;font:700 7px "Space Grotesk",sans-serif;letter-spacing:.7px}.art-index{position:absolute;right:14px;bottom:12px;font:700 10px "Space Grotesk",sans-serif;color:#888}
 .product-art-necklace{background:#f0f0f0}.product-art-miss{background:#e9e9e9}.product-art-ring{background:#f4f4f4}.product-art-book{background:#eee}.product-art-baby{background:#f4f4f4}.product-art-reaction{background:#e9e9e9}
-.miss-art-token{width:110px;height:140px;border:1px solid #111;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transform:rotate(-7deg);box-shadow:10px 12px 22px #0002}.miss-art-token small{font:700 7px "Montserrat",sans-serif;letter-spacing:1px}.miss-art-token b{font:800 28px/.9 "Montserrat",sans-serif;text-align:center;letter-spacing:-1px}.miss-art-token i{font-style:normal;font-size:17px}
+.miss-art-token{width:110px;height:140px;border:1px solid #111;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transform:rotate(-7deg);box-shadow:10px 12px 22px #0002}.miss-art-token small{font:700 7px "Space Grotesk",sans-serif;letter-spacing:1px}.miss-art-token b{font:800 28px/.9 "Space Grotesk",sans-serif;text-align:center;letter-spacing:-1px}.miss-art-token i{font-style:normal;font-size:17px}
 .ring-box-art{width:140px;height:95px;border:1px solid #111;background:#fff;position:relative;display:grid;place-items:center}.ring-box-art:before{content:"";position:absolute;top:-33px;left:-1px;width:140px;height:34px;border:1px solid #111;background:#ddd;transform:skewY(-14deg)}.ring-box-art span{width:28px;height:34px;border:4px solid #999;border-radius:50%}
-.story-book-art{width:130px;height:155px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;transform:rotate(-5deg);box-shadow:12px 14px 24px #0002}.story-book-art span{font:700 15px/1.4 "Montserrat",sans-serif;text-align:center}.story-book-art i{font-size:25px;font-style:normal}
-.baby-box-art{width:150px;height:105px;border:1px solid #111;background:#fff;display:flex;align-items:center;justify-content:center;gap:13px;position:relative}.baby-box-art:before{content:"";position:absolute;top:-20px;left:-1px;width:150px;height:20px;border:1px solid #111;background:#ddd}.baby-box-art span{font:700 10px/1.4 "Montserrat",sans-serif;letter-spacing:1px}.baby-box-art i{font-style:normal;font-size:24px}
-.reaction-art{width:125px;height:145px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;transform:rotate(7deg)}.reaction-art small{font:700 9px "Montserrat",sans-serif}.reaction-art b{font:800 22px/.95 "Montserrat",sans-serif;text-align:center}.reaction-art i{font-style:normal}
-.shop-product-copy{padding:19px 19px 22px}.shop-product-copy h3{font:700 16px "Montserrat",sans-serif;letter-spacing:-.4px;margin:8px 0}.shop-product-copy p{font-size:11px;line-height:1.7;color:#666;min-height:57px;margin:0}.shop-product-copy>a{margin-top:14px}.shop-product-copy>a b{font-size:14px;margin-left:7px}.shop-catalog-note,.shop-no-results{font-size:10px;line-height:1.6;color:#777;margin:25px 0 0}.shop-how{padding:78px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.shop-how>div:first-child>p:last-child{max-width:480px;font-size:12px;line-height:1.85;color:#666;margin-top:23px}.shop-how-steps article{display:grid;grid-template-columns:45px 1fr;gap:17px;padding:18px 0;border-bottom:1px solid #e5e5e5}.shop-how-steps article>b{font:700 11px "Montserrat",sans-serif;color:#888}.shop-how-steps h3{font:700 14px "Montserrat",sans-serif;margin:0 0 6px}.shop-how-steps p{font-size:11px;line-height:1.6;color:#777;margin:0}
-.shop-help{padding:52px 8vw;background:#f1f1f1;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.shop-help>div:last-child p{font-size:12px;line-height:1.7;color:#666;max-width:400px}.shop-help>div:last-child a{font:700 10px "Montserrat",sans-serif;display:inline-block;margin:12px 22px 0 0;border-bottom:1px solid #aaa;padding-bottom:5px}
+.story-book-art{width:130px;height:155px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;transform:rotate(-5deg);box-shadow:12px 14px 24px #0002}.story-book-art span{font:700 15px/1.4 "Space Grotesk",sans-serif;text-align:center}.story-book-art i{font-size:25px;font-style:normal}
+.baby-box-art{width:150px;height:105px;border:1px solid #111;background:#fff;display:flex;align-items:center;justify-content:center;gap:13px;position:relative}.baby-box-art:before{content:"";position:absolute;top:-20px;left:-1px;width:150px;height:20px;border:1px solid #111;background:#ddd}.baby-box-art span{font:700 10px/1.4 "Space Grotesk",sans-serif;letter-spacing:1px}.baby-box-art i{font-style:normal;font-size:24px}
+.reaction-art{width:125px;height:145px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;transform:rotate(7deg)}.reaction-art small{font:700 9px "Space Grotesk",sans-serif}.reaction-art b{font:800 22px/.95 "Space Grotesk",sans-serif;text-align:center}.reaction-art i{font-style:normal}
+.shop-product-copy{padding:19px 19px 22px}.shop-product-copy h3{font:700 16px "Space Grotesk",sans-serif;letter-spacing:-.4px;margin:8px 0}.shop-product-copy p{font-size:11px;line-height:1.7;color:#666;min-height:57px;margin:0}.shop-product-copy>a{margin-top:14px}.shop-product-copy>a b{font-size:14px;margin-left:7px}.shop-catalog-note,.shop-no-results{font-size:10px;line-height:1.6;color:#777;margin:25px 0 0}.shop-how{padding:78px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.shop-how>div:first-child>p:last-child{max-width:480px;font-size:12px;line-height:1.85;color:#666;margin-top:23px}.shop-how-steps article{display:grid;grid-template-columns:45px 1fr;gap:17px;padding:18px 0;border-bottom:1px solid #e5e5e5}.shop-how-steps article>b{font:700 11px "Space Grotesk",sans-serif;color:#888}.shop-how-steps h3{font:700 14px "Space Grotesk",sans-serif;margin:0 0 6px}.shop-how-steps p{font-size:11px;line-height:1.6;color:#777;margin:0}
+.shop-help{padding:52px 8vw;background:#f1f1f1;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.shop-help>div:last-child p{font-size:12px;line-height:1.7;color:#666;max-width:400px}.shop-help>div:last-child a{font:700 10px "Space Grotesk",sans-serif;display:inline-block;margin:12px 22px 0 0;border-bottom:1px solid #aaa;padding-bottom:5px}
 .shop-product-card[hidden]{display:none!important}
 @media(max-width:850px){.shop-hero{padding:55px 6vw;grid-template-columns:1fr 1fr}.shop-hero h1{font-size:clamp(48px,7vw,68px)}.shop-collections,.shop-products,.shop-how,.shop-help{padding-left:6vw;padding-right:6vw}.shop-collection-grid,.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.site-header{background:#fff}.site-nav{background:#fff}.shop-hero{padding:47px 6vw 36px;grid-template-columns:1fr;gap:20px}.shop-hero h1{font-size:clamp(49px,13vw,68px);letter-spacing:-3.5px}.shop-hero-copy>p:not(.eyebrow){font-size:13px}.shop-hero-visual{height:300px}.hero-tap-disc{width:115px;height:115px;left:10%;top:30%}.hero-phone{height:235px;width:128px;right:17%;top:10%}.hero-phone-screen{padding-top:34px}.hero-phone-screen b{font-size:13px;margin:27px 0 15px}.hero-orbit-a{width:245px;height:245px}.hero-orbit-b{width:330px;height:190px}.hero-note{font-size:6px}.shop-proof{font-size:7px;flex-wrap:wrap}.shop-intro-strip{gap:12px;font-size:7px;padding:15px 5vw}.shop-collections,.shop-products{padding:52px 6vw}.shop-section-heading{display:block}.shop-section-heading>p{margin-top:14px}.shop-collection-grid,.shop-product-grid{grid-template-columns:1fr;gap:15px}.collection-art{height:190px}.shop-toolbar{align-items:stretch;flex-direction:column}.shop-search{max-width:none}.shop-filter-list{gap:6px}.shop-filter{padding:9px 10px;font-size:8px}.shop-product-art{height:220px}.shop-how,.shop-help{padding:52px 6vw;grid-template-columns:1fr;gap:25px}.shop-section-heading h2,.shop-how h2,.shop-help h2{font-size:37px}}
@@ -683,7 +684,7 @@ h1 em,h2 em{color:#666}
 /* Monochrome treatment carried through the existing product and account prototypes. */
 .touch-page,.miss-page,.sticker-builder-page{background:#fff;color:#111}
 .touch-page .catalog-hero,.miss-page .miss-hero,.sticker-builder-page .builder-top{background:#f3f3f3;color:#111}
-.touch-page .catalog-hero h1,.miss-page h1,.miss-page h2,.sticker-builder-page h1,.sticker-builder-page h2,.account-heading h1,.account-wrap h1{font-family:"Montserrat",sans-serif}
+.touch-page .catalog-hero h1,.miss-page h1,.miss-page h2,.sticker-builder-page h1,.sticker-builder-page h2,.account-heading h1,.account-wrap h1{font-family:"Space Grotesk",sans-serif}
 .touch-page h1 em,.touch-page h2 em,.miss-page h1 em,.miss-page h2 em,.sticker-builder-page h1 em,.sticker-builder-page h2 em{color:#777}
 .touch-page .eyebrow,.miss-page .eyebrow,.sticker-builder-page .eyebrow{color:#666}
 .touch-page .eyebrow>span,.miss-page .eyebrow>span,.sticker-builder-page .eyebrow>span{background:#111;box-shadow:0 0 0 4px #0000000d}
@@ -695,13 +696,13 @@ h1 em,h2 em{color:#666}
 .touch-page .touch-bottom-cta,.miss-page .miss-feeling,.miss-page .miss-experience,.sticker-builder-page .builder-section{background:#fafafa}
 .touch-page .site-footer,.miss-page .site-footer,.sticker-builder-page .site-footer{background:#111;color:#bbb}
 .account-shell,.account-wrap{font-family:"DM Sans",sans-serif}
-.account-heading h1,.account-wrap h1,.account-content h2,.account-menu button,.thing-card h2{font-family:"Montserrat",sans-serif}
+.account-heading h1,.account-wrap h1,.account-content h2,.account-menu button,.thing-card h2{font-family:"Space Grotesk",sans-serif}
 .account-menu button[aria-selected=true]{background:#eee}
 .account-callout{background:#f2f2f2;color:#555}
 .account-menu,.account-content,.account-panel,.thing-card{border-radius:0;box-shadow:none}
 @media(max-width:650px){.touch-page .site-nav,.miss-page .site-nav,.sticker-builder-page .site-nav{background:#fff}}
 
-.shop-help{align-items:start}.shop-help .help-intro{font-size:12px;line-height:1.7;color:#666;max-width:350px}.shop-faq-list details{border-bottom:1px solid #d8d8d8;padding:15px 0}.shop-faq-list summary{cursor:pointer;list-style:none;font:700 11px Montserrat,sans-serif;display:flex;justify-content:space-between;gap:15px}.shop-faq-list summary::-webkit-details-marker{display:none}.shop-faq-list summary:after{content:"+";font:400 18px Montserrat,sans-serif}.shop-faq-list details[open] summary:after{content:"−"}.shop-faq-list details p{font-size:11px;line-height:1.7;color:#666;max-width:580px;margin:12px 0 0}
+.shop-help{align-items:start}.shop-help .help-intro{font-size:12px;line-height:1.7;color:#666;max-width:350px}.shop-faq-list details{border-bottom:1px solid #d8d8d8;padding:15px 0}.shop-faq-list summary{cursor:pointer;list-style:none;font:700 11px Space Grotesk,sans-serif;display:flex;justify-content:space-between;gap:15px}.shop-faq-list summary::-webkit-details-marker{display:none}.shop-faq-list summary:after{content:"+";font:400 18px Space Grotesk,sans-serif}.shop-faq-list details[open] summary:after{content:"−"}.shop-faq-list details p{font-size:11px;line-height:1.7;color:#666;max-width:580px;margin:12px 0 0}
 
 
 /* HOVER basket navigation preview */
@@ -709,19 +710,19 @@ h1 em,h2 em{color:#666}
 .basket-nav-preview{display:none;position:absolute;z-index:1000;right:0;top:calc(100% + 12px);width:min(330px,88vw);padding:18px;background:#fff;border:1px solid #d8d8d8;box-shadow:0 14px 36px rgba(0,0,0,.12);color:#111;text-align:left}
 .basket-nav-wrap:hover .basket-nav-preview,.basket-nav-wrap:focus-within .basket-nav-preview{display:block}
 .basket-nav-preview:before{content:"";position:absolute;left:0;right:0;top:-13px;height:13px}
-.basket-preview-heading{font:700 12px var(--display,Montserrat),sans-serif;margin:0 0 12px}
+.basket-preview-heading{font:700 12px var(--display,Space Grotesk),sans-serif;margin:0 0 12px}
 .basket-preview-line{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #eee;font-size:11px}
 .basket-preview-line span{font-weight:600;max-width:180px}
 .basket-preview-line small,.basket-preview-more{color:#777;font-size:10px;white-space:nowrap}
 .basket-preview-total{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-top:1px solid #ddd;font-size:11px}
-.basket-preview-link{display:block;background:#111;color:#fff!important;text-align:center;padding:11px;text-decoration:none;font:700 10px var(--display,Montserrat),sans-serif}
+.basket-preview-link{display:block;background:#111;color:#fff!important;text-align:center;padding:11px;text-decoration:none;font:700 10px var(--display,Space Grotesk),sans-serif}
 .basket-preview-empty{font-size:12px;color:#666;margin:0 0 10px}
 .basket-nav-preview>a:not(.basket-preview-link){font-size:11px;color:#111}
 @media(max-width:760px){.basket-nav-wrap{display:block}.basket-nav-preview{right:0;top:100%;}.basket-nav-wrap:focus-within .basket-nav-preview{display:block}}
 
 
 /* HOVER site-wide typography and spacing refinement — Dec 2026 */
-:root{--hover-body: "DM Sans",sans-serif;--hover-display:"Montserrat",sans-serif}
+:root{--hover-body: "DM Sans",sans-serif;--hover-display:"Space Grotesk",sans-serif}
 body{font-family:var(--hover-body);font-size:15px;line-height:1.6;color:#171717}
 .site-nav a{font-size:12px;letter-spacing:0}
 .eyebrow{font-size:10px;letter-spacing:1.5px}
