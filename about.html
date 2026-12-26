@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="hover-system.css">
 <link rel="stylesheet" href="hover-pages.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="ui.css">
 </head>
 <body class="about-page">
 <header class="site-header">
@@ -20,12 +21,14 @@
  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
  <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="touch-it.html">Touch It</a><a href="know-it.html">Know It</a><a class="active" href="about.html" aria-current="page">About</a><a href="help.html">Help</a><a href="account.html">Account</a><a class="nav-basket" href="basket.html" aria-label="Basket">Basket <span class="basket-count">0</span></a></nav>
 </header>
+<div class="ph"><div class="ph-in"><h1>About <em>Hover.</em></h1><p>Hover makes products with a small NFC chip inside. Tap one with a phone and it opens a web page.</p></div></div>
 <main>
- <section class="about-hero"><div class="about-hero-copy"><h1>About<br><em>Hover.</em></h1><p>Hover makes products with a small NFC chip inside. Tap one with a phone and it opens a web page.</p></div><div class="about-orbit" aria-hidden="true"><div class="about-mark"><i></i><i></i></div></div></section>
- <section class="about-section"><div><h2>What it <em>does.</em></h2></div><div class="about-copy"><p>The page can hold a message, photos, a voice note, instructions or other information, depending on the product.</p><p>The sticker is the first product. The others are marked “Coming soon”.</p></div></section>
- <section class="about-section" style="background:#f7f7f7"><div><h2>Two <em>ranges.</em></h2></div><div class="about-pillars"><article class="about-pillar"><span>TOUCH IT</span><h3>Personal.</h3><p>Gifts and keepsakes that open your message, voice or photos.</p></article><article class="about-pillar"><span>KNOW IT</span><h3>Practical.</h3><p>Tags and signs that open information where it is needed.</p></article></div></section>
- <section class="about-section"><div><h2>What you <em>need.</em></h2></div><div class="about-copy"><p>A phone with NFC, switched on, and an internet connection. No app.</p><p>NFC is a short-range wireless technology. The phone has to be held very close to the chip to read it.</p></div></section>
- <section class="about-last"><div><h2>See the products.</h2></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a href="touch-it.html">Touch It ↗</a><a href="know-it.html">Know It ↗</a></div></section>
+ <div class="cards">
+  <section class="card"><h2>What it does</h2><p>The page can hold a message, photos, a voice note, instructions or other information, depending on the product.</p><p>The sticker is the first product. The others are marked “Coming soon”.</p></section>
+  <section class="card"><h2>What you need</h2><p>A phone with NFC, switched on, and an internet connection. No app.</p><p>NFC is a short-range wireless technology. The phone has to be held very close to the chip to read it.</p></section>
+  <section class="card"><h2>Touch It</h2><p>Gifts and keepsakes that open your message, voice or photos.</p><a class="more" href="touch-it.html">See Touch It →</a></section>
+  <section class="card"><h2>Know It</h2><p>Tags and signs that open information where it is needed.</p><a class="more" href="know-it.html">See Know It →</a></section>
+ </div>
 </main>
 <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">Hover</span></a><span>A little tap. A lot more.</span><span>© <span id="year"></span> HOVER</span></footer>
 </body></html>

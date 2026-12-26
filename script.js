@@ -23,17 +23,17 @@
  function applyPackage(){
   const allowed={note:[],photos:["photo"],voice:["photo","audio"],full:["photo","audio","video"]}[pack];
   document.querySelectorAll("[data-media]").forEach(field=>{const active=allowed.includes(field.dataset.media);field.classList.toggle("is-locked",!active);const input=field.querySelector("input");input.disabled=!active;if(!active){input.value="";files[field.dataset.media]=[];}});
-  refreshFiles();q("#summary-package").textContent="Content: "+packageNames[pack];q("#rail-content-label").textContent=packageNames[pack];renderRecipientExtras();
+  refreshFiles();q("#summary-package").textContent="Content: "+packageNames[pack];renderRecipientExtras();
  }
  document.querySelectorAll("[data-package]").forEach(btn=>btn.addEventListener("click",()=>{pack=btn.dataset.package;setSelected("[data-package]","data-package",pack);applyPackage();}));
  function applyTemplate(){
   q("#final-phone-screen").className="recipient-page template-"+template;
-  q("#summary-template").textContent="Page style: "+templateNames[template];q("#rail-template-label").textContent=templateNames[template].toUpperCase();q("#recipient-template-name").textContent=templateNames[template];
+  q("#summary-template").textContent="Page style: "+templateNames[template];q("#recipient-template-name").textContent=templateNames[template];
   const settings={letter:["A LITTLE SOMETHING FOR YOU","A little piece of me.","For the moments when you wish I was a little closer."],gallery:["SOME OF OUR FAVOURITE MOMENTS","Our little story.","A collection of moments I want you to keep."],minimal:["JUST FOR YOU","A little reminder.","Something small, just to bring me close."]}[template];
   q("#recipient-kicker").textContent=settings[0];q("#recipient-heading").textContent=settings[1];q("#recipient-intro").textContent=settings[2];
  }
  document.querySelectorAll("[data-template]").forEach(btn=>btn.addEventListener("click",()=>{template=btn.dataset.template;setSelected("[data-template]","data-template",template);applyTemplate();}));
- q("#gift-message")?.addEventListener("input",e=>{q("#message-count").textContent=e.target.value.length;q("#preview-message").textContent=e.target.value.trim()||"Wish I was there. ♡";q("#rail-message").textContent=e.target.value.trim()||"Wish I was there. ♡";});
+ q("#gift-message")?.addEventListener("input",e=>{q("#message-count").textContent=e.target.value.length;q("#preview-message").textContent=e.target.value.trim()||"Wish I was there. ♡";});
  function fmt(n){return n<1024*1024?(n/1024).toFixed(0)+" KB":(n/1024/1024).toFixed(2)+" MB";}
  function clearUrls(){urls.forEach(URL.revokeObjectURL);urls=[];}
  function makeUrl(file){const u=URL.createObjectURL(file);urls.push(u);return u;}

@@ -1,0 +1,51 @@
+/* One look for every page. Loaded last. */
+html body{background:#f3f1ec!important}
+/* Page header: the same dark band as Home */
+html body .ph{background:#222426;color:#fff}
+html body .ph-in{max-width:1100px;margin:0 auto;padding:28px 20px 26px;box-sizing:border-box}
+html body .ph h1{margin:0!important;color:#fff!important;font:700 clamp(34px,5vw,52px)/1.05 "Space Grotesk",sans-serif!important;letter-spacing:-.04em!important}
+html body .ph h1 em{font-family:"Instrument Serif",serif!important;font-weight:400!important;font-style:italic;color:#e9783f!important}
+html body .ph p{margin:10px 0 0;max-width:56ch;font-size:16px;line-height:1.5;color:#dddbd5!important}
+.ph-back{display:inline-block;margin-bottom:10px;color:#dddbd5;font-size:14px;text-decoration:none}
+/* Same content width everywhere */
+html body:not(.h-home) main{display:block;max-width:1100px!important;width:100%!important;margin:0 auto!important;padding:24px 20px 40px!important;box-sizing:border-box!important;min-height:0!important}
+/* Same headings, text and cards */
+html body:not(.h-home) main h2{font:600 21px/1.25 "Space Grotesk",sans-serif!important;letter-spacing:-.02em!important;margin:0 0 10px;color:#202224!important}
+html body:not(.h-home) main h2 em{font:inherit!important;color:inherit!important}
+.cards{display:grid;gap:14px}
+html body .card,html body .checkout-card,html body .checkout-summary,html body .quote-card,html body #checkout-form .checkout-section,html body .basket-summary,html body .basket-empty,html body .basket-line,html body .account-menu,html body .account-content,html body .builder-section,html body .help-faq,html body .tile{background:#fffdf6!important;border:0!important;border-radius:18px!important;box-shadow:0 6px 20px #0000000d!important}
+html body .card{padding:22px}
+.card p{margin:0 0 10px;font-size:15px;line-height:1.55;color:#565953}
+.card .more{color:#b4521f;font-weight:600;font-size:15px;text-decoration:none}
+html body #checkout-form .checkout-section{padding:22px!important;margin:0 0 14px!important}
+html body .help-faq{padding:4px 20px!important;margin:0!important}
+html body .help-faq details:last-child{border-bottom:0}
+html body .help-content{padding:0!important;max-width:760px!important;margin:0!important}
+html body .account-panel{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+html body .account-layout{margin-top:0!important}
+/* Same buttons */
+html body .button.button,html body .shop-primary.shop-primary,html body .h-btn:not(.ghost),html body .v2 .btn:not(.ghost),html body .basket-summary a{border-radius:12px!important;background:#d9662b!important;border-color:#d9662b!important;color:#fff!important;font:600 15px "DM Sans",sans-serif!important;box-shadow:none!important;text-decoration:none}
+html body .button.button span{color:#fff!important}
+html body .basket-summary a.shop-primary{display:block;text-align:center;padding:14px}
+/* Readable small print */
+html body:not(.h-home) main p,html body:not(.h-home) main label{font-size:max(13px,1em)}
+/* Product tiles: smaller art so more fits on screen */
+html body .tile-art{aspect-ratio:auto;height:clamp(116px,15vw,160px)}
+html body .p2-art{height:clamp(160px,28svh,320px)}
+/* Sticker builder: one column, steps in order */
+html body .builder-layout{display:block!important}
+html body main.sticker-builder{max-width:860px!important}
+html body .builder-progress{margin:0 0 18px!important;color:#565953!important}
+html body .builder-progress span,html body .builder-progress span b{color:#565953!important;font-size:12px!important}
+html body .builder-progress span.is-active,html body .builder-progress span.is-active b{color:#b4521f!important}
+html body .builder-progress i{background:#d5d0c6!important}
+@media(max-width:520px){html body .builder-progress i{display:none}html body .builder-progress{justify-content:space-between}}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}html body.v2-know .tiles{grid-template-columns:repeat(4,1fr)}}
+
+/* Alignment fixes */
+html body .h-btn:not(.ghost),html body .v2 .btn:not(.ghost){line-height:48px!important}
+html body .help-content{max-width:none!important}
+html body .p2-info h2{margin-top:18px!important}
+html body main .checkout-card,html body main .checkout-summary,html body main .quote-card,html body main .basket-summary,html body main .basket-empty,html body main .account-menu,html body main .account-content,html body main .builder-section{border:0!important;background:#fffdf6!important;border-radius:18px!important;box-shadow:0 6px 20px #0000000d!important}
+html body main #panel-signin,html body main .account-content .account-panel{border:0!important;box-shadow:none!important;background:none!important;padding:0!important}
+html body main .account-content{padding:22px!important}
